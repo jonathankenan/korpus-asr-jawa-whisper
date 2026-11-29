@@ -1,0 +1,145 @@
+{
+  "exp": "tiny-ft-lr5e-5",
+  "complete_folds": [
+    1
+  ],
+  "partial_folds": {},
+  "all_folds_complete": false,
+  "metrics": {
+    "semua": {
+      "n_utterances": 1066,
+      "ref_words": 4661,
+      "ref_chars": 26549,
+      "wer_pct": 75.28,
+      "cer_pct": 37.5,
+      "word_sub": 2570,
+      "word_del": 263,
+      "word_ins": 676
+    },
+    "k05": {
+      "n_utterances": 171,
+      "ref_words": 2115,
+      "ref_chars": 12920,
+      "wer_pct": 60.66,
+      "cer_pct": 24.64,
+      "word_sub": 1072,
+      "word_del": 75,
+      "word_ins": 136
+    },
+    "k11": {
+      "n_utterances": 895,
+      "ref_words": 2546,
+      "ref_chars": 13629,
+      "wer_pct": 87.43,
+      "cer_pct": 49.7,
+      "word_sub": 1498,
+      "word_del": 188,
+      "word_ins": 540
+    }
+  },
+  "metrics_clean_subset": {
+    "semua": {
+      "n_utterances": 786,
+      "ref_words": 3985,
+      "ref_chars": 22861,
+      "wer_pct": 73.58,
+      "cer_pct": 36.21,
+      "word_sub": 2166,
+      "word_del": 220,
+      "word_ins": 546
+    },
+    "k05": {
+      "n_utterances": 164,
+      "ref_words": 2036,
+      "ref_chars": 12465,
+      "wer_pct": 60.31,
+      "cer_pct": 24.43,
+      "word_sub": 1032,
+      "word_del": 73,
+      "word_ins": 123
+    },
+    "k11": {
+      "n_utterances": 622,
+      "ref_words": 1949,
+      "ref_chars": 10396,
+      "wer_pct": 87.43,
+      "cer_pct": 50.34,
+      "word_sub": 1134,
+      "word_del": 147,
+      "word_ins": 423
+    }
+  },
+  "per_fold": {
+    "1": {
+      "semua": {
+        "n_utterances": 1066,
+        "ref_words": 4661,
+        "ref_chars": 26549,
+        "wer_pct": 75.28,
+        "cer_pct": 37.5,
+        "word_sub": 2570,
+        "word_del": 263,
+        "word_ins": 676
+      },
+      "k05": {
+        "n_utterances": 171,
+        "ref_words": 2115,
+        "ref_chars": 12920,
+        "wer_pct": 60.66,
+        "cer_pct": 24.64,
+        "word_sub": 1072,
+        "word_del": 75,
+        "word_ins": 136
+      },
+      "k11": {
+        "n_utterances": 895,
+        "ref_words": 2546,
+        "ref_chars": 13629,
+        "wer_pct": 87.43,
+        "cer_pct": 49.7,
+        "word_sub": 1498,
+        "word_del": 188,
+        "word_ins": 540
+      }
+    }
+  },
+  "fold_mean_std": {
+    "semua_wer_pct": [
+      75.28,
+      0.0
+    ],
+    "semua_cer_pct": [
+      37.5,
+      0.0
+    ],
+    "k05_wer_pct": [
+      60.66,
+      0.0
+    ],
+    "k05_cer_pct": [
+      24.64,
+      0.0
+    ],
+    "k11_wer_pct": [
+      87.43,
+      0.0
+    ],
+    "k11_cer_pct": [
+      49.7,
+      0.0
+    ]
+  },
+  "empty_predictions": 0,
+  "insertions_exceed_reference": 70,
+  "run": {
+    "models": [
+      "models/tiny-ft-lr5e-5/fold1"
+    ],
+    "num_beams": 1,
+    "peak_dbfs": -3.0,
+    "audio_seconds": 2335.3,
+    "wall_seconds": 40.4,
+    "device": "cpu",
+    "rtf": 0.017
+  }
+}

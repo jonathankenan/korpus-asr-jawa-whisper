@@ -1,0 +1,37 @@
+attribute,value,n_utterances,ref_words,ref_chars,wer_pct,cer_pct,word_sub,word_del,word_ins
+group,k05,171,2115,12920,60.66,24.64,1072,75,136
+group,k11,895,2546,13629,87.43,49.7,1498,188,540
+speaker,S03,368,1346,7816,67.46,29.63,708,59,141
+speaker,S07,527,1200,5813,109.83,76.67,790,129,399
+speaker,S14,88,1001,5923,57.44,22.71,475,46,54
+speaker,S17,83,1114,6997,63.55,26.27,597,29,82
+gender,F,610,2314,12810,87.55,49.14,1387,158,481
+gender,M,456,2347,13739,63.19,26.65,1183,105,195
+speaker_status,native,698,3315,18733,78.46,40.78,1862,204,535
+speaker_status,non-native,368,1346,7816,67.46,29.63,708,59,141
+dialect_family,Solo-Jogja (Mataraman),451,2460,14813,65.69,28.04,1305,88,223
+dialect_family,Timuran,615,2201,11736,86.01,49.44,1265,175,453
+duration_bucket,a. < 1 s,193,410,2231,74.88,35.41,234,16,57
+duration_bucket,b. 1-3 s,677,1843,9696,94.25,57.09,1123,149,465
+duration_bucket,c. 3-10 s,173,1943,11765,61.55,25.06,983,82,131
+duration_bucket,d. >= 10 s,23,465,2857,57.85,23.91,230,16,23
+language_label,Campur (Jawa-Indonesia),14,85,461,64.71,35.57,35,15,5
+language_label,Campur (Jawa-Indonesia-Inggris),1,8,30,100.0,73.33,6,2,0
+language_label,Campur (Jawa-Inggris),2,8,43,100.0,67.44,7,1,0
+language_label,Indonesia,77,157,857,114.01,70.13,115,11,53
+language_label,Inggris,5,9,54,144.44,100.0,7,1,5
+language_label,Jawa,796,2279,12184,86.13,48.45,1328,158,477
+events,k05: napas/batuk/tawa,1,8,41,25.0,7.32,2,0,0
+events,k05: noise latar/musik/hewan,1,12,77,50.0,19.48,6,0,0
+events,k05: tanpa label kejadian,169,2095,12802,60.86,24.72,1064,75,136
+events,k11: catatan masalah ASR/hening,2,6,33,100.0,63.64,3,2,1
+events,k11: disfluensi,7,18,67,105.56,82.09,15,1,3
+events,k11: napas/batuk/tawa,29,77,365,89.61,52.33,49,6,14
+events,k11: noise latar/musik/hewan,2,7,49,71.43,26.53,3,0,2
+events,k11: tanpa label kejadian,855,2438,13115,87.24,49.51,1428,179,520
+dikeluarkan_dari_subset_bersih,ada_angka,3,14,43,100.0,90.7,8,6,0
+dikeluarkan_dari_subset_bersih,ada_tag_di_referensi,7,79,455,69.62,30.33,40,2,13
+dikeluarkan_dari_subset_bersih,bukan_bahasa_jawa,82,166,911,115.66,71.9,122,12,58
+dikeluarkan_dari_subset_bersih,durasi_lt1s,193,410,2231,74.88,35.41,234,16,57
+dikeluarkan_dari_subset_bersih,hening_atau_halusinasi,2,6,33,100.0,63.64,3,2,1
+dikeluarkan_dari_subset_bersih,laju_teks_tidak_wajar,15,50,298,90.0,56.38,29,10,6

@@ -11,8 +11,8 @@
     "language": "javanese",
     "task": "transcribe"
   },
-  "audio_seconds": 854.9,
-  "wall_seconds": 31.0,
+  "audio_seconds": 2164.2,
+  "wall_seconds": 49.3,
   "batch_size": 8,
   "device": "cpu",
   "machine": "arm",

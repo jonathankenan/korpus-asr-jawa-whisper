@@ -1,0 +1,21 @@
+{
+  "signature": {
+    "model": "openai/whisper-tiny",
+    "revision": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+    "split": "test",
+    "num_beams": 5,
+    "max_new_tokens": 225,
+    "no_repeat_ngram_size": 3,
+    "peak_dbfs": -3.0,
+    "chunk_length_sec": 30.0,
+    "language": "javanese",
+    "task": "transcribe"
+  },
+  "audio_seconds": 2335.3,
+  "wall_seconds": 150.2,
+  "batch_size": 8,
+  "device": "cpu",
+  "machine": "arm",
+  "torch": "2.15.0",
+  "transformers": "5.24.1"
+}

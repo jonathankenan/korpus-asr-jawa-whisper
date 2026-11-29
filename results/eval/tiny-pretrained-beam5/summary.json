@@ -1,0 +1,281 @@
+{
+  "exp": "tiny-pretrained-beam5",
+  "complete_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "partial_folds": {},
+  "all_folds_complete": true,
+  "metrics": {
+    "semua": {
+      "n_utterances": 3090,
+      "ref_words": 24005,
+      "ref_chars": 136705,
+      "wer_pct": 103.82,
+      "cer_pct": 51.37,
+      "word_sub": 17162,
+      "word_del": 4719,
+      "word_ins": 3042
+    },
+    "k05": {
+      "n_utterances": 922,
+      "ref_words": 11354,
+      "ref_chars": 67535,
+      "wer_pct": 97.58,
+      "cer_pct": 42.51,
+      "word_sub": 8363,
+      "word_del": 1800,
+      "word_ins": 916
+    },
+    "k11": {
+      "n_utterances": 2168,
+      "ref_words": 12651,
+      "ref_chars": 69170,
+      "wer_pct": 109.43,
+      "cer_pct": 60.02,
+      "word_sub": 8799,
+      "word_del": 2919,
+      "word_ins": 2126
+    }
+  },
+  "metrics_clean_subset": {
+    "semua": {
+      "n_utterances": 2592,
+      "ref_words": 21998,
+      "ref_chars": 125367,
+      "wer_pct": 102.24,
+      "cer_pct": 49.53,
+      "word_sub": 15791,
+      "word_del": 4163,
+      "word_ins": 2536
+    },
+    "k05": {
+      "n_utterances": 882,
+      "ref_words": 11009,
+      "ref_chars": 65504,
+      "wer_pct": 96.92,
+      "cer_pct": 41.77,
+      "word_sub": 8090,
+      "word_del": 1747,
+      "word_ins": 833
+    },
+    "k11": {
+      "n_utterances": 1710,
+      "ref_words": 10989,
+      "ref_chars": 59863,
+      "wer_pct": 107.56,
+      "cer_pct": 58.02,
+      "word_sub": 7701,
+      "word_del": 2416,
+      "word_ins": 1703
+    }
+  },
+  "per_fold": {
+    "1": {
+      "semua": {
+        "n_utterances": 1066,
+        "ref_words": 4661,
+        "ref_chars": 26549,
+        "wer_pct": 123.32,
+        "cer_pct": 67.23,
+        "word_sub": 3503,
+        "word_del": 938,
+        "word_ins": 1307
+      },
+      "k05": {
+        "n_utterances": 171,
+        "ref_words": 2115,
+        "ref_chars": 12920,
+        "wer_pct": 103.36,
+        "cer_pct": 45.72,
+        "word_sub": 1678,
+        "word_del": 309,
+        "word_ins": 199
+      },
+      "k11": {
+        "n_utterances": 895,
+        "ref_words": 2546,
+        "ref_chars": 13629,
+        "wer_pct": 139.91,
+        "cer_pct": 87.61,
+        "word_sub": 1825,
+        "word_del": 629,
+        "word_ins": 1108
+      }
+    },
+    "2": {
+      "semua": {
+        "n_utterances": 653,
+        "ref_words": 5453,
+        "ref_chars": 30597,
+        "wer_pct": 100.66,
+        "cer_pct": 46.94,
+        "word_sub": 3886,
+        "word_del": 1051,
+        "word_ins": 552
+      },
+      "k05": {
+        "n_utterances": 220,
+        "ref_words": 2525,
+        "ref_chars": 14625,
+        "wer_pct": 96.2,
+        "cer_pct": 36.82,
+        "word_sub": 1837,
+        "word_del": 371,
+        "word_ins": 221
+      },
+      "k11": {
+        "n_utterances": 433,
+        "ref_words": 2928,
+        "ref_chars": 15972,
+        "wer_pct": 104.51,
+        "cer_pct": 56.2,
+        "word_sub": 2049,
+        "word_del": 680,
+        "word_ins": 331
+      }
+    },
+    "3": {
+      "semua": {
+        "n_utterances": 449,
+        "ref_words": 4592,
+        "ref_chars": 25575,
+        "wer_pct": 98.5,
+        "cer_pct": 48.6,
+        "word_sub": 3117,
+        "word_del": 1064,
+        "word_ins": 342
+      },
+      "k05": {
+        "n_utterances": 166,
+        "ref_words": 1970,
+        "ref_chars": 11237,
+        "wer_pct": 97.26,
+        "cer_pct": 42.81,
+        "word_sub": 1395,
+        "word_del": 372,
+        "word_ins": 149
+      },
+      "k11": {
+        "n_utterances": 283,
+        "ref_words": 2622,
+        "ref_chars": 14338,
+        "wer_pct": 99.43,
+        "cer_pct": 53.13,
+        "word_sub": 1722,
+        "word_del": 692,
+        "word_ins": 193
+      }
+    },
+    "4": {
+      "semua": {
+        "n_utterances": 377,
+        "ref_words": 4694,
+        "ref_chars": 28051,
+        "wer_pct": 98.89,
+        "cer_pct": 46.92,
+        "word_sub": 3370,
+        "word_del": 902,
+        "word_ins": 370
+      },
+      "k05": {
+        "n_utterances": 198,
+        "ref_words": 2731,
+        "ref_chars": 16551,
+        "wer_pct": 100.29,
+        "cer_pct": 48.44,
+        "word_sub": 2041,
+        "word_del": 464,
+        "word_ins": 234
+      },
+      "k11": {
+        "n_utterances": 179,
+        "ref_words": 1963,
+        "ref_chars": 11500,
+        "wer_pct": 96.94,
+        "cer_pct": 44.72,
+        "word_sub": 1329,
+        "word_del": 438,
+        "word_ins": 136
+      }
+    },
+    "5": {
+      "semua": {
+        "n_utterances": 545,
+        "ref_words": 4605,
+        "ref_chars": 25933,
+        "wer_pct": 98.18,
+        "cer_pct": 47.9,
+        "word_sub": 3286,
+        "word_del": 764,
+        "word_ins": 471
+      },
+      "k05": {
+        "n_utterances": 167,
+        "ref_words": 2013,
+        "ref_chars": 12202,
+        "wer_pct": 89.87,
+        "cer_pct": 37.6,
+        "word_sub": 1412,
+        "word_del": 284,
+        "word_ins": 113
+      },
+      "k11": {
+        "n_utterances": 378,
+        "ref_words": 2592,
+        "ref_chars": 13731,
+        "wer_pct": 104.63,
+        "cer_pct": 57.06,
+        "word_sub": 1874,
+        "word_del": 480,
+        "word_ins": 358
+      }
+    }
+  },
+  "fold_mean_std": {
+    "semua_wer_pct": [
+      103.91,
+      9.74
+    ],
+    "semua_cer_pct": [
+      51.52,
+      7.88
+    ],
+    "k05_wer_pct": [
+      97.4,
+      4.52
+    ],
+    "k05_cer_pct": [
+      42.28,
+      4.51
+    ],
+    "k11_wer_pct": [
+      109.08,
+      15.7
+    ],
+    "k11_cer_pct": [
+      59.74,
+      14.6
+    ]
+  },
+  "empty_predictions": 182,
+  "insertions_exceed_reference": 200,
+  "run": {
+    "models": [
+      "openai/whisper-tiny",
+      "openai/whisper-tiny",
+      "openai/whisper-tiny",
+      "openai/whisper-tiny",
+      "openai/whisper-tiny"
+    ],
+    "num_beams": 5,
+    "peak_dbfs": -3.0,
+    "audio_seconds": 11759.0,
+    "wall_seconds": 480.70000000000005,
+    "device": "cpu",
+    "rtf": 0.041
+  }
+}

@@ -1,0 +1,1067 @@
+utt_id,speaker,fold,split,pred_raw,pred_norm
+S03_0132,S03,1,test,maksa,maksa
+S03_0173,S03,1,test,soalnya,soalnya
+S03_0090,S03,1,test,jadi,jadi
+S03_0218,S03,1,test,sing,sing
+S03_0099,S03,1,test,jadi,jadi
+S03_0281,S03,1,test,nak,nak
+S03_0340,S03,1,test,sale sih,sale sih
+S03_0170,S03,1,test,ubanya kan,ubanya kan
+S03_0040,S03,1,test,aku seneng,aku seneng
+S03_0181,S03,1,test,ada wong,ada wong
+S03_0238,S03,1,test,soalnya,soalnya
+S03_0366,S03,1,test,sing akeh,sing akeh
+S07_0032,S07,1,test,yo,yo
+S03_0195,S03,1,test,sale,sale
+S03_0244,S03,1,test,burih,burih
+S03_0315,S03,1,test,terusannya,terusannya
+S07_0053,S07,1,test,nah no way,nah no way
+S03_0075,S03,1,test,togo kono,togo kono
+S03_0144,S03,1,test,musti wajan,musti wajan
+S03_0171,S03,1,test,nek babonca,nek babonca
+S03_0214,S03,1,test,nita kebi,nita kebi
+S03_0259,S03,1,test,sale,sale
+S03_0288,S03,1,test,mahane,mahane
+S03_0320,S03,1,test,nek mangan,nek mangan
+S03_0234,S03,1,test,jadi tau,jadi tau
+S03_0343,S03,1,test,kueta,kueta
+S07_0021,S07,1,test,kaih sen,kaih sen
+S03_0135,S03,1,test,nang kuliah,nang kuliah
+S03_0167,S03,1,test,aku luwih sih ya,aku luwih sih ya
+S03_0193,S03,1,test,sook kayak,sook kayak
+S03_0242,S03,1,test,bung bung bune,bung bung bune
+S03_0299,S03,1,test,lek banget,lek banget
+S07_0029,S07,1,test,neng hari,neng hari
+S03_0134,S03,1,test,sari hari,sari hari
+S03_0212,S03,1,test,nengapus,nengapus
+S03_0230,S03,1,test,sing takkan opo,sing takkan opo
+S03_0327,S03,1,test,nek mangan,nek mangan
+S03_0351,S03,1,test,sengurin,sengurin
+S03_0352,S03,1,test,yang punggul loh,yang punggul loh
+S07_0091,S07,1,test,juman,juman
+S03_0050,S03,1,test,nang kasi dua dua,nang kasi dua dua
+S03_0179,S03,1,test,jadi neknya,jadi neknya
+S03_0248,S03,1,test,nek misalnya ki,nek misalnya ki
+S03_0262,S03,1,test,nurukku,nurukku
+S03_0312,S03,1,test,nurgo,nurgo
+S03_0326,S03,1,test,seng kui,seng kui
+S03_0368,S03,1,test,nah ono konco,nah ono konco
+S03_0189,S03,1,test,so kayaknya,so kayaknya
+S03_0253,S03,1,test,senggui,senggui
+S03_0277,S03,1,test,pane neng sing,pane neng sing
+S03_0283,S03,1,test,nek dimasar,nek dimasar
+S03_0166,S03,1,test,wing gowe aku,wing gowe aku
+S03_0235,S03,1,test,panganan,panganan
+S03_0249,S03,1,test,kagan rumah,kagan rumah
+S03_0294,S03,1,test,kak kejap,kak kejap
+S03_0061,S03,1,test,makan,makan
+S03_0062,S03,1,test,menjusiran gak,menjusiran gak
+S03_0140,S03,1,test,okak em,okak em
+S03_0152,S03,1,test,yo toga em,yo toga em
+S03_0250,S03,1,test,aku biasanya,aku biasanya
+S03_0279,S03,1,test,nuraku,nuraku
+S03_0293,S03,1,test,samboni,samboni
+S03_0304,S03,1,test,nurgo,nurgo
+S03_0342,S03,1,test,kugur kugur,kugur kugur
+S03_0151,S03,1,test,nendarok kuwi,nendarok kuwi
+S03_0209,S03,1,test,aku is neng banget,aku is neng banget
+S03_0213,S03,1,test,sintapnya neng,sintapnya neng
+S03_0228,S03,1,test,neng donnis,neng donnis
+S03_0258,S03,1,test,nampo ya,nampo ya
+S03_0266,S03,1,test,soalnya aku orang,soalnya aku orang
+S03_0324,S03,1,test,kono nikahan panes,kono nikahan panes
+S03_0336,S03,1,test,pagan seneng,pagan seneng
+S03_0360,S03,1,test,kugung sing dolan,kugung sing dolan
+S07_0094,S07,1,test,saro seru,saro seru
+S03_0197,S03,1,test,nek ditakuk,nek ditakuk
+S03_0201,S03,1,test,nurutku,nurutku
+S03_0310,S03,1,test,nenggo tangan,nenggo tangan
+S03_0361,S03,1,test,lan berguluh,lan berguluh
+S03_0175,S03,1,test,neng kelas,neng kelas
+S03_0220,S03,1,test,sak durungnya,sak durungnya
+S03_0263,S03,1,test,nak nang seneng,nak nang seneng
+S03_0269,S03,1,test,terhinder,terhinder
+S03_0282,S03,1,test,okomane,okomane
+S03_0298,S03,1,test,nek dibuang,nek dibuang
+S03_0241,S03,1,test,tendang kuwi,tendang kuwi
+S03_0176,S03,1,test,slan karo,slan karo
+S07_0068,S07,1,test,nah pik lak wok,nah pik lak wok
+S03_0057,S03,1,test,lan maga,lan maga
+S03_0172,S03,1,test,sak jurusan,sak jurusan
+S03_0216,S03,1,test,komen lem luwku,komen lem luwku
+S03_0225,S03,1,test,aku kenal lan,aku kenal lan
+S03_0229,S03,1,test,pagan koca,pagan koca
+S03_0355,S03,1,test,pas libaran,pas libaran
+S07_0042,S07,1,test,ku sih,ku sih
+S03_0130,S03,1,test,seng bergunak,seng bergunak
+S03_0133,S03,1,test,alana neng kidu panes,alana neng kidu panes
+S03_0142,S03,1,test,komba,komba
+S03_0301,S03,1,test,nenggo tangan,nenggo tangan
+S03_0086,S03,1,test,aramankan,aramankan
+S03_0147,S03,1,test,korkanisasi,korkanisasi
+S03_0148,S03,1,test,aku si no cara nek,aku si no cara nek
+S03_0163,S03,1,test,aku ortisaran,aku ortisaran
+S03_0187,S03,1,test,seng kuwi,seng kuwi
+S03_0231,S03,1,test,pas ini nang kuwi,pas ini nang kuwi
+S03_0232,S03,1,test,sake malet,sake malet
+S03_0325,S03,1,test,neng ngang ngo tak neng,neng ngang ngo tak neng
+S07_0041,S07,1,test,jadi yo,jadi yo
+S03_0239,S03,1,test,njajok karo,njajok karo
+S03_0268,S03,1,test,seng benerok bener,seng benerok bener
+S03_0359,S03,1,test,sing garap digo,sing garap digo
+S07_0108,S07,1,test,yo ga,yo ga
+S03_0066,S03,1,test,kaya nombon duw,kaya nombon duw
+S03_0145,S03,1,test,sing paling penting,sing paling penting
+S03_0165,S03,1,test,abeh pengalaman,abeh pengalaman
+S03_0182,S03,1,test,aku karo banjo banjo,aku karo banjo banjo
+S03_0200,S03,1,test,selamakul ya,selamakul ya
+S03_0224,S03,1,test,mpidok beter,mpidok beter
+S03_0254,S03,1,test,aku ya seneng,aku ya seneng
+S03_0333,S03,1,test,kono wisantai,kono wisantai
+S03_0337,S03,1,test,nak iku wae,nak iku wae
+S07_0015,S07,1,test,so yo matari,so yo matari
+S03_0110,S03,1,test,aku ya seneng,aku ya seneng
+S03_0076,S03,1,test,aku si no jaran,aku si no jaran
+S03_0082,S03,1,test,neg dino biasanya,neg dino biasanya
+S03_0127,S03,1,test,sama kuliah,sama kuliah
+S03_0157,S03,1,test,tah walaam be,tah walaam be
+S03_0178,S03,1,test,skeh lan buat bareng,skeh lan buat bareng
+S03_0186,S03,1,test,lan mangan mereng,lan mangan mereng
+S03_0217,S03,1,test,kugunganannya,kugunganannya
+S03_0308,S03,1,test,neng warga aku,neng warga aku
+S03_0328,S03,1,test,paling keluarga,paling keluarga
+S07_0006,S07,1,test,teri,teri
+S07_0012,S07,1,test,benguan ya,benguan ya
+S07_0088,S07,1,test,yo,yo
+S07_0109,S07,1,test,seng piku,seng piku
+S07_0148,S07,1,test,akele,akele
+S03_0107,S03,1,test,sukotili aku jujur,sukotili aku jujur
+S03_0139,S03,1,test,burkan sasi,burkan sasi
+S03_0143,S03,1,test,manggan,manggan
+S03_0153,S03,1,test,aku iso ketemu,aku iso ketemu
+S03_0156,S03,1,test,minah sing polgo,minah sing polgo
+S03_0158,S03,1,test,aku sih no cara ni,aku sih no cara ni
+S03_0247,S03,1,test,karo selera aku,karo selera aku
+S03_0285,S03,1,test,paganan sing hambar,paganan sing hambar
+S03_0286,S03,1,test,kenggawe,kenggawe
+S03_0297,S03,1,test,soalnya emang,soalnya emang
+S03_0303,S03,1,test,neng mikro soalnya,neng mikro soalnya
+S03_0318,S03,1,test,ukar opanganannya,ukar opanganannya
+S07_0093,S07,1,test,serusi,serusi
+S03_0114,S03,1,test,sing iso dipake,sing iso dipake
+S03_0125,S03,1,test,aku bergara,aku bergara
+S03_0289,S03,1,test,jadi neyo,jadi neyo
+S03_0321,S03,1,test,sukok karo rendang,sukok karo rendang
+S03_0322,S03,1,test,nek ayo wa,nek ayo wa
+S03_0339,S03,1,test,nanggo senel,nanggo senel
+S03_0357,S03,1,test,nggo nyak ngga ham,nggo nyak ngga ham
+S07_0056,S07,1,test,sing ilah sih,sing ilah sih
+S07_0078,S07,1,test,yo wong lah,yo wong lah
+S03_0194,S03,1,test,tapi dad,tapi dad
+S03_0070,S03,1,test,pas neng jagar tau,pas neng jagar tau
+S03_0243,S03,1,test,kawa,kawa
+S03_0274,S03,1,test,durung tau dad coba,durung tau dad coba
+S03_0287,S03,1,test,aku kuras banget,aku kuras banget
+S03_0300,S03,1,test,aku liga seneng,aku liga seneng
+S03_0329,S03,1,test,kane gak konco,kane gak konco
+S07_0095,S07,1,test,mah,mah
+S03_0309,S03,1,test,mangan,mangan
+S03_0092,S03,1,test,lan ora kesusus,lan ora kesusus
+S03_0245,S03,1,test,lan rodo beda,lan rodo beda
+S03_0273,S03,1,test,nek panganan gudeg,nek panganan gudeg
+S03_0278,S03,1,test,ngrasane hambar,ngrasane hambar
+S03_0362,S03,1,test,rasanya manis,rasanya manis
+S03_0317,S03,1,test,an luwih nyatuh,an luwih nyatuh
+S03_0128,S03,1,test,nah isari guna ke,nah isari guna ke
+S03_0155,S03,1,test,sing duwe,sing duwe
+S03_0210,S03,1,test,salah ya ya,salah ya ya
+S03_0223,S03,1,test,nanti ada rubelekannya,nanti ada rubelekannya
+S03_0252,S03,1,test,konglan nasi ngerengga,konglan nasi ngerengga
+S03_0331,S03,1,test,nengang gotangan ki,nengang gotangan ki
+S07_0044,S07,1,test,wong wong ego kaya,wong wong ego kaya
+S07_0054,S07,1,test,wongi,wongi
+S07_0061,S07,1,test,teru yo,teru yo
+S07_0090,S07,1,test,sing,sing
+S03_0319,S03,1,test,opo manen,opo manen
+S03_0108,S03,1,test,sino matematika,sino matematika
+S03_0149,S03,1,test,nek kerja perngteng,nek kerja perngteng
+S03_0365,S03,1,test,doko adonan aku sih,doko adonan aku sih
+S07_0074,S07,1,test,lek lah,lek lah
+S07_0106,S07,1,test,somba,somba
+S03_0074,S03,1,test,tantu nangkulah,tantu nangkulah
+S03_0222,S03,1,test,sing asal de erah,sing asal de erah
+S03_0261,S03,1,test,terasa nek kurang mankap,terasa nek kurang mankap
+S07_0047,S07,1,test,ok sih,ok sih
+S03_0109,S03,1,test,kalanya mikrologika,kalanya mikrologika
+S03_0118,S03,1,test,ngukar omat mati gak,ngukar omat mati gak
+S03_0120,S03,1,test,neng kuwi ngerutku,neng kuwi ngerutku
+S03_0159,S03,1,test,ngeng adep ditakanan,ngeng adep ditakanan
+S03_0199,S03,1,test,sing paling berkesan,sing paling berkesan
+S03_0226,S03,1,test,karo akhir wong,karo akhir wong
+S03_0272,S03,1,test,aku mani,aku mani
+S03_0280,S03,1,test,nek habipanganan gue,nek habipanganan gue
+S07_0065,S07,1,test,lan sum,lan sum
+S07_0079,S07,1,test,up,up
+S07_0103,S07,1,test,kayee,kayee
+S07_0105,S07,1,test,lapi wena,lapi wena
+S07_0114,S07,1,test,wih,wih
+S07_0116,S07,1,test,teri de,teri de
+S07_0128,S07,1,test,jurusan,jurusan
+S07_0129,S07,1,test,sistem informasi,sistem informasi
+S07_0131,S07,1,test,tapi wis,tapi wis
+S07_0132,S07,1,test,nono,nono
+S07_0133,S07,1,test,kopok aku ambil,kopok aku ambil
+S07_0134,S07,1,test,mel matakul ya,mel matakul ya
+S07_0136,S07,1,test,yo,yo
+S07_0137,S07,1,test,kokkok doy lah,kokkok doy lah
+S07_0139,S07,1,test,aku,aku
+S07_0140,S07,1,test,bah sih aku,bah sih aku
+S07_0141,S07,1,test,telak peluwa ngang,telak peluwa ngang
+S07_0142,S07,1,test,nah neng sih sewe nade,nah neng sih sewe nade
+S07_0143,S07,1,test,saya terus yo,saya terus yo
+S07_0144,S07,1,test,no prospek,no prospek
+S07_0147,S07,1,test,aku yo waya,aku yo waya
+S07_0151,S07,1,test,nake manok wong,nake manok wong
+S07_0152,S07,1,test,mene ya lah,mene ya lah
+S07_0153,S07,1,test,ya,ya
+S07_0154,S07,1,test,kito hai,kito hai
+S07_0155,S07,1,test,saya adik,saya adik
+S07_0156,S07,1,test,k yo es,k yo es
+S07_0158,S07,1,test,tus,tus
+S07_0159,S07,1,test,anak bisnis bisnis,anak bisnis bisnis
+S07_0160,S07,1,test,nisisisan kan,nisisisan kan
+S07_0161,S07,1,test,kaya,kaya
+S07_0163,S07,1,test,nah,nah
+S07_0164,S07,1,test,lek,lek
+S07_0168,S07,1,test,pasiku yo,pasiku yo
+S07_0170,S07,1,test,nek isoale,nek isoale
+S07_0171,S07,1,test,jujur ae kan,jujur ae kan
+S07_0179,S07,1,test,hontokhontoku,hontokhontoku
+S07_0180,S07,1,test,soaring,soaring
+S07_0181,S07,1,test,pangan nang kamar kono,pangan nang kamar kono
+S07_0182,S07,1,test,neng aku neng aku,neng aku neng aku
+S07_0183,S07,1,test,sus yo,sus yo
+S07_0184,S07,1,test,soke ternyataan otok,soke ternyataan otok
+S07_0185,S07,1,test,kus akhir enak sama,kus akhir enak sama
+S07_0186,S07,1,test,arkur dan,arkur dan
+S07_0187,S07,1,test,kaya sama aku bias,kaya sama aku bias
+S07_0188,S07,1,test,ske mung nek ya,ske mung nek ya
+S07_0189,S07,1,test,kaya peske mupu yo,kaya peske mupu yo
+S07_0191,S07,1,test,konolat,konolat
+S07_0192,S07,1,test,eh,eh
+S07_0193,S07,1,test,klus,klus
+S07_0194,S07,1,test,lek,lek
+S07_0196,S07,1,test,teri ku,teri ku
+S07_0197,S07,1,test,yo aku ambil,yo aku ambil
+S07_0198,S07,1,test,nah belpane sih,nah belpane sih
+S07_0199,S07,1,test,meng me,meng me
+S07_0200,S07,1,test,ane kan melamak organ,ane kan melamak organ
+S07_0201,S07,1,test,nek sija sih pokok,nek sija sih pokok
+S07_0202,S07,1,test,pakus nang,pakus nang
+S07_0203,S07,1,test,portofo liyos,portofo liyos
+S07_0204,S07,1,test,kifir,kifir
+S07_0205,S07,1,test,ben is,ben is
+S07_0206,S07,1,test,sok karo coba,sok karo coba
+S07_0207,S07,1,test,nanti ya ya,nanti ya ya
+S07_0210,S07,1,test,sane lah,sane lah
+S07_0211,S07,1,test,entamun dhek kede yo,entamun dhek kede yo
+S07_0212,S07,1,test,alam dhurin lah lah,alam dhurin lah lah
+S07_0213,S07,1,test,kak jadak kuwi,kak jadak kuwi
+S07_0214,S07,1,test,temen da mango pasit,temen da mango pasit
+S07_0215,S07,1,test,if gak beden,if gak beden
+S07_0216,S07,1,test,koyo mengarah,koyo mengarah
+S07_0217,S07,1,test,aku,aku
+S07_0218,S07,1,test,aku ke,aku ke
+S07_0219,S07,1,test,jalan yang penting,jalan yang penting
+S07_0220,S07,1,test,nah dan,nah dan
+S07_0221,S07,1,test,bibahe ngono lo,bibahe ngono lo
+S07_0222,S07,1,test,jadi,jadi
+S07_0223,S07,1,test,yo,yo
+S07_0224,S07,1,test,pakusnya,pakusnya
+S07_0225,S07,1,test,men teman aku,men teman aku
+S07_0227,S07,1,test,temun teman,temun teman
+S07_0228,S07,1,test,nek ketku sih sen,nek ketku sih sen
+S07_0229,S07,1,test,aku iku,aku iku
+S07_0231,S07,1,test,kaya tak dongo,kaya tak dongo
+S07_0232,S07,1,test,dong goe nek kan,dong goe nek kan
+S07_0233,S07,1,test,keng,keng
+S07_0234,S07,1,test,aku no si,aku no si
+S07_0235,S07,1,test,kalus ing,kalus ing
+S07_0236,S07,1,test,anak lan tau,anak lan tau
+S07_0237,S07,1,test,bab yo jika art,bab yo jika art
+S07_0238,S07,1,test,kani ya no no yo,kani ya no no yo
+S07_0239,S07,1,test,kakek,kakek
+S07_0240,S07,1,test,gogo ngokos kabe,gogo ngokos kabe
+S07_0241,S07,1,test,bese tangan aku ya,bese tangan aku ya
+S07_0242,S07,1,test,yo ua lak neng,yo ua lak neng
+S07_0243,S07,1,test,aku ana,aku ana
+S07_0244,S07,1,test,susaku tomuk,susaku tomuk
+S07_0245,S07,1,test,mengen akhir aku,mengen akhir aku
+S07_0246,S07,1,test,due,due
+S07_0247,S07,1,test,donggo dunggo,donggo dunggo
+S07_0248,S07,1,test,tare dina wes,tare dina wes
+S07_0249,S07,1,test,sd dan tango,sd dan tango
+S07_0250,S07,1,test,mendemendeket ngono yo,mendemendeket ngono yo
+S07_0251,S07,1,test,terus,terus
+S07_0252,S07,1,test,sengengeng,sengengeng
+S07_0253,S07,1,test,kadang,kadang
+S07_0254,S07,1,test,njeng,njeng
+S07_0255,S07,1,test,waling kesan,waling kesan
+S07_0256,S07,1,test,ngeng seneng kan,ngeng seneng kan
+S07_0257,S07,1,test,kluik lho,kluik lho
+S07_0258,S07,1,test,semasa kuliah,semasa kuliah
+S07_0259,S07,1,test,liyago,liyago
+S07_0260,S07,1,test,terah aku iku,terah aku iku
+S07_0261,S07,1,test,go karna,go karna
+S07_0262,S07,1,test,nang ye,nang ye
+S07_0263,S07,1,test,atim lah,atim lah
+S07_0264,S07,1,test,nah oh iku,nah oh iku
+S07_0265,S07,1,test,aku it aku ya,aku it aku ya
+S07_0266,S07,1,test,aku aku ya,aku aku ya
+S07_0267,S07,1,test,jaju bedan aku soalnya,jaju bedan aku soalnya
+S07_0268,S07,1,test,terkeh ada isu denga,terkeh ada isu denga
+S07_0269,S07,1,test,nilah,nilah
+S07_0270,S07,1,test,wah ego,wah ego
+S07_0272,S07,1,test,aku yo,aku yo
+S07_0273,S07,1,test,peng ono dewe,peng ono dewe
+S07_0274,S07,1,test,nah mga aku kaya,nah mga aku kaya
+S07_0275,S07,1,test,kakeh sa,kakeh sa
+S07_0276,S07,1,test,aku bisa,aku bisa
+S07_0277,S07,1,test,nah,nah
+S07_0278,S07,1,test,sah,sah
+S07_0279,S07,1,test,sus,sus
+S07_0280,S07,1,test,seng ngeng iku anbe,seng ngeng iku anbe
+S07_0281,S07,1,test,tapi efa dihal yo,tapi efa dihal yo
+S07_0282,S07,1,test,nah,nah
+S07_0283,S07,1,test,kasih,kasih
+S07_0284,S07,1,test,aku,aku
+S07_0285,S07,1,test,yo deu,yo deu
+S07_0286,S07,1,test,kaya mis,kaya mis
+S07_0287,S07,1,test,nah mikis bilin,nah mikis bilin
+S07_0288,S07,1,test,keng,keng
+S07_0289,S07,1,test,ummm,ummm
+S07_0290,S07,1,test,prasane ugo yo,prasane ugo yo
+S07_0291,S07,1,test,jampur jampur,jampur jampur
+S07_0292,S07,1,test,nurugai telas,nurugai telas
+S07_0293,S07,1,test,sik,sik
+S07_0294,S07,1,test,yo,yo
+S07_0295,S07,1,test,aku gak rogo,aku gak rogo
+S07_0296,S07,1,test,sih kan sih,sih kan sih
+S07_0297,S07,1,test,tapi,tapi
+S07_0298,S07,1,test,aku emo,aku emo
+S07_0299,S07,1,test,aku kayak ngelek,aku kayak ngelek
+S07_0300,S07,1,test,alah wouda,alah wouda
+S07_0301,S07,1,test,karena te ing,karena te ing
+S07_0302,S07,1,test,nono dhek kayak,nono dhek kayak
+S07_0303,S07,1,test,weh,weh
+S07_0304,S07,1,test,kaya ito tak,kaya ito tak
+S07_0305,S07,1,test,nah tapi di,nah tapi di
+S07_0306,S07,1,test,bahe,bahe
+S07_0307,S07,1,test,gak,gak
+S07_0308,S07,1,test,es itu ne,es itu ne
+S07_0309,S07,1,test,kakakak,kakakak
+S07_0310,S07,1,test,sak sih dodan,sak sih dodan
+S07_0311,S07,1,test,padel aku,padel aku
+S07_0312,S07,1,test,aku sing tewe,aku sing tewe
+S07_0313,S07,1,test,kete ego aku sing,kete ego aku sing
+S07_0314,S07,1,test,jadi ya,jadi ya
+S07_0315,S07,1,test,jual,jual
+S07_0316,S07,1,test,yo,yo
+S07_0317,S07,1,test,muh,muh
+S07_0318,S07,1,test,aya dego kayanya,aya dego kayanya
+S07_0319,S07,1,test,keh datar,keh datar
+S07_0320,S07,1,test,neng lho ten,neng lho ten
+S07_0321,S07,1,test,pada li,pada li
+S07_0322,S07,1,test,go ya aku ya,go ya aku ya
+S07_0323,S07,1,test,tero tego,tero tego
+S07_0324,S07,1,test,aku,aku
+S07_0325,S07,1,test,jadi ya me koncoh,jadi ya me koncoh
+S07_0326,S07,1,test,sing wohho wa,sing wohho wa
+S07_0327,S07,1,test,aku ya ya ya suposu,aku ya ya ya suposu
+S07_0328,S07,1,test,waya pono be,waya pono be
+S07_0329,S07,1,test,tumanya,tumanya
+S07_0330,S07,1,test,nah neng babas,nah neng babas
+S07_0331,S07,1,test,ku ku iku sedar ya ya,ku ku iku sedar ya ya
+S07_0332,S07,1,test,jadi,jadi
+S07_0333,S07,1,test,aku pasiku,aku pasiku
+S07_0334,S07,1,test,gogo anak naksun,gogo anak naksun
+S07_0335,S07,1,test,pet nang usur nang,pet nang usur nang
+S07_0336,S07,1,test,neng kaka dhewe,neng kaka dhewe
+S07_0337,S07,1,test,sing,sing
+S07_0338,S07,1,test,ya,ya
+S07_0339,S07,1,test,terus lah itu yang,terus lah itu yang
+S07_0340,S07,1,test,nampak leng aku ya,nampak leng aku ya
+S07_0342,S07,1,test,burut mak,burut mak
+S07_0343,S07,1,test,kanane sing,kanane sing
+S07_0344,S07,1,test,mbaling tak suka,mbaling tak suka
+S07_0347,S07,1,test,neng ngel ki,neng ngel ki
+S07_0349,S07,1,test,nah lapan,nah lapan
+S07_0350,S07,1,test,el a a teni,el a a teni
+S07_0351,S07,1,test,nekok,nekok
+S07_0352,S07,1,test,terban nek nek oh,terban nek nek oh
+S07_0353,S07,1,test,munggo bas munggo mas,munggo bas munggo mas
+S07_0354,S07,1,test,sih cuma aku,sih cuma aku
+S07_0355,S07,1,test,kudegis pelai sijan,kudegis pelai sijan
+S07_0356,S07,1,test,yo usah aku,yo usah aku
+S07_0357,S07,1,test,sono banget sih,sono banget sih
+S07_0358,S07,1,test,loro,loro
+S07_0359,S07,1,test,hala panjok,hala panjok
+S07_0360,S07,1,test,anya aku suwen nek ya,anya aku suwen nek ya
+S07_0361,S07,1,test,tumah,tumah
+S07_0362,S07,1,test,apa a,apa a
+S07_0363,S07,1,test,oh,oh
+S07_0364,S07,1,test,mari paling,mari paling
+S07_0365,S07,1,test,saku,saku
+S07_0366,S07,1,test,an bare,an bare
+S07_0367,S07,1,test,suseng no ya,suseng no ya
+S07_0368,S07,1,test,koli aik,koli aik
+S07_0369,S07,1,test,iku,iku
+S07_0370,S07,1,test,nah enak enak,nah enak enak
+S07_0371,S07,1,test,jadi ya ya,jadi ya ya
+S07_0372,S07,1,test,soba kadang,soba kadang
+S07_0373,S07,1,test,hal apa a,hal apa a
+S07_0374,S07,1,test,jadi bi oh,jadi bi oh
+S07_0375,S07,1,test,kakeh ya iku sih,kakeh ya iku sih
+S07_0376,S07,1,test,aku,aku
+S07_0377,S07,1,test,seneng ngoro iku,seneng ngoro iku
+S07_0378,S07,1,test,teng,teng
+S07_0379,S07,1,test,we makanan,we makanan
+S07_0380,S07,1,test,njanku ka jokal,njanku ka jokal
+S07_0381,S07,1,test,aku ngak jenengnya,aku ngak jenengnya
+S07_0382,S07,1,test,ane warga,ane warga
+S07_0383,S07,1,test,nah oh ya,nah oh ya
+S07_0384,S07,1,test,yo let nek,yo let nek
+S07_0385,S07,1,test,siku kan koyo anak,siku kan koyo anak
+S07_0386,S07,1,test,aku orang waru sing,aku orang waru sing
+S07_0387,S07,1,test,gita lame yo,gita lame yo
+S07_0388,S07,1,test,dakak,dakak
+S07_0389,S07,1,test,neng,neng
+S07_0390,S07,1,test,jurus yang jurus,jurus yang jurus
+S07_0391,S07,1,test,cen ngurah ngono,cen ngurah ngono
+S07_0392,S07,1,test,han tin sisan kan,han tin sisan kan
+S07_0393,S07,1,test,nah aku ya,nah aku ya
+S07_0394,S07,1,test,aku seneng iku weng,aku seneng iku weng
+S07_0395,S07,1,test,nk siwan aku sih,nk siwan aku sih
+S07_0396,S07,1,test,tapi mergo tau,tapi mergo tau
+S07_0397,S07,1,test,ana,ana
+S07_0398,S07,1,test,arang ing ngengan tep cuma,arang ing ngengan tep cuma
+S07_0399,S07,1,test,aku kaes nek ya,aku kaes nek ya
+S07_0400,S07,1,test,warga,warga
+S07_0401,S07,1,test,warong,warong
+S07_0402,S07,1,test,nak aku ya,nak aku ya
+S07_0403,S07,1,test,nah,nah
+S07_0404,S07,1,test,kali halis ibuk,kali halis ibuk
+S07_0405,S07,1,test,udane bugo halankan,udane bugo halankan
+S07_0406,S07,1,test,yaku lah lah,yaku lah lah
+S07_0407,S07,1,test,nang ikang aku gak sih,nang ikang aku gak sih
+S07_0408,S07,1,test,seneng batel yo,seneng batel yo
+S07_0409,S07,1,test,piasanya banget,piasanya banget
+S07_0411,S07,1,test,dicur,dicur
+S07_0413,S07,1,test,halo lek makan,halo lek makan
+S07_0414,S07,1,test,kaneko labi suka,kaneko labi suka
+S07_0415,S07,1,test,aku naga nek,aku naga nek
+S07_0416,S07,1,test,tangan,tangan
+S07_0417,S07,1,test,tok senel e toga,tok senel e toga
+S07_0418,S07,1,test,baru puluh,baru puluh
+S07_0419,S07,1,test,aku yo tergak,aku yo tergak
+S07_0420,S07,1,test,dan dong sih ya,dan dong sih ya
+S07_0421,S07,1,test,maksok badan,maksok badan
+S07_0422,S07,1,test,pikankan aku,pikankan aku
+S07_0423,S07,1,test,pandang lukeh seneng,pandang lukeh seneng
+S07_0424,S07,1,test,nak do karipu sih,nak do karipu sih
+S07_0425,S07,1,test,toma,toma
+S07_0426,S07,1,test,lek,lek
+S07_0427,S07,1,test,aku,aku
+S07_0428,S07,1,test,yo ya masak subke,yo ya masak subke
+S07_0429,S07,1,test,kita ngane terkenal,kita ngane terkenal
+S07_0430,S07,1,test,untung cuma lah,untung cuma lah
+S07_0431,S07,1,test,aku,aku
+S07_0432,S07,1,test,pelpadik keisung beda,pelpadik keisung beda
+S07_0433,S07,1,test,kono baik ilga,kono baik ilga
+S07_0434,S07,1,test,kijung becok becak ngak,kijung becok becak ngak
+S07_0435,S07,1,test,yo wong wong kore,yo wong wong kore
+S07_0436,S07,1,test,ya ngono,ya ngono
+S07_0437,S07,1,test,seng tak bare,seng tak bare
+S07_0438,S07,1,test,lek,lek
+S07_0440,S07,1,test,ya,ya
+S07_0442,S07,1,test,ekok iki,ekok iki
+S07_0443,S07,1,test,k,k
+S07_0444,S07,1,test,polahnya aku,polahnya aku
+S07_0447,S07,1,test,an mikro aku ya,an mikro aku ya
+S07_0448,S07,1,test,jadi sing,jadi sing
+S07_0449,S07,1,test,ting bareh sing tangan,ting bareh sing tangan
+S07_0450,S07,1,test,ternek kare kogo,ternek kare kogo
+S07_0451,S07,1,test,aku anak,aku anak
+S07_0452,S07,1,test,nak cenggan ini tehok,nak cenggan ini tehok
+S07_0453,S07,1,test,kote war iku,kote war iku
+S07_0454,S07,1,test,go ari,go ari
+S07_0455,S07,1,test,kaya ada ising cekarta,kaya ada ising cekarta
+S07_0456,S07,1,test,nihan cirakal kuwi,nihan cirakal kuwi
+S07_0457,S07,1,test,so neng mas,so neng mas
+S07_0458,S07,1,test,nah nah nah nah tak kudeg,nah nah nah nah tak kudeg
+S07_0459,S07,1,test,aku,aku
+S07_0460,S07,1,test,wena wongat aku,wena wongat aku
+S07_0461,S07,1,test,kote dhembar rewa,kote dhembar rewa
+S07_0462,S07,1,test,kaya do enak,kaya do enak
+S07_0463,S07,1,test,punnek kes,punnek kes
+S07_0464,S07,1,test,somba,somba
+S07_0465,S07,1,test,teripa disuak,teripa disuak
+S07_0466,S07,1,test,sud danan dal gue,sud danan dal gue
+S07_0467,S07,1,test,halesurok,halesurok
+S07_0468,S07,1,test,oh yo yo,oh yo yo
+S07_0469,S07,1,test,kakkak cahri kue kue,kakkak cahri kue kue
+S07_0470,S07,1,test,dajing ora uwa,dajing ora uwa
+S07_0471,S07,1,test,aku suwe nang pokok,aku suwe nang pokok
+S07_0472,S07,1,test,ku banget,ku banget
+S07_0473,S07,1,test,pak rojak cinggo,pak rojak cinggo
+S07_0474,S07,1,test,kale,kale
+S07_0475,S07,1,test,ngentuk,ngentuk
+S07_0476,S07,1,test,tapi,tapi
+S07_0477,S07,1,test,aku,aku
+S07_0478,S07,1,test,nosih bubara pahoran,nosih bubara pahoran
+S07_0479,S07,1,test,sing gak tenang gak,sing gak tenang gak
+S07_0480,S07,1,test,ru tak tingga deko,ru tak tingga deko
+S07_0481,S07,1,test,wono ten,wono ten
+S07_0482,S07,1,test,aku su,aku su
+S07_0483,S07,1,test,wanaan pad tau,wanaan pad tau
+S07_0484,S07,1,test,tak hisan uha ini,tak hisan uha ini
+S07_0485,S07,1,test,kikikik,kikikik
+S07_0486,S07,1,test,menge,menge
+S07_0487,S07,1,test,an betus robo,an betus robo
+S07_0488,S07,1,test,go yo iki,go yo iki
+S07_0489,S07,1,test,neng,neng
+S07_0490,S07,1,test,meneg tenengan,meneg tenengan
+S07_0491,S07,1,test,nek ku,nek ku
+S07_0492,S07,1,test,mengengeng,mengengeng
+S07_0493,S07,1,test,mengengeng,mengengeng
+S07_0494,S07,1,test,belo,belo
+S07_0495,S07,1,test,sb,sb
+S07_0496,S07,1,test,sboygo,sboygo
+S07_0497,S07,1,test,ikok tutur enak,ikok tutur enak
+S07_0498,S07,1,test,ikok ono neng jemu,ikok ono neng jemu
+S07_0499,S07,1,test,meritung banget,meritung banget
+S07_0500,S07,1,test,aku seneng no seneng,aku seneng no seneng
+S07_0501,S07,1,test,nek turap,nek turap
+S07_0502,S07,1,test,kaya sih,kaya sih
+S07_0503,S07,1,test,nah no asi sen an,nah no asi sen an
+S07_0504,S07,1,test,meng,meng
+S07_0505,S07,1,test,aku,aku
+S07_0506,S07,1,test,go iki a,go iki a
+S07_0507,S07,1,test,kufret sih,kufret sih
+S07_0508,S07,1,test,terangnya,terangnya
+S07_0509,S07,1,test,jemet sih,jemet sih
+S07_0510,S07,1,test,ajar aku utambi jambi,ajar aku utambi jambi
+S07_0511,S07,1,test,njut aja,njut aja
+S07_0512,S07,1,test,aku dhejoba,aku dhejoba
+S07_0513,S07,1,test,sik ikk dhek ikk,sik ikk dhek ikk
+S07_0514,S07,1,test,tapi yo,tapi yo
+S07_0515,S07,1,test,bih nyong pengalih,bih nyong pengalih
+S07_0516,S07,1,test,tapi jam biar,tapi jam biar
+S07_0517,S07,1,test,coh baik,coh baik
+S07_0518,S07,1,test,oba yo,oba yo
+S07_0519,S07,1,test,aku ngosih,aku ngosih
+S07_0520,S07,1,test,suh,suh
+S07_0521,S07,1,test,kaya,kaya
+S07_0522,S07,1,test,kanti,kanti
+S07_0523,S07,1,test,k mon aku,k mon aku
+S07_0524,S07,1,test,yo leko nggeng salah,yo leko nggeng salah
+S07_0525,S07,1,test,ya ya ya,ya ya ya
+S07_0526,S07,1,test,kasi,kasi
+S07_0527,S07,1,test,aku aksi ya,aku aksi ya
+S03_0122,S03,1,test,kanggo masai depan,kanggo masai depan
+S03_0174,S03,1,test,sabandi no kan ketemu,sabandi no kan ketemu
+S03_0221,S03,1,test,ok teman aku wong,ok teman aku wong
+S03_0257,S03,1,test,sambil neng penganan,sambil neng penganan
+S03_0291,S03,1,test,panganan sing hambar,panganan sing hambar
+S03_0188,S03,1,test,ng bali nyok konco,ng bali nyok konco
+S03_0338,S03,1,test,aku tau tau tau,aku tau tau tau
+S03_0126,S03,1,test,kapi ilmu sing tango,kapi ilmu sing tango
+S03_0136,S03,1,test,aku nyoba,aku nyoba
+S03_0240,S03,1,test,kolite sumakraku,kolite sumakraku
+S03_0068,S03,1,test,saya kegis kegiskanku,saya kegis kegiskanku
+S03_0085,S03,1,test,jak no tugas,jak no tugas
+S03_0088,S03,1,test,aku iso wisantai,aku iso wisantai
+S03_0137,S03,1,test,koba aku hal,koba aku hal
+S03_0184,S03,1,test,garb tugas,garb tugas
+S03_0185,S03,1,test,tapi yo karbedo lan,tapi yo karbedo lan
+S03_0211,S03,1,test,isok oliyah,isok oliyah
+S07_0046,S07,1,test,aku sengeke deo,aku sengeke deo
+S03_0256,S03,1,test,aku seneng no bay,aku seneng no bay
+S03_0161,S03,1,test,lan awak busing dad,lan awak busing dad
+S03_0168,S03,1,test,kangok kerja mingko,kangok kerja mingko
+S03_0233,S03,1,test,jadi konco jadaku,jadi konco jadaku
+S03_0292,S03,1,test,terbiasanya pungam bayi,terbiasanya pungam bayi
+S03_0313,S03,1,test,aku rasanya,aku rasanya
+S03_0330,S03,1,test,aku kadang man,aku kadang man
+S03_0154,S03,1,test,konco koncoannya,konco koncoannya
+S03_0192,S03,1,test,nekok karo konco konco,nekok karo konco konco
+S03_0251,S03,1,test,nek kulit warun pantal,nek kulit warun pantal
+S14_0013,S14,1,test,karengnya tam por,karengnya tam por
+S03_0141,S03,1,test,dolan bareng konco,dolan bareng konco
+S03_0255,S03,1,test,makanan sempetus,makanan sempetus
+S03_0271,S03,1,test,maju macem banan,maju macem banan
+S07_0051,S07,1,test,aku nang selopu ya,aku nang selopu ya
+S03_0121,S03,1,test,so beda iki penting banget,so beda iki penting banget
+S03_0160,S03,1,test,menyenur seke masalah,menyenur seke masalah
+S03_0208,S03,1,test,asmeng buk kampus,asmeng buk kampus
+S03_0227,S03,1,test,tuk komo cemajim dhe era,tuk komo cemajim dhe era
+S03_0264,S03,1,test,jual paling ora tak senengi,jual paling ora tak senengi
+S03_0270,S03,1,test,aku sih kemnya opo,aku sih kemnya opo
+S03_0344,S03,1,test,kuet adhkuin,kuet adhkuin
+S03_0115,S03,1,test,kakaruhu akeh,kakaruhu akeh
+S03_0198,S03,1,test,salah sih sih kejadian,salah sih sih kejadian
+S03_0236,S03,1,test,sing paling tak seneng ni,sing paling tak seneng ni
+S03_0237,S03,1,test,aku dina ngerenda,aku dina ngerenda
+S03_0335,S03,1,test,nek gak nangan,nek gak nangan
+S07_0045,S07,1,test,lan padang padi,lan padang padi
+S07_0048,S07,1,test,hung mung iku,hung mung iku
+S03_0064,S03,1,test,biasannya tak kawit turu,biasannya tak kawit turu
+S03_0204,S03,1,test,aku isih seneng aktarnat,aku isih seneng aktarnat
+S03_0284,S03,1,test,baru bumbu sing pas,baru bumbu sing pas
+S03_0306,S03,1,test,panganan neng kanan,panganan neng kanan
+S03_0311,S03,1,test,aku yu spiasa banget,aku yu spiasa banget
+S03_0350,S03,1,test,kasanya manis,kasanya manis
+S07_0050,S07,1,test,nah pas,nah pas
+S03_0119,S03,1,test,nah teknologi,nah teknologi
+S03_0202,S03,1,test,dino pertama kuliah sih,dino pertama kuliah sih
+S03_0246,S03,1,test,jadi pas banget,jadi pas banget
+S03_0265,S03,1,test,sak janio rong nosik,sak janio rong nosik
+S03_0295,S03,1,test,teng terus ini lu em,teng terus ini lu em
+S03_0084,S03,1,test,merkokok kuliah,merkokok kuliah
+S03_0150,S03,1,test,ngeng turajar aja raksa raksas,ngeng turajar aja raksa raksas
+S03_0290,S03,1,test,nek nemur,nek nemur
+S03_0305,S03,1,test,mulai tekwane teksture,mulai tekwane teksture
+S07_0009,S07,1,test,terus isang,terus isang
+S07_0064,S07,1,test,dang hidu ru yo,dang hidu ru yo
+S03_0047,S03,1,test,terbar kanis asih,terbar kanis asih
+S03_0117,S03,1,test,aku iseng gak pukes seneng ku,aku iseng gak pukes seneng ku
+S03_0129,S03,1,test,nek ngongga wis wis waktu,nek ngongga wis wis waktu
+S03_0219,S03,1,test,mete karo limpungan sekolah,mete karo limpungan sekolah
+S03_0354,S03,1,test,biasan biasuku kembali,biasan biasuku kembali
+S03_0367,S03,1,test,men tegani,men tegani
+S07_0082,S07,1,test,wego iku,wego iku
+S03_0180,S03,1,test,tepat aku,tepat aku
+S03_0348,S03,1,test,kereun gak selain namas,kereun gak selain namas
+S03_0363,S03,1,test,dekos lanan es,dekos lanan es
+S03_0046,S03,1,test,kuang aku spriasa pengguliah,kuang aku spriasa pengguliah
+S03_0183,S03,1,test,aku kaya dan bareng,aku kaya dan bareng
+S03_0260,S03,1,test,nek gak ono sambil ku,nek gak ono sambil ku
+S03_0346,S03,1,test,sing bentu aku seki,sing bentu aku seki
+S03_0347,S03,1,test,nang duwe,nang duwe
+S07_0089,S07,1,test,ngalamin gula,ngalamin gula
+S07_0107,S07,1,test,go yo sop,go yo sop
+S03_0267,S03,1,test,buh pengalanan terentu,buh pengalanan terentu
+S03_0296,S03,1,test,tapi ya tetep tangan,tapi ya tetep tangan
+S03_0341,S03,1,test,nanti cijanya nesta air aku,nanti cijanya nesta air aku
+S07_0060,S07,1,test,jadi aku saiki aku kaya,jadi aku saiki aku kaya
+S03_0138,S03,1,test,mulet aku melok,mulet aku melok
+S03_0276,S03,1,test,tapi aku kurang seneng,tapi aku kurang seneng
+S03_0021,S03,1,test,neng warga sibukan liane,neng warga sibukan liane
+S03_0049,S03,1,test,nengar tugas nengar turu aku,nengar tugas nengar turu aku
+S03_0080,S03,1,test,soalnya sesu emingku,soalnya sesu emingku
+S03_0083,S03,1,test,yaitan kulu main padet,yaitan kulu main padet
+S03_0334,S03,1,test,nobine atara resmi,nobine atara resmi
+S07_0035,S07,1,test,kegin yo,kegin yo
+S07_0099,S07,1,test,kikikik wong wong banget,kikikik wong wong banget
+S03_0031,S03,1,test,yah lan kerja terus,yah lan kerja terus
+S03_0146,S03,1,test,ngerja ngoduga saben mi,ngerja ngoduga saben mi
+S03_0358,S03,1,test,wek ya dadi olahe hasil,wek ya dadi olahe hasil
+S07_0057,S07,1,test,nah,nah
+S03_0106,S03,1,test,tero menit lan dokaku,tero menit lan dokaku
+S03_0323,S03,1,test,nara aku,nara aku
+S07_0003,S07,1,test,i ya be ono mongyem,i ya be ono mongyem
+S07_0052,S07,1,test,yo iki kaya aku aku aku akeh kaya,yo iki kaya aku aku aku akeh kaya
+S07_0067,S07,1,test,padel sih makan,padel sih makan
+S07_0081,S07,1,test,mengenang kan,mengenang kan
+S07_0083,S07,1,test,telam seming aku yo,telam seming aku yo
+S07_0111,S07,1,test,tapi yo,tapi yo
+S03_0063,S03,1,test,boku nong perjalanan,boku nong perjalanan
+S03_0364,S03,1,test,sus kurian,sus kurian
+S03_0065,S03,1,test,nek gak mergain no tugas,nek gak mergain no tugas
+S03_0131,S03,1,test,nah dan dan tung kerampung ke,nah dan dan tung kerampung ke
+S03_0203,S03,1,test,soalnya pasti ini ngepertama aku ya,soalnya pasti ini ngepertama aku ya
+S07_0034,S07,1,test,tok man tak piku,tok man tak piku
+S03_0356,S03,1,test,nek gak cahra cahraban ding,nek gak cahra cahraban ding
+S03_0370,S03,1,test,nara nge nubaku ektan,nara nge nubaku ektan
+S03_0215,S03,1,test,bak tu ku ya,bak tu ku ya
+S03_0059,S03,1,test,dego aku dadi lumayan patut,dego aku dadi lumayan patut
+S03_0102,S03,1,test,sajaku pulian lagi tep,sajaku pulian lagi tep
+S03_0190,S03,1,test,nceng karo mengetming ton bareng,nceng karo mengetming ton bareng
+S03_0207,S03,1,test,rasanya urudat tekan,rasanya urudat tekan
+S07_0087,S07,1,test,yobu yo,yobu yo
+S07_0072,S07,1,test,mule nangko sih,mule nangko sih
+S03_0096,S03,1,test,ganggo ku sap tugui,ganggo ku sap tugui
+S03_0169,S03,1,test,lanca renso cedakku,lanca renso cedakku
+S03_0302,S03,1,test,soale rasanya,soale rasanya
+S03_0177,S03,1,test,tercaya ngga tugas,tercaya ngga tugas
+S03_0206,S03,1,test,mak iku aku konco konco nyer,mak iku aku konco konco nyer
+S07_0058,S07,1,test,terusnya,terusnya
+S07_0092,S07,1,test,lek jumatiku,lek jumatiku
+S07_0098,S07,1,test,nek karo daik buh kuwak daik,nek karo daik buh kuwak daik
+S03_0093,S03,1,test,ya sanya aku menbet minton,ya sanya aku menbet minton
+S07_0039,S07,1,test,pas awal aku,pas awal aku
+S03_0024,S03,1,test,baling ora seminggu spisan,baling ora seminggu spisan
+S03_0112,S03,1,test,aku seneng banget,aku seneng banget
+S03_0054,S03,1,test,we kegiatan sing rodo pito,we kegiatan sing rodo pito
+S03_0275,S03,1,test,sak durung ik sak durunge,sak durung ik sak durunge
+S03_0332,S03,1,test,gawih swasane,gawih swasane
+S07_0073,S07,1,test,weh siya,weh siya
+S07_0096,S07,1,test,uhh banget banget,uhh banget banget
+S03_0089,S03,1,test,dan duwe waktu kanggo isih lahat,dan duwe waktu kanggo isih lahat
+S03_0111,S03,1,test,wotang adik komputer,wotang adik komputer
+S07_0023,S07,1,test,soalnya aku aku kaya soalnya neng,soalnya aku aku kaya soalnya neng
+S03_0105,S03,1,test,salam ngerutku bidang ini jajaj,salam ngerutku bidang ini jajaj
+S03_0349,S03,1,test,degstureng po,degstureng po
+S03_0100,S03,1,test,aku paling seneng ne akhir minggu,aku paling seneng ne akhir minggu
+S03_0103,S03,1,test,jurusannya teknik informatika,jurusannya teknik informatika
+S03_0345,S03,1,test,kuet tradisional,kuet tradisional
+S07_0018,S07,1,test,kongong dilakku iki kaya,kongong dilakku iki kaya
+S07_0062,S07,1,test,neng yu makan yo,neng yu makan yo
+S03_0196,S03,1,test,nah aku weh hobi sing polto,nah aku weh hobi sing polto
+S07_0014,S07,1,test,wake lapanase,wake lapanase
+S07_0066,S07,1,test,kertja,kertja
+S07_0070,S07,1,test,yo is ngono eh,yo is ngono eh
+S07_0055,S07,1,test,kapi saksa ne,kapi saksa ne
+S07_0069,S07,1,test,mangung ya yukar jadas,mangung ya yukar jadas
+S03_0123,S03,1,test,sale teknologi sih,sale teknologi sih
+S07_0086,S07,1,test,awak awa ya,awak awa ya
+S03_0164,S03,1,test,nek kerja nenggut tunian ya tak,nek kerja nenggut tunian ya tak
+S03_0369,S03,1,test,sing dolan nombon kulu aku mesti,sing dolan nombon kulu aku mesti
+S07_0077,S07,1,test,yo ngafi,yo ngafi
+S03_0052,S03,1,test,soalnya aku pengen banget ngelu wp,soalnya aku pengen banget ngelu wp
+S03_0191,S03,1,test,neng skipun bedu jurusannya,neng skipun bedu jurusannya
+S03_0205,S03,1,test,neng berit ketemu,neng berit ketemu
+S03_0091,S03,1,test,sukur wisatan ilui awal,sukur wisatan ilui awal
+S03_0095,S03,1,test,neng gak yung santi tork neng kos,neng gak yung santi tork neng kos
+S03_0097,S03,1,test,pak tugalun isih tenak gama nih,pak tugalun isih tenak gama nih
+S03_0038,S03,1,test,tapi we still have to focus on kadang miku,tapi we still have to focus on kadang miku
+S07_0004,S07,1,test,bagao aku ilahe neng soko ilah,bagao aku ilahe neng soko ilah
+S07_0125,S07,1,test,aku soalnya we see,aku soalnya we see
+S03_0094,S03,1,test,nek kak dolanan karo konco konco,nek kak dolanan karo konco konco
+S07_0025,S07,1,test,jadi yo blak ke any,jadi yo blak ke any
+S07_0071,S07,1,test,kerja ada resmele,kerja ada resmele
+S14_0005,S14,1,test,aku asfine soko soko yo,aku asfine soko soko yo
+S03_0078,S03,1,test,bak ditakko dina sing paling nyeneng ke,bak ditakko dina sing paling nyeneng ke
+S03_0124,S03,1,test,kirus dikono akeh neng akep bidang,kirus dikono akeh neng akep bidang
+S03_0353,S03,1,test,kuet lagi,kuet lagi
+S07_0038,S07,1,test,tadi kataku,tadi kataku
+S03_0044,S03,1,test,lan nyoba ngobangke kemampuan aku domingku,lan nyoba ngobangke kemampuan aku domingku
+S03_0067,S03,1,test,aku luwih aku seneng kegiatan kuliah,aku luwih aku seneng kegiatan kuliah
+S03_0079,S03,1,test,nurutku ya mesti saptusi,nurutku ya mesti saptusi
+S07_0030,S07,1,test,di omun it tik tok kan,di omun it tik tok kan
+S07_0026,S07,1,test,nengnya tak doktor doktor sebab,nengnya tak doktor doktor sebab
+S07_0084,S07,1,test,lek jareku ku hari,lek jareku ku hari
+S07_0085,S07,1,test,sak du sih,sak du sih
+S07_0100,S07,1,test,tapi lan sak doyo,tapi lan sak doyo
+S07_0101,S07,1,test,set,set
+S07_0104,S07,1,test,tans por dasi umu mego,tans por dasi umu mego
+S07_0110,S07,1,test,jadi iku aku anak jam jam dadan tuh sih seneng sepi,jadi iku aku anak jam jam dadan tuh sih seneng sepi
+S07_0113,S07,1,test,surame biasanya sih,surame biasanya sih
+S07_0115,S07,1,test,aku perampu goba jika,aku perampu goba jika
+S07_0117,S07,1,test,bok ke,bok ke
+S07_0118,S07,1,test,dia kan,dia kan
+S07_0119,S07,1,test,arta utara iki koyo ush,arta utara iki koyo ush
+S07_0120,S07,1,test,uh mbak tapi ya mbak ya,uh mbak tapi ya mbak ya
+S07_0121,S07,1,test,nek,nek
+S07_0122,S07,1,test,lek libur biasanya,lek libur biasanya
+S07_0123,S07,1,test,koyo jalan jalan,koyo jalan jalan
+S07_0124,S07,1,test,lan lah ambil,lan lah ambil
+S07_0126,S07,1,test,lek,lek
+S07_0127,S07,1,test,guliah iki aku,guliah iki aku
+S07_0130,S07,1,test,aku sih ngelih be es,aku sih ngelih be es
+S07_0135,S07,1,test,aku ambik jurusan aku,aku ambik jurusan aku
+S07_0138,S07,1,test,yo,yo
+S07_0145,S07,1,test,kerti yo ego,kerti yo ego
+S07_0146,S07,1,test,nah,nah
+S07_0149,S07,1,test,nah pas ni,nah pas ni
+S07_0150,S07,1,test,so kertu mau kimunan,so kertu mau kimunan
+S07_0157,S07,1,test,aku iseng semien kono sih ki,aku iseng semien kono sih ki
+S07_0162,S07,1,test,yo iso ala dari si,yo iso ala dari si
+S07_0167,S07,1,test,menghenghnghng,menghenghnghng
+S07_0169,S07,1,test,singat guga aku akeh lebih hal,singat guga aku akeh lebih hal
+S07_0172,S07,1,test,mas kuliah iku aku neng suro pilih ya,mas kuliah iku aku neng suro pilih ya
+S07_0173,S07,1,test,nah iku aku gak nek kosh,nah iku aku gak nek kosh
+S07_0174,S07,1,test,tapi aku iku,tapi aku iku
+S07_0175,S07,1,test,tinggal na,tinggal na
+S07_0176,S07,1,test,kuma yang diku,kuma yang diku
+S07_0177,S07,1,test,dan it di situ ku wamar ku ku werti pas,dan it di situ ku wamar ku ku werti pas
+S07_0178,S07,1,test,nget bakan sampai,nget bakan sampai
+S07_0190,S07,1,test,yo yow tempat ngung poli ngung,yo yow tempat ngung poli ngung
+S07_0195,S07,1,test,selain,selain
+S07_0208,S07,1,test,in kulak karo pang,in kulak karo pang
+S07_0209,S07,1,test,tusi,tusi
+S07_0226,S07,1,test,dan,dan
+S07_0230,S07,1,test,no anak kayak,no anak kayak
+S07_0271,S07,1,test,aduh,aduh
+S07_0341,S07,1,test,halo,halo
+S07_0345,S07,1,test,pas nge isu lah boy yo iku,pas nge isu lah boy yo iku
+S07_0346,S07,1,test,nah,nah
+S07_0410,S07,1,test,nah nanti ua nggis,nah nanti ua nggis
+S07_0412,S07,1,test,halo stya baik ku cihwan iku,halo stya baik ku cihwan iku
+S07_0439,S07,1,test,makanan khas ne erol,makanan khas ne erol
+S07_0441,S07,1,test,sing ngeruk kuwajib di joba,sing ngeruk kuwajib di joba
+S07_0445,S07,1,test,nah,nah
+S07_0446,S07,1,test,asalnya de jemper,asalnya de jemper
+S03_0055,S03,1,test,tapi aku iso nggung alam menajan alam,tapi aku iso nggung alam menajan alam
+S03_0098,S03,1,test,sak turu ngaming ngong ngga rap sing sibu mane,sak turu ngaming ngong ngga rap sing sibu mane
+S03_0113,S03,1,test,nah iseng gowe sesuatu,nah iseng gowe sesuatu
+S07_0017,S07,1,test,tuslek,tuslek
+S07_0031,S07,1,test,teru laya tikok kanari,teru laya tikok kanari
+S03_0071,S03,1,test,wia aku dufa aku seneng kegiatan maga,wia aku dufa aku seneng kegiatan maga
+S03_0101,S03,1,test,ku orang aku kiatan sing telalup adem,ku orang aku kiatan sing telalup adem
+S03_0314,S03,1,test,nah,nah
+S03_0025,S03,1,test,wis kesel mikro tugas gak dokerjaan,wis kesel mikro tugas gak dokerjaan
+S07_0059,S07,1,test,kuhh ya tenus lah,kuhh ya tenus lah
+S07_0063,S07,1,test,pangan titur,pangan titur
+S03_0077,S03,1,test,jadi yung sing wefti sipte,jadi yung sing wefti sipte
+S03_0030,S03,1,test,benur ya aramung kuliah,benur ya aramung kuliah
+S03_0072,S03,1,test,cijuranya kadang produk kesel,cijuranya kadang produk kesel
+S03_0073,S03,1,test,tapi aku untuk pengalaman kerja sing ora iso,tapi aku untuk pengalaman kerja sing ora iso
+S07_0040,S07,1,test,aku sekolahin ngeng jemmergan,aku sekolahin ngeng jemmergan
+S03_0069,S03,1,test,seng darah wui,seng darah wui
+S07_0010,S07,1,test,jidik lah mepandah pantas latan,jidik lah mepandah pantas latan
+S07_0001,S07,1,test,halo re jeneng ku alia,halo re jeneng ku alia
+S07_0019,S07,1,test,wong seng samdih lagi,wong seng samdih lagi
+S03_0058,S03,1,test,tapi sebenen ning kulah balik jagarta bandung,tapi sebenen ning kulah balik jagarta bandung
+S07_0022,S07,1,test,jadi ya woyo,jadi ya woyo
+S07_0020,S07,1,test,santi tapi yo kampang ngamu,santi tapi yo kampang ngamu
+S07_0028,S07,1,test,haha bias ki aku biasanya,haha bias ki aku biasanya
+S07_0102,S07,1,test,kaleng gak be ki,kaleng gak be ki
+S07_0097,S07,1,test,mua tak telah nene aku menekin,mua tak telah nene aku menekin
+S03_0081,S03,1,test,kampian sane loro kino kuwi luwis santai,kampian sane loro kino kuwi luwis santai
+S03_0316,S03,1,test,neng lah iku iku mat,neng lah iku iku mat
+S03_0041,S03,1,test,mercok ngg sebalama tempat ikas ing angg,mercok ngg sebalama tempat ikas ing angg
+S03_0048,S03,1,test,aku sinau cara nek frecepar ngomul yo,aku sinau cara nek frecepar ngomul yo
+S07_0027,S07,1,test,lek hobi yo,lek hobi yo
+S03_0018,S03,1,test,aku sekai main bedmintor,aku sekai main bedmintor
+S07_0002,S07,1,test,aku iki asale dari,aku iki asale dari
+S07_0007,S07,1,test,koyok soalnya iku betong,koyok soalnya iku betong
+S03_0162,S03,1,test,tergo magas,tergo magas
+S03_0116,S03,1,test,eng teknikin informatika,eng teknikin informatika
+S14_0016,S14,1,test,dewe anggo lo kariki,dewe anggo lo kariki
+S14_0057,S14,1,test,yo espeng kasane putel roto tauhat,yo espeng kasane putel roto tauhat
+S03_0060,S03,1,test,pale aku kudi som bagi waktu anak nangi kuliah,pale aku kudi som bagi waktu anak nangi kuliah
+S03_0104,S03,1,test,alasannya aku milih jurusan iki,alasannya aku milih jurusan iki
+S07_0005,S07,1,test,tapi aku sekolah iku neng temen,tapi aku sekolah iku neng temen
+S03_0023,S03,1,test,biasane aku menparen konco konco saukanku,biasane aku menparen konco konco saukanku
+S17_0015,S17,1,test,sak wis ikkabe wis siya,sak wis ikkabe wis siya
+S03_0056,S03,1,test,saiki aku lagi kuliah lagi tempe,saiki aku lagi kuliah lagi tempe
+S07_0076,S07,1,test,nah mula ngemole ke,nah mula ngemole ke
+S14_0026,S14,1,test,akele ya tangi nere tak susu kono,akele ya tangi nere tak susu kono
+S03_0013,S03,1,test,sifat iki banco aku baner opo mani pas kowi,sifat iki banco aku baner opo mani pas kowi
+S07_0011,S07,1,test,yo bengane eski disan cek de ambil,yo bengane eski disan cek de ambil
+S07_0033,S07,1,test,mahian iku lah iso de dikele,mahian iku lah iso de dikele
+S07_0049,S07,1,test,gokekeke kekekepecah fuk ngono lho,gokekeke kekekepecah fuk ngono lho
+S14_0001,S14,1,test,halo kanal no jeneng kuyen ngeh,halo kanal no jeneng kuyen ngeh
+S14_0018,S14,1,test,aku yo ok lah bisa lah ya,aku yo ok lah bisa lah ya
+S14_0024,S14,1,test,nekantung penisa durungetu rujampir on,nekantung penisa durungetu rujampir on
+S07_0112,S07,1,test,ya gak,ya gak
+S07_0008,S07,1,test,lan laya lan jumanake kuat,lan laya lan jumanake kuat
+S03_0043,S03,1,test,skeh kono aku mulai luwih sering sinau,skeh kono aku mulai luwih sering sinau
+S03_0007,S03,1,test,soale uwongirama dan panganan enak,soale uwongirama dan panganan enak
+S07_0075,S07,1,test,anok karjavan,anok karjavan
+S14_0028,S14,1,test,sia no waktu sarapan disel,sia no waktu sarapan disel
+S07_0013,S07,1,test,nah tapi leh soko yo yo,nah tapi leh soko yo yo
+S07_0036,S07,1,test,halulnya,halulnya
+S03_0026,S03,1,test,nengkat mintun ngurutku isengkawai pikiranku seger mane,nengkat mintun ngurutku isengkawai pikiranku seger mane
+S03_0034,S03,1,test,boktok kuwi aku seneng nubah macem macem hal,boktok kuwi aku seneng nubah macem macem hal
+S17_0055,S17,1,test,nakrasa tinau wes saya sori,nakrasa tinau wes saya sori
+S14_0025,S14,1,test,nek turu kemalaman yo tangine segan topang,nek turu kemalaman yo tangine segan topang
+S03_0087,S03,1,test,nekannya pas akhir minggu,nekannya pas akhir minggu
+S07_0024,S07,1,test,neng ya yow on ne,neng ya yow on ne
+S07_0165,S07,1,test,hal yang aku laku ini,hal yang aku laku ini
+S07_0166,S07,1,test,neng pas kuliah iki,neng pas kuliah iki
+S07_0348,S07,1,test,l,l
+S14_0036,S14,1,test,jadi pas wis jadak tangga waw we ngudai we,jadi pas wis jadak tangga waw we ngudai we
+S14_0068,S14,1,test,jurusan tekniki formatika,jurusan tekniki formatika
+S03_0051,S03,1,test,aku yo mulai fokus blajar kanggo tian luwukul ya,aku yo mulai fokus blajar kanggo tian luwukul ya
+S07_0037,S07,1,test,pas ini seneng biasanya yo,pas ini seneng biasanya yo
+S03_0037,S03,1,test,pas esempes sendre aku isi nubake hal,pas esempes sendre aku isi nubake hal
+S03_0029,S03,1,test,menurutku kegiatan goreng nyi nijip penting banget,menurutku kegiatan goreng nyi nijip penting banget
+S17_0056,S17,1,test,aku lan keluarga panjur siap siap mulai,aku lan keluarga panjur siap siap mulai
+S03_0035,S03,1,test,ale aku pengerti nggugiatan opo eseng menarik,ale aku pengerti nggugiatan opo eseng menarik
+S03_0042,S03,1,test,soale rasanya puguas me iso nemu iso paneng,soale rasanya puguas me iso nemu iso paneng
+S07_0016,S07,1,test,nang adasin desmu ngono yo,nang adasin desmu ngono yo
+S03_0053,S03,1,test,tadi sa pendmasas kodaku,tadi sa pendmasas kodaku
+S14_0006,S14,1,test,sikik neng bandung kuliah,sikik neng bandung kuliah
+S03_0045,S03,1,test,pas se se mah aku luwih aku emelor keneh sasi,pas se se mah aku luwih aku emelor keneh sasi
+S17_0067,S17,1,test,sak banjur e kekekeh tangginau dhewewe,sak banjur e kekekeh tangginau dhewewe
+S14_0004,S14,1,test,kadang si puse tapi yo diting mati ae,kadang si puse tapi yo diting mati ae
+S14_0067,S14,1,test,saiki aku lah nang institut teknologi bandung,saiki aku lah nang institut teknologi bandung
+S17_0040,S17,1,test,awane soya suwa soya adem lan sekir,awane soya suwa soya adem lan sekir
+S03_0027,S03,1,test,awak teti sehat dan biasane aku iso turu luwih nyenya,awak teti sehat dan biasane aku iso turu luwih nyenya
+S03_0022,S03,1,test,opo mane nek lagi akeh tugas kuliah karo poker cihane,opo mane nek lagi akeh tugas kuliah karo poker cihane
+S03_0039,S03,1,test,koyo melu olimpi adu metemat ikka karo serdese rama,koyo melu olimpi adu metemat ikka karo serdese rama
+S17_0032,S17,1,test,makatan cerita babagan kekatan gosapan dino,makatan cerita babagan kekatan gosapan dino
+S03_0016,S03,1,test,menegudku sing penting ku yo ralasun ngerah pas nemokusulitan,menegudku sing penting ku yo ralasun ngerah pas nemokusulitan
+S07_0080,S07,1,test,lek rising paling,lek rising paling
+S14_0082,S14,1,test,nek isih ora baham aku kuliah contoh sing luwih seterano,nek isih ora baham aku kuliah contoh sing luwih seterano
+S17_0009,S17,1,test,go ugo seneng biantu ngoriasi embuto ki,go ugo seneng biantu ngoriasi embuto ki
+S14_0075,S14,1,test,so komputer reku indahake petungan singake panu ad,so komputer reku indahake petungan singake panu ad
+S07_0043,S07,1,test,jah apa ya gak jepet ngono,jah apa ya gak jepet ngono
+S14_0060,S14,1,test,aku dhe mampir dhe se nangwarong kanggo sarapan,aku dhe mampir dhe se nangwarong kanggo sarapan
+S14_0015,S14,1,test,aku is senat dan bung dan bong k uu,aku is senat dan bung dan bong k uu
+S03_0009,S03,1,test,nirutku aku kuwi wong sing tangja wep dan ora nggampang nera,nirutku aku kuwi wong sing tangja wep dan ora nggampang nera
+S17_0047,S17,1,test,kong juga aku tepane keluarga kango kenan kenan ngak,kong juga aku tepane keluarga kango kenan kenan ngak
+S14_0062,S14,1,test,meteh deh anu juu ana,meteh deh anu juu ana
+S17_0082,S17,1,test,makatan diletepape akar npakarean pulw minang aku pot,makatan diletepape akar npakarean pulw minang aku pot
+S14_0041,S14,1,test,nek bengi turu jambi roh orang sti,nek bengi turu jambi roh orang sti
+S17_0058,S17,1,test,makatan cerita pengalaman pona lik oli pona laminyankan liurank,makatan cerita pengalaman pona lik oli pona laminyankan liurank
+S17_0050,S17,1,test,tapi tau apa turi turi tau lan kuwi jubapan nangnya,tapi tau apa turi turi tau lan kuwi jubapan nangnya
+S14_0011,S14,1,test,nek konco ne biasangan kuku paso yo aku melongan kuku peseco,nek konco ne biasangan kuku paso yo aku melongan kuku peseco
+S03_0015,S03,1,test,nek durung prasi ilga opakal no bezar aliane ngantinu meselu sih sing cocok,nek durung prasi ilga opakal no bezar aliane ngantinu meselu sih sing cocok
+S03_0017,S03,1,test,soalnya kadang kita mung butuh waktu luwihake kanggung ngerti lan nggram pengeyeses waktu,soalnya kadang kita mung butuh waktu luwihake kanggung ngerti lan nggram pengeyeses waktu
+S14_0042,S14,1,test,aku pengen turu luwih awal tapi kadang nokrcansing turu rampung,aku pengen turu luwih awal tapi kadang nokrcansing turu rampung
+S14_0064,S14,1,test,jepun sawe sedi turu di dalane malamutratu,jepun sawe sedi turu di dalane malamutratu
+S17_0007,S17,1,test,aku seneng mojyo lan sinau senajan wis dua,aku seneng mojyo lan sinau senajan wis dua
+S03_0011,S03,1,test,aku lebih seneng nyoba terus teripada ning kentu kestengatalan,aku lebih seneng nyoba terus teripada ning kentu kestengatalan
+S17_0012,S17,1,test,saya wisetai aku lan donget ngolan ngga ngga soalnya,saya wisetai aku lan donget ngolan ngga ngga soalnya
+S14_0022,S14,1,test,aku kudu kuduk kudang sing wane neng banget sementing iso ngin lang no rasap bosan,aku kudu kuduk kudang sing wane neng banget sementing iso ngin lang no rasap bosan
+S03_0033,S03,1,test,wek menbelgalan mencatur danoba halanya reyane,wek menbelgalan mencatur danoba halanya reyane
+S14_0045,S14,1,test,nek pas riburan kuliah aku seneng ngoron nek,nek pas riburan kuliah aku seneng ngoron nek
+S03_0012,S03,1,test,nek aku wis jajan jih arm garap sesuatu aku sah banget bet insurampung,nek aku wis jajan jih arm garap sesuatu aku sah banget bet insurampung
+S17_0063,S17,1,test,saya sih nek apa hewe siap aku makat mingin seko lah kanti se mangan,saya sih nek apa hewe siap aku makat mingin seko lah kanti se mangan
+S03_0032,S03,1,test,as sd aku seneng dolanan lan yo pahal hal anyar,as sd aku seneng dolanan lan yo pahal hal anyar
+S14_0052,S14,1,test,aku dewe butalki rakiracam bidu esok,aku dewe butalki rakiracam bidu esok
+S03_0036,S03,1,test,saben barestukola aku mesti dolananan jubu karo konco konco juta umangan disori,saben barestukola aku mesti dolananan jubu karo konco konco juta umangan disori
+S14_0032,S14,1,test,kampang kegangguwi ono habel,kampang kegangguwi ono habel
+S14_0002,S14,1,test,saiki aku lagi kuliah neng institut teknologi bandung,saiki aku lagi kuliah neng institut teknologi bandung
+S03_0019,S03,1,test,beneru ku menbet mington kuidadi cara kanggo istirahat teko sibukan liyane,beneru ku menbet mington kuidadi cara kanggo istirahat teko sibukan liyane
+S14_0009,S14,1,test,aku sih biasane nganggo boso indu,aku sih biasane nganggo boso indu
+S14_0010,S14,1,test,api yo karang kadang ngono poseson diket takantung konco nesopo,api yo karang kadang ngono poseson diket takantung konco nesopo
+S17_0068,S17,1,test,aku ngayetari pocaku cihana huro onko warna lan ujud,aku ngayetari pocaku cihana huro onko warna lan ujud
+S03_0005,S03,1,test,aku ya kudu adap tangsi karo pasal,aku ya kudu adap tangsi karo pasal
+S17_0011,S17,1,test,sabanti no aku tangi esok kero kero japa,sabanti no aku tangi esok kero kero japa
+S14_0049,S14,1,test,liburan weh aku turang bareng konco menyang lembang,liburan weh aku turang bareng konco menyang lembang
+S14_0085,S14,1,test,nanya yang kota rugi nyoba banget tenialesannya ora mung nyalain coba nge,nanya yang kota rugi nyoba banget tenialesannya ora mung nyalain coba nge
+S17_0049,S17,1,test,sawi semlak ngelaku aku lan kulur ke banjir lan cetir lan mangan bareng,sawi semlak ngelaku aku lan kulur ke banjir lan cetir lan mangan bareng
+S14_0030,S14,1,test,nah wis kesusus yo cuma cuma onbet terus lan seneng butal,nah wis kesusus yo cuma cuma onbet terus lan seneng butal
+S14_0034,S14,1,test,pas nelek jam loko wih suyep banget ya ya misih tau,pas nelek jam loko wih suyep banget ya ya misih tau
+S14_0039,S14,1,test,jangan waktu yo itu kasi indurun rampung itu anjudun manne,jangan waktu yo itu kasi indurun rampung itu anjudun manne
+S03_0014,S03,1,test,neng teknik informat kita soalnya akhir tugas lan masalahnya sing angel,neng teknik informat kita soalnya akhir tugas lan masalahnya sing angel
+S03_0008,S03,1,test,tau pengalaman urat aku bi aku dadi bi mandiri kan iso ngaturawa aku dhewe,tau pengalaman urat aku bi aku dadi bi mandiri kan iso ngaturawa aku dhewe
+S14_0055,S14,1,test,nanging satu lune butal a no sih cik konco sing rotuswe siap siap,nanging satu lune butal a no sih cik konco sing rotuswe siap siap
+S14_0056,S14,1,test,awaite bewe seneng tenin nang arap cepul dewe se ee actus,awaite bewe seneng tenin nang arap cepul dewe se ee actus
+S17_0030,S17,1,test,bidur aku dadi kurapa tangas sekaliku sgrubot daden ora kambak,bidur aku dadi kurapa tangas sekaliku sgrubot daden ora kambak
+S17_0023,S17,1,test,sa wis sekek ketan ing sekolah rampo aku muluh menyang ona,sa wis sekek ketan ing sekolah rampo aku muluh menyang ona
+S14_0074,S14,1,test,kontonnya aplikasi ngerti oposin dike tekpenggunuh,kontonnya aplikasi ngerti oposin dike tekpenggunuh
+S03_0010,S03,1,test,nek nama sesuatu sing aneh el aku bakal babos nal saiki nasi kipun betua to suwe,nek nama sesuatu sing aneh el aku bakal babos nal saiki nasi kipun betua to suwe
+S14_0021,S14,1,test,tapi sing paling aku seneng sih turu turu,tapi sing paling aku seneng sih turu turu
+S03_0004,S03,1,test,awal awal meranto biar keampang doroku soale aku do pisaka doku bareka,awal awal meranto biar keampang doroku soale aku do pisaka doku bareka
+S17_0078,S17,1,test,ban jur poca poca ngetungga sapturunge mulih lan pamekanti ittak teko,ban jur poca poca ngetungga sapturunge mulih lan pamekanti ittak teko
+S03_0020,S03,1,test,slan kuwi menbet mintaan yudadi tempat kanggo ngobrol karo konco konco,slan kuwi menbet mintaan yudadi tempat kanggo ngobrol karo konco konco
+S14_0014,S14,1,test,aku ngono lo kad suruh koyoan kuwi kasp banget,aku ngono lo kad suruh koyoan kuwi kasp banget
+S14_0019,S14,1,test,aku senengi dolan dolan cator,aku senengi dolan dolan cator
+S14_0053,S14,1,test,katurungnya mangkat aku nyabno cakeh panyung ombe duite,katurungnya mangkat aku nyabno cakeh panyung ombe duite
+S17_0003,S17,1,test,aku iku no mata keseng doen iku dolu anak,aku iku no mata keseng doen iku dolu anak
+S17_0024,S17,1,test,takan omaha kondrosa iki tekes pungi nangko iku rumah tangga,takan omaha kondrosa iki tekes pungi nangko iku rumah tangga
+S03_0028,S03,1,test,kadang habis main aku karo konco konco manantarung karo ngobrol ngagur nidul,kadang habis main aku karo konco konco manantarung karo ngobrol ngagur nidul
+S14_0044,S14,1,test,aku lah kenyoba ngurangi waktu tulanan penipunyi penduruh kului trator,aku lah kenyoba ngurangi waktu tulanan penipunyi penduruh kului trator
+S14_0080,S14,1,test,teng masalah seneng katun sutero nek cepunwe akeh kemung kita ncara kanggo ngrampung noe,teng masalah seneng katun sutero nek cepunwe akeh kemung kita ncara kanggo ngrampung noe
+S03_0006,S03,1,test,lan budaya jawa sing peto banget karo nama mah tapi suyus weh aku dadik rasan nang solok,lan budaya jawa sing peto banget karo nama mah tapi suyus weh aku dadik rasan nang solok
+S03_0003,S03,1,test,pengguluku itu masuk propensi sing isik ketenggalan banget makane aku melis kola nampak lojawa,pengguluku itu masuk propensi sing isik ketenggalan banget makane aku melis kola nampak lojawa
+S17_0025,S17,1,test,aku nyia pake makam ngebasih ngomah lan ngolak konyuk bakar dian umah liane,aku nyia pake makam ngebasih ngomah lan ngolak konyuk bakar dian umah liane
+S17_0065,S17,1,test,sari sepojak kojak tak aku nyambotewe ekan times melan salah,sari sepojak kojak tak aku nyambotewe ekan times melan salah
+S14_0033,S14,1,test,nya awalnya sih awalnya ya rameksa pesan setelah eee cepul malah katorusan lho video,nya awalnya sih awalnya ya rameksa pesan setelah eee cepul malah katorusan lho video
+S14_0037,S14,1,test,ngelosa iki aku nyoba njitil tugas tuyo awal kareng yo isiku dung melawan rasam alas,ngelosa iki aku nyoba njitil tugas tuyo awal kareng yo isiku dung melawan rasam alas
+S17_0036,S17,1,test,aku usen nampang on amarga wiswui ora telan perang kuluwarga,aku usen nampang on amarga wiswui ora telan perang kuluwarga
+S14_0083,S14,1,test,tapi ne weswe nyoba lan tetep ngguntu aku biasanya nggun bukan karo konco,tapi ne weswe nyoba lan tetep ngguntu aku biasanya nggun bukan karo konco
+S03_0002,S03,1,test,kuas liyane teko kongku luwus umatra tapi pas esempah aku merantau nang solo cebo tengah,kuas liyane teko kongku luwus umatra tapi pas esempah aku merantau nang solo cebo tengah
+S14_0012,S14,1,test,neng ora paham biasane nganggo bosu Indonesia seyo lowe kampanah wong wong induditi siago,neng ora paham biasane nganggo bosu indonesia seyo lowe kampanah wong wong induditi siago
+S14_0054,S14,1,test,aku nampak mwpil garam konco dadi ora polo mikir transport dvdwe,aku nampak mwpil garam konco dadi ora polo mikir transport dvdwe
+S17_0053,S17,1,test,bidurutku iku lan ora kudu mnya panggonan sing hatok tau wala nang,bidurutku iku lan ora kudu mnya panggonan sing hatok tau wala nang
+S14_0040,S14,1,test,kada wes beres kebih yo aku luwis sonding senes santai nontofi lan ngrohono musik,kada wes beres kebih yo aku luwis sonding senes santai nontofi lan ngrohono musik
+S14_0047,S14,1,test,tapi nek liburane rogo dogo yo emang nek mong nang kamar terus,tapi nek liburane rogo dogo yo emang nek mong nang kamar terus
+S17_0039,S17,1,test,sak cerane perjalanan aku senang denang pemandangan ing binggit denang,sak cerane perjalanan aku senang denang pemandangan ing binggit denang
+S14_0050,S14,1,test,awale salah sih jika oncoku najak dolan mergowe sui awa dhewe wa ramutu parang,awale salah sih jika oncoku najak dolan mergowe sui awa dhewe wa ramutu parang
+S17_0044,S17,1,test,aku lan keluarga bandur mako nakku kan go nikmatika hindahan alam,aku lan keluarga bandur mako nakku kan go nikmatika hindahan alam
+S17_0018,S17,1,test,aku uko nyambut becah pocah seng tako kan dibe sub lan salah,aku uko nyambut becah pocah seng tako kan dibe sub lan salah
+S14_0071,S14,1,test,tapi saya sedih jalan nih materi neng lue akeh ke timbang sing tak bayang no,tapi saya sedih jalan nih materi neng lue akeh ke timbang sing tak bayang no
+S17_0046,S17,1,test,benjur aku lan keluarga telan nyanyang salah siji pankonan misata ing kaliurang,benjur aku lan keluarga telan nyanyang salah siji pankonan misata ing kaliurang
+S17_0001,S17,1,test,kenake jenangku si dina alane wa umurku batang blolarota wong,kenake jenangku si dina alane wa umurku batang blolarota wong
+S17_0006,S17,1,test,kenwa ya sore aku uku mula nang tep ya ono engg seolah jenak ngomaku,kenwa ya sore aku uku mula nang tep ya ono engg seolah jenak ngomaku
+S14_0035,S14,1,test,baman enek tugas isi isi suwe tangkat waktu nek karamikir ases soalah ngengeng,baman enek tugas isi isi suwe tangkat waktu nek karamikir ases soalah ngengeng
+S14_0007,S14,1,test,so sana nese embanu ki jelas istio atom dipanding srobo yo,so sana nese embanu ki jelas istio atom dipanding srobo yo
+S17_0074,S17,1,test,gen ana ketaten koyo wono aku kudu sabarwa menengi pengaritan tanti jurusing halus,gen ana ketaten koyo wono aku kudu sabarwa menengi pengaritan tanti jurusing halus
+S14_0020,S14,1,test,nah nonton video juga berungat dan musik dan karo konco,nah nonton video juga berungat dan musik dan karo konco
+S17_0060,S17,1,test,neng kesembatan iki aku arah ditake kegiatan kowo sapentin nami nangga kufu tau,neng kesembatan iki aku arah ditake kegiatan kowo sapentin nami nangga kufu tau
+S17_0077,S17,1,test,saya bisa kegiatasinauran pokok aku macepu jajak wujang nabeh akeh terlana nampilan disinau,saya bisa kegiatasinauran pokok aku macepu jajak wujang nabeh akeh terlana nampilan disinau
+S17_0038,S17,1,test,sawi sekapesia aku lan keluarga lan so mengetinya tak diktang,sawi sekapesia aku lan keluarga lan so mengetinya tak diktang
+S14_0087,S14,1,test,ya sana tapi lah itu kesehingga paling ing cedet tanggate dosen yang butuh waktu paling suwe,ya sana tapi lah itu kesehingga paling ing cedet tanggate dosen yang butuh waktu paling suwe
+S17_0059,S17,1,test,komo kow aku pis wandwe kesempatan kanggo plasiran ngena nghtina lipo sapan jurik,komo kow aku pis wandwe kesempatan kanggo plasiran ngena nghtina lipo sapan jurik
+S14_0017,S14,1,test,kadang ne nyoba ngang ngomong nganggo poka sing weda iku roto aneh rasaya,kadang ne nyoba ngang ngomong nganggo poka sing weda iku roto aneh rasaya
+S14_0023,S14,1,test,neng dino biasanya aku biasanya tangi jam neng tapi orang mesti,neng dino biasanya aku biasanya tangi jam neng tapi orang mesti
+S14_0088,S14,1,test,terah iki ora mstinggawe kabeh kong pangtabeh paling ora aku ngerti opeseng kudu dindaket luwih diser,terah iki ora mstinggawe kabeh kong pangtabeh paling ora aku ngerti opeseng kudu dindaket luwih diser
+S17_0081,S17,1,test,mulo kupa kalt terus sinaut edik kurus ing sabar kratif lan teles nama nampak pijah pujah,mulo kupa kalt terus sinaut edik kurus ing sabar kratif lan teles nama nampak pijah pujah
+S17_0054,S17,1,test,sing penting yo iku pisos seneng seneng lan gowe kenangan sing habit beling wong wong sing di kesenani,sing penting yo iku pisos seneng seneng lan gowe kenangan sing habit beling wong wong sing di kesenani
+S14_0029,S14,1,test,terabane yo sakku karo ando prodi ono lah segonan nek ngomah,terabane yo sakku karo ando prodi ono lah segonan nek ngomah
+S14_0063,S14,1,test,jadis salah siji konco ku yakin ne taran sing dipelih kuwi kuwi cukta,jadis salah siji konco ku yakin ne taran sing dipelih kuwi kuwi cukta
+S17_0072,S17,1,test,santi kuroba odku hii batanya nengake nanging ukom buduhatika sa paren sing kete,santi kuroba odku hii batanya nengake nanging ukom buduhatika sa paren sing kete
+S17_0041,S17,1,test,wit wit dan sen ki juruiur yo lan juraman no gawi perjalanan dadi luweh nyenan akeh,wit wit dan sen ki juruiur yo lan juraman no gawi perjalanan dadi luweh nyenan akeh
+S14_0072,S14,1,test,salis jelasane milih jurusan iki yow mergo aku seneng karo teknologi,salis jelasane milih jurusan iki yow mergo aku seneng karo teknologi
+S14_0073,S14,1,test,aku benar sarang karo cara kerja e aplikasi lan ya no sa pendinota aku nano,aku benar sarang karo cara kerja e aplikasi lan ya no sa pendinota aku nano
+S17_0013,S17,1,test,pancor aku nyapu omahnya sasa pijing lan nyapik kesarapan kanggo keluarga kok,pancor aku nyapu omahnya sasa pijing lan nyapik kesarapan kanggo keluarga kok
+S14_0046,S14,1,test,nah wes kesel mergo tugas numpo biasane ping enturuh luwes we lan nister adonanko,nah wes kesel mergo tugas numpo biasane ping enturuh luwes we lan nister adonanko
+S17_0069,S17,1,test,kutat dan aku ku gak cak ku cakut cak gambar ngoban naik nambah naik lan tulanan keperanan,kutat dan aku ku gak cak ku cakut cak gambar ngoban naik nambah naik lan tulanan keperanan
+S14_0043,S14,1,test,kadang yo mergo kasi kanong ngang guapet pedale sesuek kudu tangi eso mane,kadang yo mergo kasi kanong ngang guapet pedale sesuek kudu tangi eso mane
+S17_0073,S17,1,test,dang ono poja seginang esk ora kulem diting garu wong tuwa ni door utan telanan karo kancane,dang ono poja seginang esk ora kulem diting garu wong tuwa ni door utan telanan karo kancane
+S17_0026,S17,1,test,aku uga ni siake waktu kanggo keluarga lan nggasuk seti luas ay wis esit ilam ropo dindak kegiatan,aku uga ni siake waktu kanggo keluarga lan nggasuk seti luas ay wis esit ilam ropo dindak kegiatan
+S17_0037,S17,1,test,es besok aku wis tangi lan nyapake berang berang steng adik kogo,es besok aku wis tangi lan nyapake berang berang steng adik kogo
+S17_0075,S17,1,test,aku rumung sesanan nanti kondolang wujak wujaku jah pisasi nhawe babanya wane ngomong lan soya maniri,aku rumung sesanan nanti kondolang wujak wujaku jah pisasi nhawe babanya wane ngomong lan soya maniri
+S14_0003,S14,1,test,jadi aku sabendino yo ora doro soko sinau ngerap tugas karo kekebun kekekenian ne,jadi aku sabendino yo ora doro soko sinau ngerap tugas karo kekebun kekekenian ne
+S14_0048,S14,1,test,ya sakanya batu lan karo konco kulak panganan enak menyang panggu dan sing turung tau tak koncuni,ya sakanya batu lan karo konco kulak panganan enak menyang panggu dan sing turung tau tak koncuni
+S17_0076,S17,1,test,senajan kakang ke sel seh osa ke sel ku pisok ilang nikon telang pujah pujab poto mesen lan pungah nalik osin aku,senajan kakang ke sel seh osa ke sel ku pisok ilang nikon telang pujah pujab poto mesen lan pungah nalik osin aku
+S17_0014,S17,1,test,sak wis aku maksak tango mong esok lan nyapake ka butuhan kulowak ko,sak wis aku maksak tango mong esok lan nyapake ka butuhan kulowak ko
+S14_0038,S14,1,test,so res biasane orang nampak pangpang seh nggarang mangan atus ngono,so res biasane orang nampak pangpang seh nggarang mangan atus ngono
+S17_0004,S17,1,test,sariane dadi kurumatan ngaku uga dadi kuru bawot anak jeng kelompah permen kariati akembang,sariane dadi kurumatan ngaku uga dadi kuru bawot anak jeng kelompah permen kariati akembang
+S14_0076,S14,1,test,so kowros open nasa renguwi aku dadi kepengen ngerti jarane sistem komputer tikawai akhirnya yo milih teknik informatika,so kowros open nasa renguwi aku dadi kepengen ngerti jarane sistem komputer tikawai akhirnya yo milih teknik informatika
+S14_0077,S14,1,test,mergo menurutku jelusani ki meneh kesempatan neng kanggo sinau bakwi anti luwih cerow,mergo menurutku jelusani ki meneh kesempatan neng kanggo sinau bakwi anti luwih cerow
+S17_0083,S17,1,test,komokku aku bisa terus menayi manpat kanggo puja betal halang dadi kurusen pisok dito latani,komokku aku bisa terus menayi manpat kanggo puja betal halang dadi kurusen pisok dito latani
+S14_0065,S14,1,test,yo mitorku ora masalah ruku dadian kayak ngono malah nggawe percalanan luwe menare,yo mitorku ora masalah ruku dadian kayak ngono malah nggawe percalanan luwe menare
+S17_0042,S17,1,test,aku uga bisa ngelang pemandang ing gunung merapi soko fkatwa nga iku wajane cereh,aku uga bisa ngelang pemandang ing gunung merapi soko fkatwa nga iku wajane cereh
+S17_0061,S17,1,test,sapantino aku tang esok banjur atos lania pake awa edwi kanggo mankat kerja,sapantino aku tang esok banjur atos lania pake awa edwi kanggo mankat kerja
+S14_0059,S14,1,test,aku seneng suasane ngek kono mergo iseng rasano seker lan delok bongan daan sing buh itu,aku seneng suasane ngek kono mergo iseng rasano seker lan delok bongan daan sing buh itu
+S17_0071,S17,1,test,aku ugo ngayetari puja puja supaya kelamu duhake tulana tulok dilulang lan nha jeni konco konco,aku ugo ngayetari puja puja supaya kelamu duhake tulana tulok dilulang lan nha jeni konco konco
+S17_0045,S17,1,test,inggo no aku pisan telang wedi ikan sing tur dan manh sing asli lan pemandangan alan sing apik banget,inggo no aku pisan telang wedi ikan sing tur dan manh sing asli lan pemandangan alan sing apik banget
+S17_0021,S17,1,test,sana jadak dan ngono kuwi jadah sik nang es utu anggad ya turga kuut utu sapar nggadapi kan dikebak dan senak,sana jadak dan ngono kuwi jadah sik nang es utu anggad ya turga kuut utu sapar nggadapi kan dikebak dan senak
+S17_0034,S17,1,test,ming kesembatan iki aku adap niritake pengarah mango nalika lipuran nyan kao ryo rak,ming kesembatan iki aku adap niritake pengarah mango nalika lipuran nyan kao ryo rak
+S17_0010,S17,1,test,eng kasem matan iki aku adot retake kegiatan kosapan tinamin nangkwei purumatangga segaliku segroba,eng kasem matan iki aku adot retake kegiatan kosapan tinamin nangkwei purumatangga segaliku segroba
+S17_0051,S17,1,test,aku uro mong sesana amargo pisung lambe yowak tau bareng keluarga tangpami kegitu kasut tau apa kariasa pendina,aku uro mong sesana amargo pisung lambe yowak tau bareng keluarga tangpami kegitu kasut tau apa kariasa pendina
+S17_0022,S17,1,test,miturut go dadi krupat wiku dosa pad lathe lan kreati supaya poya beja senang malik kosi nao,miturut go dadi krupat wiku dosa pad lathe lan kreati supaya poya beja senang malik kosi nao
+S14_0027,S14,1,test,piasanya aku menyang kamer mangi dises eh terus atus nyap no bareng bareng kanggo kegiatan sedi no iki,piasanya aku menyang kamer mangi dises eh terus atus nyap no bareng bareng kanggo kegiatan sedi no iki
+S14_0070,S14,1,test,sajane pas awal melepu kuliah aku isga tewe nge jurusan iki bakal akeh tugas sing ono hubungane karo matematika,sajane pas awal melepu kuliah aku isga tewe nge jurusan iki bakal akeh tugas sing ono hubungane karo matematika
+S17_0035,S17,1,test,nale kati nulipur seko lah aku lan kalo air taku mutusake kanggo plus hidan mingyang kali ura,nale kati nulipur seko lah aku lan kalo air taku mutusake kanggo plus hidan mingyang kali ura
+S17_0043,S17,1,test,sabise tekan kali ulan aku rumo dosen utan aku awani adem lan soalanan itentrem,sabise tekan kali ulan aku rumo dosen utan aku awani adem lan soalanan itentrem
+S14_0078,S14,1,test,nedi takoni sing paling angel mungkin pelajaran sing ono pungane karo alku ritmalan strup dur tega,nedi takoni sing paling angel mungkin pelajaran sing ono pungane karo alku ritmalan strup dur tega
+S17_0079,S17,1,test,nah wisnya kebebujah mulai aku nampak kegilas lan nyapakep lan kanggo kegiat terncinau enti nasa banjurik,nah wisnya kebebujah mulai aku nampak kegilas lan nyapakep lan kanggo kegiat terncinau enti nasa banjurik
+S14_0031,S14,1,test,awan biasane kanggu ki kiatan kuliah sey ya kuliah anak tugas nyoba nenggan pono sih sih,awan biasane kanggu ki kiatan kuliah sey ya kuliah anak tugas nyoba nenggan pono sih sih
+S14_0051,S14,1,test,ahire rambukkan ala menyangndi terus paka budale soap ayah ora ka kenga macet,ahire rambukkan ala menyangndi terus paka budale soap ayah ora ka kenga macet
+S17_0002,S17,1,test,omahku ono ing dosan cantran ngerolah herwe kusom dimosit rogo ten sekian manjok yakarta,omahku ono ing dosan cantran ngerolah herwe kusom dimosit rogo ten sekian manjok yakarta
+S14_0086,S14,1,test,kalean nangite beku yo sibu ngono mula aku saiki nyoba nggawe dadatan tugas lan ten kad waktunya,kalean nangite beku yo sibu ngono mula aku saiki nyoba nggawe dadatan tugas lan ten kad waktunya
+S17_0031,S17,1,test,nanging aku ku tutu tetep senang adhsa perladih lan amar koku artilan kuwi tega ing seko lathe disemang adgo sa pendino,nanging aku ku tutu tetep senang adhsa perladih lan amar koku artilan kuwi tega ing seko lathe disemang adgo sa pendino
+S17_0027,S17,1,test,eng wae sore aku ya saneni ya peke kaputuhan kanggo tinok esuk supaya isuk esuk esok ora koso supaya,eng wae sore aku ya saneni ya peke kaputuhan kanggo tinok esuk supaya isuk esuk esok ora koso supaya
+S17_0052,S17,1,test,seng balang tak sene nggi soko liplan iki yo iku pisoni kadi hawasukur jelang pemandang asing hp anmung pono panang keluarko,seng balang tak sene nggi soko liplan iki yo iku pisoni kadi hawasukur jelang pemandang asing hp anmung pono panang keluarko
+S14_0069,S14,1,test,yo kiatan ku saben dino akeh hubungannya karo komputer pembrograman cara nggawe program sing iso dcunak no kanggo ngrampung nombas salah,yo kiatan ku saben dino akeh hubungannya karo komputer pembrograman cara nggawe program sing iso dcunak no kanggo ngrampung nombas salah
+S17_0066,S17,1,test,aku nejak pujak utas salaman teteng opo perngan lan nyanyi lak olaku pujas opo yo suasada tetep nyanyake,aku nejak pujak utas salaman teteng opo perngan lan nyanyi lak olaku pujas opo yo suasada tetep nyanyake
+S17_0028,S17,1,test,han jur ing waya haw ni aku kuku pulakarok luarku mangan peparangan lan cerita babagan kegiatan sapentino,han jur ing waya haw ni aku kuku pulakarok luarku mangan peparangan lan cerita babagan kegiatan sapentino
+S14_0008,S14,1,test,nah wis wis mangon nang bandung yuk biasanya wis biasanya kado cojane karo lingkungane manggepiasaan wong wong sekitar,nah wis wis mangon nang bandung yuk biasanya wis biasanya kado cojane karo lingkungane manggepiasaan wong wong sekitar
+S14_0058,S14,1,test,pas le lembang awane krasal weh atom ke timbang nantang aku tau bandung,pas le lembang awane krasal weh atom ke timbang nantang aku tau bandung
+S14_0079,S14,1,test,kale nang kono aku raca kongerti teori aku kudu mikir langkalang aseng luntut spoyo program sing tak kabe iso maku kan dipender,kale nang kono aku raca kongerti teori aku kudu mikir langkalang aseng luntut spoyo program sing tak kabe iso maku kan dipender
+S17_0005,S17,1,test,aku seneng dadi kuru pahot amrga ketemu kuja ceri sing lakilu tulujene lan duwe konco seakeh yang potopotok kurupau,aku seneng dadi kuru pahot amrga ketemu kuja ceri sing lakilu tulujene lan duwe konco seakeh yang potopotok kurupau
+S14_0084,S14,1,test,bitorgo sinao bareng kui mikunani pangat karangku es mikir nganggo siji joro tebu konco konco ngo jarale ones yang ueh ape,bitorgo sinao bareng kui mikunani pangat karangku es mikir nganggo siji joro tebu konco konco ngo jarale ones yang ueh ape
+S14_0061,S14,1,test,aku kesempatanan nangat ombenan soalnya ya wadeng kuwi nggawewow otangiku kuwi cepet luwe,aku kesempatanan nangat ombenan soalnya ya wadeng kuwi nggawewow otangiku kuwi cepet luwe
+S14_0066,S14,1,test,nek capem lahku perses kaya rencana yo mungkin ora ono cerita lucu sing ora te iso deeling eleng sawe semuleh,nek capem lahku perses kaya rencana yo mungkin ora ono cerita lucu sing ora te iso deeling eleng sawe semuleh
+S17_0057,S17,1,test,senajan kesel amargo suti ngomu poten aku naku aku tetep seneng lan puas amargo lip lan ki menyi pangalaman senyen nengake,senajan kesel amargo suti ngomu poten aku naku aku tetep seneng lan puas amargo lip lan ki menyi pangalaman senyen nengake
+S17_0064,S17,1,test,takan sekolah aku langsung notok lah supaya kadang resik lah rapi lan nyama kanggu pujah pojasi naolan tulana,takan sekolah aku langsung notok lah supaya kadang resik lah rapi lan nyama kanggu pujah pojasi naolan tulana
+S17_0008,S17,1,test,amarga resip ora ku sinau sinau lan sinau supaya terti wokapek dan mikunani teneng wombi yo,amarga resip ora ku sinau sinau lan sinau supaya terti wokapek dan mikunani teneng wombi yo
+S17_0048,S17,1,test,kora lali aku kudu kudut menang warang tetep angkonan wisata tetep nane enak roh roh ngelowhe nanti ko imam ing hawa sing atem,kora lali aku kudu kudut menang warang tetep angkonan wisata tetep nane enak roh roh ngelowhe nanti ko imam ing hawa sing atem
+S17_0017,S17,1,test,kirake rejapi tuh aku mankat ingang sekolah tekan sekolaha aku nyiapate kelas lan piranti kanggo sinau,kirake rejapi tuh aku mankat ingang sekolah tekan sekolaha aku nyiapate kelas lan piranti kanggo sinau
+S17_0029,S17,1,test,saturung itu roo aku ototeng olang ingu jaju kurbanan kosi awaloh amarga wes diwe nekesehatan lan kekuatalkan kono aku nikap eh kekatan u,saturung itu roo aku ototeng olang ingu jaju kurbanan kosi awaloh amarga wes diwe nekesehatan lan kekuatalkan kono aku nikap eh kekatan u
+S14_0081,S14,1,test,nek ono tugas sing anggel biasane tak jowe dhewe dhise aku mojaman eh soale terus mecak me salah ketidati soitu romansasi li,nek ono tugas sing anggel biasane tak jowe dhewe dhise aku mojaman eh soale terus mecak me salah ketidati soitu romansasi li
+S17_0033,S17,1,test,kamukku aku tanesat yoane ikas da tanlan kekuatan supaya bisa dadi busing be kanggo keluarga lan kuru seng sabar kanggo poca pocah,kamukku aku tanesat yoane ikas da tanlan kekuatan supaya bisa dadi busing be kanggo keluarga lan kuru seng sabar kanggo poca pocah
+S17_0020,S17,1,test,aku seneng banget bisa mulang poca poca cilik amargo sego kono aku bisa melu menutu wuh kembang lan oper kembangan ibunya poca,aku seneng banget bisa mulang poca poca cilik amargo sego kono aku bisa melu menutu wuh kembang lan oper kembangan ibunya poca
+S17_0070,S17,1,test,nah nikom bulan becah bawah aku ora mungajari babakan pelajaran nanging uku ngajari tetok rumah koyo ngujar salah madur nuwujalutulun lan jalut nampurok,nah nikom bulan becah bawah aku ora mungajari babakan pelajaran nanging uku ngajari tetok rumah koyo ngujar salah madur nuwujalutulun lan jalut nampurok
+S17_0019,S17,1,test,nale kowuk dadan sinau dibwiwi di aku ngajak kujak kujak dogo pukar ngan ilaku kujak sinau nganel hurok lan onko gambar lan dolanan etukatif,nale kowuk dadan sinau dibwiwi di aku ngajak kujak kujak dogo pukar ngan ilaku kujak sinau nganel hurok lan onko gambar lan dolanan etukatif
+S17_0016,S17,1,test,aku atu lan lan lan kanggo ngangkat kejok ora lali aku koni apake pelanggapan kanggo mulang pojak pojak enek seko lapau,aku atu lan lan lan kanggo ngangkat kejok ora lali aku koni apake pelanggapan kanggo mulang pojak pojak enek seko lapau
+S17_0062,S17,1,test,satur nge manga aku nyapake piranti kanggo mulang koyo topuku alatur liis kangbar lan telanan itu katew sing pagati gunaake nadi kasi nau engges aku lah,satur nge manga aku nyapake piranti kanggo mulang koyo topuku alatur liis kangbar lan telanan itu katew sing pagati gunaake nadi kasi nau engges aku lah
+S17_0080,S17,1,test,menurutku tetik kurupat kuwi menangkapa karian sing mulio amargo aku bisa melonditi lan banke kuwi jauh kuwi dadu tetik kuwi jagseng pintar mandiri sopan lan dweni budi pokatiseng apik,menurutku tetik kurupat kuwi menangkapa karian sing mulio amargo aku bisa melonditi lan banke kuwi jauh kuwi dadu tetik kuwi jagseng pintar mandiri sopan lan dweni budi pokatiseng apik
