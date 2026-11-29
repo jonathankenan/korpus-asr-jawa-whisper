@@ -646,7 +646,7 @@ Sesuai Spesifikasi Bagian 6.2, 6.3, dan 6.4 butir 12, seluruh kode sumber, berka
 - **Model Pretrained Pembanding (Hugging Face Hub, Apache-2.0)**:  
   `https://huggingface.co/openai/whisper-tiny`, `https://huggingface.co/openai/whisper-base`, dan `https://huggingface.co/openai/whisper-small` (revisi terkunci pada `configs/models.yaml`).
 - **Tautan Penyimpanan Bobot Model Hasil Fine-Tuning (`small-ft` & `tiny-ft`)**:  
-  `[ISI TAUTAN GOOGLE DRIVE / HUGGING FACE MODEL HASIL PELATIHAN DI SINI SEBELUM DIKUMPULKAN]` *(Bobot berukuran ~967 MB per fold untuk `whisper-small` tidak di-commit langsung ke Git; tersimpan di folder Google Drive `/MyDrive/whisper-jv/models/` dari eksekusi `notebooks/finetune_gpu.ipynb`).*
+  `https://drive.google.com/drive/folders/1mOY1AyeDXscfugRpzqD8J7iAv4ZtEoMA?usp=sharing` *(Bobot berukuran ~967 MB per fold untuk `whisper-small` tidak di-commit langsung ke Git; tersimpan di folder Google Drive `/MyDrive/whisper-jv/models/` dari eksekusi `notebooks/finetune_gpu.ipynb`).*
 
 ### 12.2. Pembagian Tugas dalam Kelompok
 
