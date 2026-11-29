@@ -1,0 +1,62 @@
+attribute,value,n_utterances,ref_words,ref_chars,wer_pct,cer_pct,word_sub,word_del,word_ins
+group,k05,922,11354,67535,41.47,13.27,3854,420,434
+group,k11,2168,12651,69170,53.25,24.28,4752,1011,974
+speaker,S01,112,1261,7512,45.92,19.22,409,115,55
+speaker,S02,214,1553,8544,51.58,19.39,678,63,60
+speaker,S03,368,1346,7816,51.34,18.87,565,51,75
+speaker,S04,301,1204,6340,44.02,15.87,406,77,47
+speaker,S05,106,1180,6978,43.73,14.4,419,31,66
+speaker,S06,69,1069,5794,50.33,22.26,345,96,97
+speaker,S07,527,1200,5813,96.58,66.7,661,138,360
+speaker,S08,77,1388,7391,48.27,20.47,499,72,99
+speaker,S09,67,702,3988,52.28,27.18,207,110,50
+speaker,S10,327,1748,8994,50.69,27.16,563,258,65
+speaker,S11,99,1313,8322,31.45,8.28,317,17,79
+speaker,S12,67,855,5102,23.39,6.41,171,9,20
+speaker,S13,121,1212,6303,54.95,18.4,525,103,38
+speaker,S14,88,1001,5923,40.86,12.76,319,56,34
+speaker,S15,99,1334,7557,33.96,11.7,367,46,40
+speaker,S16,117,1628,9581,51.17,18.12,690,82,61
+speaker,S17,83,1114,6997,52.24,16.09,507,29,46
+speaker,S18,67,636,3680,44.5,13.56,238,8,37
+speaker,S19,81,1103,6970,27.83,7.16,266,13,28
+speaker,S20,100,1158,7100,48.53,18.1,454,57,51
+gender,F,1519,11330,63030,53.13,23.44,4265,884,871
+gender,M,1571,12675,73675,42.8,14.9,4341,547,537
+speaker_status,heritage,106,1180,6978,43.73,14.4,419,31,66
+speaker_status,native,2383,18609,104499,49.75,20.26,6927,1213,1118
+speaker_status,non-native,601,4216,25228,39.63,14.17,1260,187,224
+dialect_family,Campuran,67,702,3988,52.28,27.18,207,110,50
+dialect_family,Semarangan,283,2622,14338,51.07,20.55,1023,159,157
+dialect_family,Solo-Jogja (Mataraman),1443,11915,69322,45.51,15.4,4437,497,489
+dialect_family,Tidak dirinci,166,2168,13424,28.27,7.57,488,26,99
+dialect_family,Timuran,1131,6598,35633,56.12,28.16,2451,639,613
+duration_bucket,a. < 1 s,257,554,2945,64.26,27.81,263,46,47
+duration_bucket,b. 1-3 s,1531,6245,33317,58.3,28.91,2510,563,568
+duration_bucket,c. 3-10 s,1109,13099,76579,42.79,14.5,4476,583,546
+duration_bucket,d. >= 10 s,193,4107,23864,44.87,17.62,1357,239,247
+language_label,Campur (Jawa-Indonesia),86,1324,7184,56.34,28.79,482,114,150
+language_label,Campur (Jawa-Indonesia-Inggris),5,134,659,48.51,18.97,49,15,1
+language_label,Campur (Jawa-Inggris),22,229,1211,53.28,19.98,90,13,19
+language_label,Indonesia,176,694,4038,57.78,26.57,303,39,59
+language_label,Inggris,9,34,209,61.76,36.84,14,2,5
+language_label,Jawa,1870,10236,55869,52.58,23.64,3814,828,740
+events,k05: kejadian lain,1,11,59,27.27,11.86,2,0,1
+events,k05: napas/batuk/tawa,13,196,1013,59.69,20.93,83,26,8
+events,k05: noise latar/musik/hewan,28,359,2220,32.31,10.54,96,6,14
+events,k05: tanpa label kejadian,847,10454,62348,40.95,12.99,3526,362,393
+events,k05: tidak jelas/terpotong,36,369,2073,55.83,21.56,157,27,22
+events,k11: catatan masalah ASR/hening,22,296,1660,62.16,40.06,73,84,27
+events,k11: disfluensi,113,1431,7482,52.41,23.35,531,143,76
+events,k11: membaca pertanyaan panduan,12,68,449,33.82,18.49,20,3,0
+events,k11: napas/batuk/tawa,71,647,3464,50.54,21.65,223,67,37
+events,k11: noise latar/musik/hewan,10,146,829,41.1,12.67,54,4,2
+events,k11: tanpa label kejadian,1950,10340,56737,53.4,24.18,3947,736,839
+events,k11: tidak jelas/terpotong,2,2,9,200.0,111.11,2,0,2
+dikeluarkan_dari_subset_bersih,ada_angka,8,73,363,57.53,31.68,29,10,3
+dikeluarkan_dari_subset_bersih,ada_tag_di_referensi,31,288,1726,67.36,34.76,123,26,45
+dikeluarkan_dari_subset_bersih,bukan_bahasa_jawa,185,728,4247,57.97,27.08,317,41,64
+dikeluarkan_dari_subset_bersih,durasi_lt1s,257,554,2945,64.26,27.81,263,46,47
+dikeluarkan_dari_subset_bersih,hening_atau_halusinasi,21,285,1594,62.46,40.65,69,84,25
+dikeluarkan_dari_subset_bersih,laju_teks_tidak_wajar,33,186,1079,67.74,43.28,66,57,3
+dikeluarkan_dari_subset_bersih,pertanyaan_panduan,12,68,449,33.82,18.49,20,3,0

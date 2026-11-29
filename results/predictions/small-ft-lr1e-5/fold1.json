@@ -1,0 +1,21 @@
+{
+  "signature": {
+    "model": "models/small-ft-lr1e-5/fold1",
+    "revision": "",
+    "split": "test",
+    "num_beams": 1,
+    "max_new_tokens": 225,
+    "no_repeat_ngram_size": 3,
+    "peak_dbfs": -3.0,
+    "chunk_length_sec": 30.0,
+    "language": "javanese",
+    "task": "transcribe"
+  },
+  "audio_seconds": 2335.3,
+  "wall_seconds": 210.8,
+  "batch_size": 8,
+  "device": "Tesla T4",
+  "machine": "x86_64",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1"
+}

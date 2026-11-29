@@ -1,0 +1,378 @@
+utt_id,speaker,fold,split,pred_raw,pred_norm
+S09_0049,S09,4,test,sarika,sarika
+S16_0116,S16,4,test,menamenamin,menamenamin
+S09_0063,S09,4,test,bareng ngani ki,bareng ngani ki
+S16_0110,S16,4,test,amen,amen
+S16_0089,S16,4,test,awal tujuan dari,awal tujuan dari
+S01_0016,S01,4,test,pas sd aku termos,pas sd aku termos
+S16_0072,S16,4,test,aku walang,aku walang
+S09_0028,S09,4,test,karo fakut seliane,karo fakut seliane
+S09_0002,S09,4,test,le seko bekasih,le seko bekasih
+S16_0100,S16,4,test,ya indine marah,ya indine marah
+S01_0038,S01,4,test,kuliah lan kegiatan liyane,kuliah lan kegiatan liyane
+S09_0015,S09,4,test,aku milih jurusan iki,aku milih jurusan iki
+S16_0105,S16,4,test,neng ukem jawa naf reka nakeh,neng ukem jawa naf reka nakeh
+S09_0045,S09,4,test,ngrawat aku,ngrawat aku
+S09_0023,S09,4,test,iku sekitar lima wong,iku sekitar lima wong
+S16_0065,S16,4,test,dan kepresah dikira umum,dan kepresah dikira umum
+S01_0089,S01,4,test,pait banget contohnya pare,pait banget contohnya pare
+S01_0052,S01,4,test,ting karo teko kehidupan saben dino,ting karo teko kehidupan saben dino
+S01_0060,S01,4,test,huku senang pelajaran tapi yo aktif melu,huku senang pelajaran tapi yo aktif melu
+S01_0066,S01,4,test,tapi dekertku kegiatan kegiyatanku penting,tapi dekertku kegiatan kegiyatanku penting
+S01_0108,S01,4,test,tapi menurutku rojak jingor iki,tapi menurutku rojak jingor iki
+S09_0069,S09,4,test,senajan lagi ngadepin masalah ye,senajan lagi ngadepin masalah ye
+S09_0039,S09,4,test,nya aku warak,nya aku warak
+S16_0001,S16,4,test,peh kenal kejananku badan mauna alut vi,peh kenal kejananku badan mauna alut vi
+S16_0062,S16,4,test,buki ya dalannya mahal dadi sempit,buki ya dalannya mahal dadi sempit
+S09_0019,S09,4,test,mergo ke aku seneng dolan iki,mergo ke aku seneng dolan iki
+S16_0055,S16,4,test,pienek dolan ngono,pienek dolan ngono
+S01_0011,S01,4,test,angdela koni lan gak butuh pelalatan seh akeh,angdela koni lan gak butuh pelalatan seh akeh
+S01_0023,S01,4,test,aku mulai tertarik kalau teknologi lan komputer,aku mulai tertarik kalau teknologi lan komputer
+S16_0025,S16,4,test,nek orasina ya pakal ketinggalan jan,nek orasina ya pakal ketinggalan jan
+S01_0050,S01,4,test,utamane gumuter lan aplikasi,utamane gumuter lan aplikasi
+S09_0027,S09,4,test,tidak proudhi naman satif aku,tidak proudhi naman satif aku
+S19_0024,S19,4,test,perjalanan esuk kuwi rasane macem macem,perjalanan esuk kuwi rasane macem macem
+S01_0005,S01,4,test,aku pengen terus belajar lan oleh pengalaman anyar,aku pengen terus belajar lan oleh pengalaman anyar
+S19_0043,S19,4,test,awak diwe ora milih panggonan sing kaduhan,awak diwe ora milih panggonan sing kaduhan
+S01_0046,S01,4,test,ben pas kuliah mulai maneh aku gak kewalahan,ben pas kuliah mulai maneh aku gak kewalahan
+S01_0044,S01,4,test,tapi kadang senanjan lagi libur,tapi kadang senanjan lagi libur
+S09_0053,S09,4,test,mugah menyang grojoan,mugah menyang grojoan
+S09_0018,S09,4,test,aku juga seneng jelajah panggonan anyar,aku juga seneng jelajah panggonan anyar
+S19_0058,S19,4,test,karo nyawang pemandangan sekandur,karo nyawang pemandangan sekandur
+S16_0022,S16,4,test,tawa olahraga ngepit aku saiki ngebit ngemit,tawa olahraga ngepit aku saiki ngebit ngemit
+S09_0035,S09,4,test,mesti loh dadi rame tongkronganku iku,mesti loh dadi rame tongkronganku iku
+S09_0050,S09,4,test,sina mingga ra preskripsi lan proyek prancang,sina mingga ra preskripsi lan proyek prancang
+S19_0046,S19,4,test,perjalanan isuk kuwi rasanya nyenangake banget,perjalanan isuk kuwi rasanya nyenangake banget
+S01_0097,S01,4,test,aku kadang luwih seneng gunakno tangan,aku kadang luwih seneng gunakno tangan
+S01_0041,S01,4,test,nek ono konco seng kanja dolan biasane aku melu,nek ono konco seng kanja dolan biasane aku melu
+S16_0050,S16,4,test,pejadian pejadian melu kotok ngono lah,pejadian pejadian melu kotok ngono lah
+S16_0067,S16,4,test,aku logo nyupuk panganan kas ing kono,aku logo nyupuk panganan kas ing kono
+S01_0073,S01,4,test,lewe tetep iso akrab lan sale membantu,lewe tetep iso akrab lan sale membantu
+S01_0007,S01,4,test,sakliyane iku aku ya seneng kerja bareng wong liyo,sakliyane iku aku ya seneng kerja bareng wong liyo
+S01_0061,S01,4,test,neng elok organisasi lan kegiatannya lain nih,neng elok organisasi lan kegiatannya lain nih
+S09_0032,S09,4,test,baik urusan kuyan ataupun urusan lak liyane,baik urusan kuyan ataupun urusan lak liyane
+S01_0058,S01,4,test,dadi aku iso kembangno pekarir ngang macem,dadi aku iso kembangno pekarir ngang macem
+S01_0072,S01,4,test,senajan sifatimbe du bedo awake de,senajan sifatimbe du bedo awake de
+S01_0088,S01,4,test,duruh milih aku kurang seneng panganan sing rasane,duruh milih aku kurang seneng panganan sing rasane
+S01_0099,S01,4,test,tangan dadi sakjane tergantung manane,tangan dadi sakjane tergantung manane
+S16_0005,S16,4,test,sajanya aku iki wong sing oh iso meneng,sajanya aku iki wong sing oh iso meneng
+S16_0030,S16,4,test,jujur wae nek ono laram napa suatu ruta wist,jujur wae nek ono laram napa suatu ruta wist
+S19_0025,S19,4,test,ono kolane dalane rame lan macep,ono kolane dalane rame lan macep
+S01_0082,S01,4,test,simiku penting banget kanggo ngayuh jujuan,simiku penting banget kanggo ngayuh jujuan
+S09_0031,S09,4,test,aku nalika ngadepin masalah,aku nalika ngadepin masalah
+S16_0018,S16,4,test,nek jarik konca konca aku iki yong nek kalem careme,nek jarik konca konca aku iki yong nek kalem careme
+S09_0029,S09,4,test,halas satu nyai itu ada dari,halas satu nyai itu ada dari
+S16_0002,S16,4,test,umurku roli kartauna salgo seko jobjah,umurku roli kartauna salgo seko jobjah
+S01_0019,S01,4,test,dadi kegiatanku tanganku yo sekolah sinau terus dolanan,dadi kegiatanku tanganku yo sekolah sinau terus dolanan
+S16_0117,S16,4,test,sula malekembera menun barat katur matur nungun,sula malekembera menun barat katur matur nungun
+S01_0070,S01,4,test,konco konco cedakku nduwe sifat sing,konco konco cedakku nduwe sifat sing
+S19_0019,S19,4,test,seng iso tadi pelajaran anyar kanggo aku,seng iso tadi pelajaran anyar kanggo aku
+S16_0008,S16,4,test,dan eksipi leningin bidangit transportasi,dan eksipi leningin bidangit transportasi
+S16_0069,S16,4,test,nek ora gelingan ngiret naku sono ambangan di keting pindu,nek ora gelingan ngiret naku sono ambangan di keting pindu
+S16_0078,S16,4,test,dolan neki ngajer aku baben ting ora kabeh kudu duren canak kira api,dolan neki ngajer aku baben ting ora kabeh kudu duren canak kira api
+S16_0044,S16,4,test,nek lagi semangat lakku iso ngarep nganti wengi nganti esok bahkan,nek lagi semangat lakku iso ngarep nganti wengi nganti esok bahkan
+S16_0031,S16,4,test,mulane alat angku nganti yang no telu dan kadang kabeh temak eni,mulane alat angku nganti yang no telu dan kadang kabeh temak eni
+S09_0033,S09,4,test,watak e wong wong iku juga bedo bedo,watak e wong wong iku juga bedo bedo
+S16_0016,S16,4,test,dati asisten dosen ya asisten reser ring tetap po jenengnya,dati asisten dosen ya asisten reser ring tetap po jenengnya
+S16_0060,S16,4,test,neng kan kali ora ngwe kan luas kondur wapik ya muna,neng kan kali ora ngwe kan luas kondur wapik ya muna
+S16_0079,S16,4,test,kadang sing ora direncana ke malah dadi crita sing paling api,kadang sing ora direncana ke malah dadi crita sing paling api
+S16_0041,S16,4,test,neng alagi ora kesel aku seneng ngopi karo koncok koncikok,neng alagi ora kesel aku seneng ngopi karo koncok koncikok
+S19_0056,S19,4,test,ning kono kegiatanku yo ora ning kon ningko,ning kono kegiatanku yo ora ning kon ningko
+S19_0072,S19,4,test,neng kene aku ora mung sinau teori pendidikan biasa,neng kene aku ora mung sinau teori pendidikan biasa
+S16_0052,S16,4,test,nek ra yo neng barang teri tes mo neng gunungki dolu lah,nek ra yo neng barang teri tes mo neng gunungki dolu lah
+S19_0070,S19,4,test,awal awale pancen butuh adaptasi lan penyesuayan,awal awale pancen butuh adaptasi lan penyesuayan
+S01_0018,S01,4,test,waktu iku aku dorong talu mikir soal masa depan,waktu iku aku dorong talu mikir soal masa depan
+S01_0064,S01,4,test,aku yon duwe pengalaman magang nang perusahaan,aku yon duwe pengalaman magang nang perusahaan
+S16_0004,S16,4,test,kulai lumayan abad neng aku seneng tenan kerepidang iki,kulai lumayan abad neng aku seneng tenan kerepidang iki
+S01_0030,S01,4,test,nek sore kadang aku olahraga mlaiyo ben badanku tetep sehat,nek sore kadang aku olahraga mlaiyo ben badanku tetep sehat
+S01_0112,S01,4,test,aku bakal ngajak dewe e nyoba panganan panganannya iku,aku bakal ngajak dewe e nyoba panganan panganannya iku
+S19_0049,S19,4,test,ning dalan awak diwe ora kesusu,ning dalan awak diwe ora kesusu
+S16_0019,S16,4,test,nanging nek wis ngomong tang tenis ibelo kadang ramandek mandak,nanging nek wis ngomong tang tenis ibelo kadang ramandek mandak
+S16_0082,S16,4,test,nek ganda rekomendasi kabar no no aku okeh,nek ganda rekomendasi kabar no no aku okeh
+S19_0002,S19,4,test,tapi konco konco biasane njalo aku alifa,tapi konco konco biasane njalo aku alifa
+S01_0048,S01,4,test,aku njupuk jurusan teknik informatika,aku njupuk jurusan teknik informatika
+S16_0098,S16,4,test,dan dadi ketimpangan lah yo sering kono macet dan jebaganya,dan dadi ketimpangan lah yo sering kono macet dan jebaganya
+S01_0002,S01,4,test,wong surobo yo biasanya dikenal belak belakan krempia lan serang guyon,wong surobo yo biasanya dikenal belak belakan krempia lan serang guyon
+S19_0020,S19,4,test,kesiharianku biasane diwiwiti seko esuk,kesiharianku biasane diwiwiti seko esuk
+S16_0113,S16,4,test,mugi mugi aku iso terus berkembangan migunane kanggo wong liya,mugi mugi aku iso terus berkembangan migunane kanggo wong liya
+S09_0014,S09,4,test,aku juga seneng gitu mitungan makane,aku juga seneng gitu mitungan makane
+S01_0021,S01,4,test,aku ya mulai nduwe lu eh ake konco lan pengalaman anyar,aku ya mulai nduwe lu eh ake konco lan pengalaman anyar
+S01_0059,S01,4,test,macem bidang sama kuliah aku gak mongfong,macem bidang sama kuliah aku gak mongfong
+S16_0111,S16,4,test,pungkasannya aku percayain mendekanan pengalaman kui kudu mlaku bareng,pungkasannya aku percayain mendekanan pengalaman kui kudu mlaku bareng
+S16_0066,S16,4,test,kas darane sempit dmah ke plasate ke pungkor karo sak motor motor rei,kas darane sempit dmah ke plasate ke pungkor karo sak motor motor rei
+S19_0068,S19,4,test,nanging sing jenengi dalan urip kuwi kerep banget nggawe kejutan,nanging sing jenengi dalan urip kuwi kerep banget nggawe kejutan
+S16_0081,S16,4,test,mugi mugi sesok aku isih dolan meneh yo menyang pangguran panggunan diyane,mugi mugi sesok aku isih dolan meneh yo menyang pangguran panggunan diyane
+S09_0030,S09,4,test,menurutku konco konco kuiku sangat ngebantu,menurutku konco konco kuiku sangat ngebantu
+S01_0106,S01,4,test,rasane campuran gurih manis pedas lan sedikit asem,rasane campuran gurih manis pedas lan sedikit asem
+S16_0071,S16,4,test,karu basek nek gunung gunung ki duli pangane walang,karu basek nek gunung gunung ki duli pangane walang
+S09_0034,S09,4,test,jadi jadi kalau digampulke jadi siji,jadi jadi kalau digampulke jadi siji
+S01_0054,S01,4,test,mula itu ko komunikasi pendidikan saben bisnis,mula itu ko komunikasi pendidikan saben bisnis
+S01_0100,S01,4,test,tapi nek sehari hari aku le seneng sering gunakno sendok lan,tapi nek sehari hari aku le seneng sering gunakno sendok lan
+S01_0102,S01,4,test,salah satu siji yang wajib dicoba iku rojak jingor,salah satu siji yang wajib dicoba iku rojak jingor
+S09_0024,S09,4,test,neng jurusan kuaku duwe telung konco cedhak,neng jurusan kuaku duwe telung konco cedhak
+S16_0042,S16,4,test,ngobrol bab opo wae seko tugas nanti bab rengkora penting babar iku blas,ngobrol bab opo wae seko tugas nanti bab rengkora penting babar iku blas
+S19_0052,S19,4,test,yoo iku daerah perbukitan lan alam sing ijo royo royo,yoo iku daerah perbukitan lan alam sing ijo royo royo
+S16_0048,S16,4,test,kuwi gambaran keseharian ku ya biasanya balah ora istimewa nanging aku seneng,kuwi gambaran keseharian ku ya biasanya balah ora istimewa nanging aku seneng
+S01_0010,S01,4,test,aku seneng melayu mergo olahraga iki gampang,aku seneng melayu mergo olahraga iki gampang
+S01_0101,S01,4,test,ngarbu nek panganan kasura boyo menurutku,ngarbu nek panganan kasura boyo menurutku
+S19_0040,S19,4,test,ceritane diwiwiti ning sakwici ning prenen,ceritane diwiwiti ning sakwici ning prenen
+S16_0020,S16,4,test,mulane ono sek ngomong aku iki cerewa jorapopo aku ngerti jadi,mulane ono sek ngomong aku iki cerewa jorapopo aku ngerti jadi
+S16_0073,S16,4,test,sore koning gununggih idul mo ning parang tritis yabe,sore koning gununggih idul mo ning parang tritis yabe
+S16_0006,S16,4,test,kuliah yo kuliah nanging aku yo seneng nggawe nggawwe projekan,kuliah yo kuliah nanging aku yo seneng nggawe nggawwe projekan
+S01_0103,S01,4,test,rujak jingor iku paran kasur boyo seng isinya macem macem,rujak jingor iku paran kasur boyo seng isinya macem macem
+S19_0054,S19,4,test,pemandangan wit witan sing rindang hawa resik sing bedo,pemandangan wit witan sing rindang hawa resik sing bedo
+S01_0027,S01,4,test,nek ono kelas aku budal dang kampus kanggo metu perkup,nek ono kelas aku budal dang kampus kanggo metu perkup
+S01_0020,S01,4,test,pas smp aku mulai luwai aktif lan ngerti pentingnya tangan jawab,pas smp aku mulai luwai aktif lan ngerti pentingnya tangan jawab
+S01_0056,S01,4,test,saya aku iso membantu ngrampungno masalah nang masyarakat,saya aku iso membantu ngrampungno masalah nang masyarakat
+S01_0090,S01,4,test,menurutku rasa pare iku terlalu kuat dan dia aku kurang iso ning pangatih panget,menurutku rasa pare iku terlalu kuat dan dia aku kurang iso ning pangatih panget
+S16_0058,S16,4,test,ing dalan a dimampir tuku jajanan tepangananan ora kroso wis tekan,ing dalan a dimampir tuku jajanan tepangananan ora kroso wis tekan
+S09_0038,S09,4,test,ya iku pacaran karo konco sma kudewi,ya iku pacaran karo konco sma kudewi
+S16_0049,S16,4,test,njut abendino ono sing wisoh disinau ni lan njut abedino onowhe lah kon sing,njut abendino ono sing wisoh disinau ni lan njut abedino onowhe lah kon sing
+S01_0045,S01,4,test,aku yo tetep mengudakane waktuku kanggo ngrampungno tugas yang durung mari,aku yo tetep mengudakane waktuku kanggo ngrampungno tugas yang durung mari
+S01_0053,S01,4,test,meh kabeh kebiyak giatan saiki gunaknya teknologi,meh kabeh kebiyak giatan saiki gunaknya teknologi
+S01_0093,S01,4,test,nek mangan aku luwih seneng gunakno sendoklan,nek mangan aku luwih seneng gunakno sendoklan
+S19_0055,S19,4,test,lan suasana alam sing tenang nggawe ati kutati adem,lan suasana alam sing tenang nggawe ati kutati adem
+S16_0112,S16,4,test,rajukuk mbinter ing teori nanging uga kudu bisa nggawe sing nyata,rajukuk mbinter ing teori nanging uga kudu bisa nggawe sing nyata
+S01_0051,S01,4,test,menurutku teknologi saiki wis dadi bagian,menurutku teknologi saiki wis dadi bagian
+S01_0049,S01,4,test,alasanku milih jurusan iki mergu aku tertarik karo perkembangan teknologi,alasanku milih jurusan iki mergu aku tertarik karo perkembangan teknologi
+S16_0053,S16,4,test,nikit dolan yang paling tak eleng ini yang mergo akeh banget kegadadian ceng ora direncan ake,nikit dolan yang paling tak eleng ini yang mergo akeh banget kegadadian ceng ora direncan ake
+S19_0006,S19,4,test,kanggo aku kegiatan kuwi dudu mbong gom mbeng waktu,kanggo aku kegiatan kuwi dudu mbong gom mbeng waktu
+S16_0063,S16,4,test,juk malah iki koncaku kepleset ning kono,juk malah iki koncaku kepleset ning kono
+S19_0010,S19,4,test,ndela pemandangan ning pinggir dalan nyawang uwang sing lalu lalang,ndela pemandangan ning pinggir dalan nyawang uwang sing lalu lalang
+S01_0109,S01,4,test,sal sal su sal suatu panganan sing kas banget teko surabaya,sal sal su sal suatu panganan sing kas banget teko surabaya
+S01_0012,S01,4,test,biasane aku mlayu pas isu utawa sore ngergantung jadwal ku,biasane aku mlayu pas isu utawa sore ngergantung jadwal ku
+S19_0028,S19,4,test,nek wis tekan kampus kegiatanku ya koyok mahasiswa umum eh,nek wis tekan kampus kegiatanku ya koyok mahasiswa umum eh
+S16_0070,S16,4,test,panganan nukal pi panjan kudu dicoba mergo kusing nudu hake ciri kasta irah,panganan nukal pi panjan kudu dicoba mergo kusing nudu hake ciri kasta irah
+S09_0017,S09,4,test,aku juga aktif melu panitnya neng himpunan dan ukeaim kampusku,aku juga aktif melu panitnya neng himpunan dan ukeaim kampusku
+S16_0097,S16,4,test,padahal neng daerah liyane nu jalo riliane ndelan liyene kuwi ora sepadat kuwi,padahal neng daerah liyane nu jalo riliane ndelan liyene kuwi ora sepadat kuwi
+S19_0001,S19,4,test,kenalake jenengku alifarahmanu dahasana,kenalake jenengku alifarahmanu dahasana
+S19_0033,S19,4,test,tugas tugas yang teko barangan kuwi kadang nggawejam turur adok terganggu,tugas tugas yang teko barangan kuwi kadang nggawejam turur adok terganggu
+S16_0043,S16,4,test,bengi aku mangan bengi banjur nerus ke nggarap opo sing dilampung,bengi aku mangan bengi banjur nerus ke nggarap opo sing dilampung
+S09_0025,S09,4,test,ya iku loro watun dan lananganan siji,ya iku loro watun dan lananganan siji
+S16_0014,S16,4,test,kuwis melaku seko januari tekan sakiki lah lumayan wes perang kulan yo iku ya,kuwis melaku seko januari tekan sakiki lah lumayan wes perang kulan yo iku ya
+S01_0042,S01,4,test,mentah iku mangan baneng ngave utomu ngobro ngobrol,mentah iku mangan baneng ngave utomu ngobro ngobrol
+S16_0040,S16,4,test,sure aku biasane ngaso sedela kadang olahraga kadang mau melaku melaku ngurangi stres ini,sure aku biasane ngaso sedela kadang olahraga kadang mau melaku melaku ngurangi stres ini
+S16_0108,S16,4,test,neng jang neng jong aku iso ento kepastiannya seko magang ngenerti iki,neng jang neng jong aku iso ento kepastiannya seko magang ngenerti iki
+S01_0091,S01,4,test,nane senajan ngono aku ngerti nek pareiku sehat lan duwe marfat,nane senajan ngono aku ngerti nek pareiku sehat lan duwe marfat
+S01_0067,S01,4,test,morgot ilmu yang dipelajari nang kelas iku langsung iso ditrapno nang kehidupannya,morgot ilmu yang dipelajari nang kelas iku langsung iso ditrapno nang kehidupannya
+S01_0071,S01,4,test,macem macem ono sing seneng guyon ono seng serius lan ono song rajin banget sinau,macem macem ono sing seneng guyon ono seng serius lan ono song rajin banget sinau
+S01_0104,S01,4,test,kayak sayuran lontong tahu tempe wawohan lan sing ursapi,kayak sayuran lontong tahu tempe wawohan lan sing ursapi
+S01_0105,S01,4,test,seng gawe panganan iki unik yaku bumbune sing gunda nopetis,seng gawe panganan iki unik yaku bumbune sing gunda nopetis
+S16_0064,S16,4,test,nanging malah kuwi seng ngadolane ki ora dilalek ki saiki nek dialing ya ku seng uyu dewe,nanging malah kuwi seng ngadolane ki ora dilalek ki saiki nek dialing ya ku seng uyu dewe
+S16_0074,S16,4,test,neng kaliurang neng kaliureng ini panganan e jadah pasut e kok kudah ke jadahan,neng kaliurang neng kaliureng ini panganan e jadah pasut e kok kudah ke jadahan
+S01_0035,S01,4,test,aku iso ngudak ne waktuku kanggo istirahat malah raga utoh dolan bareng konco konco,aku iso ngudak ne waktuku kanggo istirahat malah raga utoh dolan bareng konco konco
+S01_0087,S01,4,test,sakjanya aku gak terlalu milih milih makanan tapi nek nek disu,sakjanya aku gak terlalu milih milih makanan tapi nek nek disu
+S09_0044,S09,4,test,terus kala koloran dee pasti,terus kala koloran dee pasti
+S16_0010,S16,4,test,tapi nek saking aku nek bagian sistem e iku bagi melok projekan dosain,tapi nek saking aku nek bagian sistem e iku bagi melok projekan dosain
+S19_0004,S19,4,test,nek ditekoni omah kongendi aku asline wong sleman jogja karta,nek ditekoni omah kongendi aku asline wong sleman jogja karta
+S09_0006,S09,4,test,kalo aku masak kanggo mung liyo hatiku seneng puar puaran rek,kalo aku masak kanggo mung liyo hatiku seneng puar puaran rek
+S16_0035,S16,4,test,jur aku mangat kuliah neng anak kasa kemalbu kelas uruwa kedosa lan nyata cing penting,jur aku mangat kuliah neng anak kasa kemalbu kelas uruwa kedosa lan nyata cing penting
+S16_0088,S16,4,test,dine adewe ngnalisis matrix ode kalo ini nestine serenatang tujuan,dine adewe ngnalisis matrix ode kalo ini nestine serenatang tujuan
+S01_0039,S01,4,test,nek libur biasane aku ngunakno waktuku kanggo istirahat lan narkoni hogipika,nek libur biasane aku ngunakno waktuku kanggo istirahat lan narkoni hogipika
+S16_0051,S16,4,test,waktu kepungko rakut tau lungo dolan menyang kaliurang,waktu kepungko rakut tau lungo dolan menyang kaliurang
+S01_0026,S01,4,test,giatanku saben dina biasane dimulai tekotang isu terus siap siap kanggo kuliah,giatanku saben dina biasane dimulai tekotang isu terus siap siap kanggo kuliah
+S01_0098,S01,4,test,mergo menurutku panganan kaya ngono rasanya luwih nikmat neng dipangan langsung ngangkota,mergo menurutku panganan kaya ngono rasanya luwih nikmat neng dipangan langsung ngangkota
+S09_0041,S09,4,test,soko hubungan saiki aku dadi luwih semangat kuliah ne,soko hubungan saiki aku dadi luwih semangat kuliah ne
+S09_0043,S09,4,test,aku juga njelanjah pangunan anyar bareng de,aku juga njelanjah pangunan anyar bareng de
+S16_0077,S16,4,test,nah kurang aku sih aku ngerti kadang wong kudu mandek sederlok kanggo ngrosakkepurep,nah kurang aku sih aku ngerti kadang wong kudu mandek sederlok kanggo ngrosakkepurep
+S09_0072,S09,4,test,aku rumangso awak kuwi iku terus berkembang neng sak ben fase,aku rumangso awak kuwi iku terus berkembang neng sak ben fase
+S01_0111,S01,4,test,dadi nek ono koncokku teko luar su kota sing dolan nang surabaya,dadi nek ono koncokku teko luar su kota sing dolan nang surabaya
+S01_0014,S01,4,test,menurutku mlayu iku gak mung nggawe banden sehat tapi yong lati disipin lan kesabaran,menurutku mlayu iku gak mung nggawe banden sehat tapi yong lati disipin lan kesabaran
+S19_0064,S19,4,test,awa e dewe tetep butuh wektu kanggo rehat lan menikmati keindahan alam,awa e dewe tetep butuh wektu kanggo rehat lan menikmati keindahan alam
+S19_0015,S19,4,test,nanging aku nyoba tetep menikmati prosesi ben ora gampang seneng,nanging aku nyoba tetep menikmati prosesi ben ora gampang seneng
+S01_0033,S01,4,test,dino sing paling tak seneng isa minggu iku dino minggo,dino sing paling tak seneng isa minggu iku dino minggo
+S01_0047,S01,4,test,saiki aku kuliah nang institut teknologiki bandung utawa biasane disebut itb,saiki aku kuliah nang institut teknologiki bandung utawa biasane disebut itb
+S19_0014,S19,4,test,senajan kadangkalo tugasnya teko barengan lan nggawe momet,senajan kadangkalo tugasnya teko barengan lan nggawe momet
+S09_0026,S09,4,test,neng jomba ku jurusan ku aku doi loro eh konco lanang,neng jomba ku jurusan ku aku doi loro eh konco lanang
+S19_0023,S19,4,test,soko omah neng daerah seliman aku kudu nempuh perjalanan menyang kampus,soko omah neng daerah seliman aku kudu nempuh perjalanan menyang kampus
+S01_0055,S01,4,test,aku pengin sinau caranya teknologiku digawin adik kebangno supaya,aku pengin sinau caranya teknologiku digawin adik kebangno supaya
+S16_0093,S16,4,test,kita juga bisa liat tray kemana yang menghasilkan bangkitan paling banyak tuh dari situ,kita juga bisa liat tray kemana yang menghasilkan bangkitan paling banyak tuh dari situ
+S19_0041,S19,4,test,sakwise seminggu butuh sirah rasane mumet mikirake pasina on lan macem macem proyek,sakwise seminggu butuh sirah rasane mumet mikirake pasina on lan macem macem proyek
+S16_0007,S16,4,test,sing paling sering tak garap akhir akhir iki ya iku babagan transportasi,sing paling sering tak garap akhir akhir iki ya iku babagan transportasi
+S16_0032,S16,4,test,same saya tangi aku biasanya adu sarapan banjur gana api stilo,same saya tangi aku biasanya adu sarapan banjur gana api stilo
+S16_0003,S16,4,test,aku saiki lagi kuliah ning jurusan teneng si belu gm angkatan rong ya wut roli kor,aku saiki lagi kuliah ning jurusan teneng si belu gm angkatan rong ya wut roli kor
+S01_0037,S01,4,test,menurutku penting banget duwe waktu ke kanggo istirahat sakwise seminggu,menurutku penting banget duwe waktu ke kanggo istirahat sakwise seminggu
+S01_0077,S01,4,test,kompetisi bisnis kes tingkat nasional,kompetisi bisnis kes tingkat nasional
+S01_0025,S01,4,test,saiki aku lagi kuliah nang itb jurusan teknik informatika,saiki aku lagi kuliah nang itb jurusan teknik informatika
+S19_0051,S19,4,test,sakwise nempu berjalanan sing lumayan akhirnya awak dewe tekan ning panggonan tujuan,sakwise nempu berjalanan sing lumayan akhirnya awak dewe tekan ning panggonan tujuan
+S01_0094,S01,4,test,ngarbu mergo menurutku luwih praktis utamane nek mangan sing,ngarbu mergo menurutku luwih praktis utamane nek mangan sing
+S09_0008,S09,4,test,karena aku malu lomba seng akeh mulai dari pendidikan sampe menan pendidika,karena aku malu lomba seng akeh mulai dari pendidikan sampe menan pendidika
+S19_0003,S19,4,test,aku lair neng jog jakarta lan saiki umurku wes mal buwa lulus taun,aku lair neng jog jakarta lan saiki umurku wes mal buwa lulus taun
+S16_0076,S16,4,test,sakwise sibuk kuliahlan ngarap tugas ngelektuk bayang ngono kui larang regane jauh tenan,sakwise sibuk kuliahlan ngarap tugas ngelektuk bayang ngono kui larang regane jauh tenan
+S01_0043,S01,4,test,nek pas liburan lumayan dowo aku seneng mulih nang omah kanggo ketemu keluarga,nek pas liburan lumayan dowo aku seneng mulih nang omah kanggo ketemu keluarga
+S16_0054,S16,4,test,awale aku lan konco konco mong omongan iseng bine dolan ngono,awale aku lan konco konco mong omongan iseng bine dolan ngono
+S01_0024,S01,4,test,pas sma aku ngerasa no akeh pengalaman singga weh aku weh mandiri lan penting ngatur waktu,pas sma aku ngerasa no akeh pengalaman singga weh aku weh mandiri lan penting ngatur waktu
+S19_0067,S19,4,test,bien aku taun jajal macem macem seleksi lan duwe bayangan pengen melipu jurusan liyong,bien aku taun jajal macem macem seleksi lan duwe bayangan pengen melipu jurusan liyong
+S01_0057,S01,4,test,rakat sakliyane iku menurutku jurusan informatika iku nduwe kesempatan kerja sing cukup luar,rakat sakliyane iku menurutku jurusan informatika iku nduwe kesempatan kerja sing cukup luar
+S01_0076,S01,4,test,paling tak inget sama kuliah iku pas aku lan timku berasal menang jurusi ji nang kom,paling tak inget sama kuliah iku pas aku lan timku berasal menang jurusi ji nang kom
+S09_0060,S09,4,test,mergo aku warak seneng tekstur sing pliket plikete iku dan rasane lo sepah,mergo aku warak seneng tekstur sing pliket plikete iku dan rasane lo sepah
+S01_0040,S01,4,test,kadang aku tangi luwih awan teko bisane terus olahraga utawa melayu,kadang aku tangi luwih awan teko bisane terus olahraga utawa melayu
+S19_0074,S19,4,test,dadi mahasiswa teknologi pendidikan unye kuwi gaweane ora adoh adoh sekolahyar lepop,dadi mahasiswa teknologi pendidikan unye kuwi gaweane ora adoh adoh sekolahyar lepop
+S19_0047,S19,4,test,hawo seliman landa era sekitar sing ijihadem gitambah angin esok sing nani awak,hawo seliman landa era sekitar sing ijihadem gitambah angin esok sing nani awak
+S01_0009,S01,4,test,hobiku ono akeh tapi sing paling tak seneng isa iki yo iku oloraga utamane mlayu,hobiku ono akeh tapi sing paling tak seneng isa iki yo iku oloraga utamane mlayu
+S09_0051,S09,4,test,nek prancangan iku koyo tugas akhir e dari pro digun sendiri,nek prancangan iku koyo tugas akhir e dari pro digun sendiri
+S19_0057,S19,4,test,cukup lungguh aneng pinggir pesentih angat lan nye mil gorengan sing ije mulet mulet,cukup lungguh aneng pinggir pesentih angat lan nye mil gorengan sing ije mulet mulet
+S01_0034,S01,4,test,mergo pas dino minggu biasane aku luwih santai lan gak teralu akeh tgadden kuliah,mergo pas dino minggu biasane aku luwih santai lan gak teralu akeh tgadden kuliah
+S16_0046,S16,4,test,sakdurungi turu aku biasane nonton video utawa ngrungokke musik sedela,sakdurungi turu aku biasane nonton video utawa ngrungokke musik sedela
+S16_0057,S16,4,test,sekan hari haa neng ake budhal esok esok tau hawane seh adem taliannya durang rame,sekan hari haa neng ake budhal esok esok tau hawane seh adem taliannya durang rame
+S19_0048,S19,4,test,rasane langsung bisa ngilangke roso ngantuk lan roso kesel sing numpok seming bliki,rasane langsung bisa ngilangke roso ngantuk lan roso kesel sing numpok seming bliki
+S16_0059,S16,4,test,nali ngono neng pemandangan nek neng aku langsung kaget uwapi pol,nali ngono neng pemandangan nek neng aku langsung kaget uwapi pol
+S19_0032,S19,4,test,sing paling saru sekaligus gawe momet yo iku nyen resmal bomo sim tugas lan ujian,sing paling saru sekaligus gawe momet yo iku nyen resmal bomo sim tugas lan ujian
+S01_0017,S01,4,test,bocah seneng dolanan karo konco konco sakwise sekolah biasane aku dolan an bareng konco aku,bocah seneng dolanan karo konco konco sakwise sekolah biasane aku dolan an bareng konco aku
+S16_0011,S16,4,test,dadi kaya nanglity tentang ekosistem transportasi online ning indonesia,dadi kaya nanglity tentang ekosistem transportasi online ning indonesia
+S09_0021,S09,4,test,setiap panganan baru anyar panganannya anyar dimanang aku pasti cobain satu satu sih,setiap panganan baru anyar panganannya anyar dimanang aku pasti cobain satu satu sih
+S19_0045,S19,4,test,kiro kiro esuk meruput sakwise kabeh siap awak dewe langsung mangkat nampak motor,kiro kiro esuk meruput sakwise kabeh siap awak dewe langsung mangkat nampak motor
+S19_0042,S19,4,test,aku lan konco konco sepaket kanggo dolan menyang daerah alam ning sekitar jogjak,aku lan konco konco sepaket kanggo dolan menyang daerah alam ning sekitar jogjak
+S01_0004,S01,4,test,aku seneng nyoba halan nyar mergo aku gak seneng nek di kongkon ngelakoni kegiatan seng podo terus bendino,aku seneng nyoba halan nyar mergo aku gak seneng nek di kongkon ngelakoni kegiatan seng podo terus bendino
+S19_0031,S19,4,test,dadi kegiatan kuliahku kerep banget adep adepan karo laptop lan macem macem proyek,dadi kegiatan kuliahku kerep banget adep adepan karo laptop lan macem macem proyek
+S01_0110,S01,4,test,sakliyane rujat ingor surabaya terkenal kalau lentang barat tau tek lan rawo,sakliyane rujat ingor surabaya terkenal kalau lentang barat tau tek lan rawo
+S09_0010,S09,4,test,mergo pas pandemi covid aku neng omahai lan karap loro,mergo pas pandemi covid aku neng omahai lan karap loro
+S01_0022,S01,4,test,terus pas sma aku weleweh serius mikirno masa depanku utamane soal kuliah,terus pas sma aku weleweh serius mikirno masa depanku utamane soal kuliah
+S01_0107,S01,4,test,senajan mungkin kanggo wong sing durung tau nyoba rasa ne pasti rodo aneh,senajan mungkin kanggo wong sing durung tau nyoba rasa ne pasti rodo aneh
+S01_0095,S01,4,test,ono kuahe sakliyane iku aku ngangok sendok lan nggarapu ngawit tanganku tetep reslek,ono kuahe sakliyane iku aku ngangok sendok lan nggarapu ngawit tanganku tetep reslek
+S16_0107,S16,4,test,mergo yo kan mau tugas akhir tentangkan arti toh dadine yo penggriusan golek data lane penuh,mergo yo kan mau tugas akhir tentangkan arti toh dadine yo penggriusan golek data lane penuh
+S19_0012,S19,4,test,saiki kegiatanku lueh akeh kanggo fokus sinau lan ngembangke keterampilan anyar,saiki kegiatanku lueh akeh kanggo fokus sinau lan ngembangke keterampilan anyar
+S01_0078,S01,4,test,waktu iku aku lan konco konco ku kudunga analisis masal bisnis lan nyiapno solusi sing apa,waktu iku aku lan konco konco ku kudunga analisis masal bisnis lan nyiapno solusi sing apa
+S19_0035,S19,4,test,senajan sibuk karo urusan akademik aku tetep ngusahate supaya duwe wektu kanggo istirahat,senajan sibuk karo urusan akademik aku tetep ngusahate supaya duwe wektu kanggo istirahat
+S19_0029,S19,4,test,babu kelas ngeru ngaake penjelasan sekodo sen lan mesthine diskusi bareng koncok koncik,babu kelas ngeru ngaake penjelasan sekodo sen lan mesthine diskusi bareng koncok koncik
+S16_0029,S16,4,test,jak dino dino kuwi biasanya diwiwiwiwiti nalika utang esok kiro kiro jam pitu lah,jak dino dino kuwi biasanya diwiwiwiwiti nalika utang esok kiro kiro jam pitu lah
+S01_0068,S01,4,test,kata selama kuliah aku nuwe konco konco cedek sing sering nge teknologi,kata selama kuliah aku nuwe konco konco cedek sing sering nge teknologi
+S16_0096,S16,4,test,dadi dadine kita dewen duwe jalore sek adek banget mono,dadi dadine kita dewen duwe jalore sek adek banget mono
+S19_0037,S19,4,test,nah nek wes ketemu iku iku luwak sekir weh gawa utawa pas weekend,nah nek wes ketemu iku iku luwak sekir weh gawa utawa pas weekend
+S19_0038,S19,4,test,aku luwih seneng dolan ning alam utawa mong sekedar jalan jalan golekawa seger ning sekitar jogja,aku luwih seneng dolan ning alam utawa mong sekedar jalan jalan golekawa seger ning sekitar jogja
+S19_0011,S19,4,test,utawa mong sekedar ngerngwokke musik neng perjalanan kuwi wes cukup nggawe pikiran dadi seger meneh,utawa mong sekedar ngerngwokke musik neng perjalanan kuwi wes cukup nggawe pikiran dadi seger meneh
+S01_0008,S01,4,test,menurutku nek kerja bareng awake dhewe isok lan tukar pikiran lan sinau tukau pengalaman ne wong liyo,menurutku nek kerja bareng awake dhewe isok lan tukar pikiran lan sinau tukau pengalaman ne wong liyo
+S01_0065,S01,4,test,teko pengalaman manggangiku aku dadi luwih ngerti gambaren dunia sing sing sak tenane,teko pengalaman manggangiku aku dadi luwih ngerti gambaren dunia sing sing sak tenane
+S09_0020,S09,4,test,juga aku suka jajal panganan neng dimalang,juga aku suka jajal panganan neng dimalang
+S09_0013,S09,4,test,kaya alasanku kuliah ning kene mergo aku ora ditompo ning fakutas ke doktor rang,kaya alasanku kuliah ning kene mergo aku ora ditompo ning fakutas ke doktor rang
+S19_0017,S19,4,test,mula soko kuwi ning kene aku pengin banget nambah konco lan pas aduluran anyar,mula soko kuwi ning kene aku pengin banget nambah konco lan pas aduluran anyar
+S19_0044,S19,4,test,sing penting hawane adem pemandangane asri lan cukup kanggo nggawe pikiran dadi seger meneh,sing penting hawane adem pemandangane asri lan cukup kanggo nggawe pikiran dadi seger meneh
+S19_0061,S19,4,test,sakwise dino wis sore lan srengenge wis mulai surup awak diwe akhir siap siap kanggo bali menyang omah,sakwise dino wis sore lan srengenge wis mulai surup awak diwe akhir siap siap kanggo bali menyang omah
+S01_0015,S01,4,test,sakliyane olahraga aku ya seneng rungokno musik dolan bareng konco konco lan nyoba pengalaman nanyar,sakliyane olahraga aku ya seneng rungokno musik dolan bareng konco konco lan nyoba pengalaman nanyar
+S01_0079,S01,4,test,tapi persiapane gak gampang mergo awake dhewe kudu diskusi riset lan latihan presentasi nganti bengi,tapi persiapane gak gampang mergo awake dhewe kudu diskusi riset lan latihan presentasi nganti bengi
+S16_0026,S16,4,test,naku goseneng kenalan karo wanganya saben ketemu wanganyar mesti ono ae sing senjata dipelajaran uto mulata di konco sing api,naku goseneng kenalan karo wanganya saben ketemu wanganyar mesti ono ae sing senjata dipelajaran uto mulata di konco sing api
+S01_0028,S01,4,test,sakwise kelas biasanya aku ngerjakno tugas diskusi kelompok lan metu karo kegiatan,sakwise kelas biasanya aku ngerjakno tugas diskusi kelompok lan metu karo kegiatan
+S16_0021,S16,4,test,nek waktu lenggar aku seneng ngegambar ngopi dolan nonton film eh telan game,nek waktu lenggar aku seneng ngegambar ngopi dolan nonton film eh telan game
+S19_0005,S19,4,test,nek ngomongke babagan hobi aku ki seneng banget karo sing jenenge dolan ning alam,nek ngomongke babagan hobi aku ki seneng banget karo sing jenenge dolan ning alam
+S19_0008,S19,4,test,nek wis nemu wektu nggo nindakke hobiku kuwi rasane pikiran dadi adem lan siap nampok kenyataan meneh,nek wis nemu wektu nggo nindakke hobiku kuwi rasane pikiran dadi adem lan siap nampok kenyataan meneh
+S01_0092,S01,4,test,ganggo awak dadi nek anak panganan sing gak seneng nih aku biasanya tetep gelem nyoba tapi mungkin gak mangan ake ake,ganggo awak dadi nek anak panganan sing gak seneng nih aku biasanya tetep gelem nyoba tapi mungkin gak mangan ake ake
+S09_0009,S09,4,test,nalika sma aku malah mefrasal males lan nawa uring kih juga sih,nalika sma aku malah mefrasal males lan nawa uring kih juga sih
+S16_0028,S16,4,test,mungkin sakmono wae perkenalane motor nungun sing kusing ngono ngin dan ngono kurangnya tak nungu npangga beramu salam penalga,mungkin sakmono wae perkenalane motor nungun sing kusing ngono ngin dan ngono kurangnya tak nungu npangga beramu salam penalga
+S16_0085,S16,4,test,sek nganalisis kinerja lrt dan integrasinya terhadap moda feeder,sek nganalisis kinerja lrt dan integrasinya terhadap moda feeder
+S01_0096,S01,4,test,tapi nek mangan panganan tertentu koyo am goreng bebek goregg utuh penyetan,tapi nek mangan panganan tertentu koyo am goreng bebek goregg utuh penyetan
+S01_0086,S01,4,test,nek panganan sing paling gak tak seneng iku,nek panganan sing paling gak tak seneng iku
+S09_0059,S09,4,test,panganan sing paling ora tak senengnya ya iku sodarane sego ya ikuk ketan,panganan sing paling ora tak senengnya ya iku sodarane sego ya ikuk ketan
+S16_0101,S16,4,test,intergrasi moda feeder analisis trepe simon dan integrasi modah feeder ngono kui,intergrasi moda feeder analisis trepe simon dan integrasi modah feeder ngono kui
+S19_0034,S19,4,test,tapi yow opio meneh kabeh kuwi pancen wis dadi perangan seko proses lan tanggung jawab dadi mahasisma,tapi yow opio meneh kabeh kuwi pancen wis dadi perangan seko proses lan tanggung jawab dadi mahasisma
+S19_0007,S19,4,test,tapi mis koyok tembus setres sakwise kesel mikirake urip karo tugas sing ora ono entekin,tapi mis koyok tembus setres sakwise kesel mikirake urip karo tugas sing ora ono entekin
+S16_0099,S16,4,test,biasarane kita dewe iki iso meratakan hal tersebut mangkart tidak terjadi kepadatan yang berlebih lah ngono,biasarane kita dewe iki iso meratakan hal tersebut mangkart tidak terjadi kepadatan yang berlebih lah ngono
+S19_0018,S19,4,test,aku yakin saben wong sing tak temoni pas dinduwe cerita pengalaman utawa kehalian sing bedo bedo,aku yakin saben wong sing tak temoni pas dinduwe cerita pengalaman utawa kehalian sing bedo bedo
+S01_0013,S01,4,test,saiki aku ya mulai melu acara lomba lari mulai teko jarak si cendek sampe jarak sing luwih adoh,saiki aku ya mulai melu acara lomba lari mulai teko jarak si cendek sampe jarak sing luwih adoh
+S09_0040,S09,4,test,gak nyong gak nyongko kalau aku bakal pacaran kalau karo dee,gak nyong gak nyongko kalau aku bakal pacaran kalau karo dee
+S16_0068,S16,4,test,ya kan yang cuk jaya mangan kase gudek kio opo sih ngek neng arang mangan pak pia paling kua rasa neng pual,ya kan yang cuk jaya mangan kase gudek kio opo sih ngek neng arang mangan pak pia paling kua rasa neng pual
+S01_0001,S01,4,test,aku asline teko surabaya jawa timur surabayu iku salah satu kota gede lang indonesia seng terkenal panas rame lan kegiatane,aku asline teko surabaya jawa timur surabayu iku salah satu kota gede lang indonesia seng terkenal panas rame lan kegiatane
+S19_0079,S19,4,test,nek babagan cita cita ing masa depan aku pengen banget ngetrapke ilmu sing tak sinau ing une,nek babagan cita cita ing masa depan aku pengen banget ngetrapke ilmu sing tak sinau ing une
+S01_0069,S01,4,test,waktu bareng biasanya aku ketemu konco konco pas kelas ngerjakno tugas kelompok utawa pas kegiatan organisasi,waktu bareng biasanya aku ketemu konco konco pas kelas ngerjakno tugas kelompok utawa pas kegiatan organisasi
+S16_0045,S16,4,test,mangang aku yu anyu bong acar supaya ora kebacut amarga nek kurang turu es suwe malah ga iso mikir lan ngantuk pol,mangang aku yu anyu bong acar supaya ora kebacut amarga nek kurang turu es suwe malah ga iso mikir lan ngantuk pol
+S16_0115,S16,4,test,mugi mugi kaya kabeh seng rungka kaya iki iso sukses sehat dan bermanfaat lagi nuwisahdan bangsa,mugi mugi kaya kabeh seng rungka kaya iki iso sukses sehat dan bermanfaat lagi nuwisahdan bangsa
+S16_0036,S16,4,test,nek pasik ora ono aku biasane nggarap tugas neng kafe neng ra neng laboraterium bahan bangunan,nek pasik ora ono aku biasane nggarap tugas neng kafe neng ra neng laboraterium bahan bangunan
+S19_0030,S19,4,test,saiki aku lagi akeh sinau lan nggarap hal hal steng berhubungan karo teknologi lan pengembangan media,saiki aku lagi akeh sinau lan nggarap hal hal steng berhubungan karo teknologi lan pengembangan media
+S16_0017,S16,4,test,bayaran konon sering kan benak yo pokoknya sek babagan teknik sibir tak lakon lah tapi nek spesial esku dewe ki wane ngantin iku sibir,bayaran konon sering kan benak yo pokoknya sek babagan teknik sibir tak lakon lah tapi nek spesial esku dewe ki wane ngantin iku sibir
+S09_0073,S09,4,test,sukuwi aku juga iso jipuk akeh tapi wulang soko kesalahan kesan neng bien,sukuwi aku juga iso jipuk akeh tapi wulang soko kesalahan kesan neng bien
+S01_0080,S01,4,test,kadang ono perbelianan mendapat antar anggota tim tapi akhirnya aku edhewe yow iso nemokno solusi,kadang ono perbelianan mendapat antar anggota tim tapi akhirnya aku edhewe yow iso nemokno solusi
+S19_0022,S19,4,test,yen entuk jadwal kelas esok rasane kudu perjuangan banget nge ngumpul kenyowo ben ora telat nul bu kampus,yen entuk jadwal kelas esok rasane kudu perjuangan banget nge ngumpul kenyowo ben ora telat nul bu kampus
+S01_0036,S01,4,test,saliane iku dino minggu ya jadi kesempatan ku kanggo aku nglakoni kegiatan sing tak senengi tapi gak sempet tak lakoni pas dino biasa,saliane iku dino minggu ya jadi kesempatan ku kanggo aku nglakoni kegiatan sing tak senengi tapi gak sempet tak lakoni pas dino biasa
+S16_0023,S16,4,test,aku percaya urep kui kudu imbang ora ng mengarap dukas terus nanging yo kuduh ngaso supaya pikiran tetep segeran waras,aku percaya urep kui kudu imbang ora ng mengarap dukas terus nanging yo kuduh ngaso supaya pikiran tetep segeran waras
+S19_0059,S19,4,test,ora lali momen momen koyok ngene iki mesti tak manfaatke kanggo foto foto lan ngerkam video sedhidhik nggo kenang kenangan,ora lali momen momen koyok ngene iki mesti tak manfaatke kanggo foto foto lan ngerkam video sedhidhik nggo kenang kenangan
+S16_0106,S16,4,test,seusah dihado yo pengen magang golek magang neng prekkan prekank aku saiki pengen magang neng lrt si jan,seusah dihado yo pengen magang golek magang neng prekkan prekank aku saiki pengen magang neng lrt si jan
+S16_0047,S16,4,test,goi wektu kanggo ngelangi kesel sak dina ne banjur turu lan ngarep ngarepsesok loe hape dine pang dina iki,goi wektu kanggo ngelangi kesel sak dina ne banjur turu lan ngarep ngarepsesok loe hape dine pang dina iki
+S09_0046,S09,4,test,sakjane isakeh bab liyane sing tak rasa akeh barang dee sejauh tiga tahun ini,sakjane isakeh bab liyane sing tak rasa akeh barang dee sejauh tiga tahun ini
+S09_0048,S09,4,test,kaya aku lagi simu manggam ning salah satu perusahaan farmasi duwe amerika,kaya aku lagi simu manggam ning salah satu perusahaan farmasi duwe amerika
+S09_0062,S09,4,test,sak sak hap iku bisa langsung entuk kad bohithra cajuran lan protei berbat protei,sak sak hap iku bisa langsung entuk kad bohithra cajuran lan protei berbat protei
+S19_0013,S19,4,test,utamane sing berbahu teknologi media lan coro nggawe materi utawa karyo sing kreatif lan migunani,utamane sing berbahu teknologi media lan coro nggawe materi utawa karyo sing kreatif lan migunani
+S19_0077,S19,4,test,kadangkalo yang tugas tugas proyek kan ujian wis tokko barengan rasane pancen kudu siap siap begadang lan motor otak,kadangkalo yang tugas tugas proyek kan ujian wis tokko barengan rasane pancen kudu siap siap begadang lan motor otak
+S01_0085,S01,4,test,aku seneng susi mergo rasane iku menutku enak lan unik,aku seneng susi mergo rasane iku menutku enak lan unik
+S16_0092,S16,4,test,jadi kita jadi sendar lak dalan kuwi ki kapasitasnya sepi ro tingkat keramenan kepadatan kesibugana seberapa,jadi kita jadi sendar lak dalan kuwi ki kapasitasnya sepi ro tingkat keramenan kepadatan kesibugana seberapa
+S19_0069,S19,4,test,sakwise lewat proses yang lumayan dawa takdir akhirnya nonton aku dadi bagian sekolah kampus sekarang malang iki,sakwise lewat proses yang lumayan dawa takdir akhirnya nonton aku dadi bagian sekolah kampus sekarang malang iki
+S01_0062,S01,4,test,melu kegiatan organisasi akeh nggawe ngolih pengalaman,melu kegiatan organisasi akeh nggawe ngolih pengalaman
+S16_0114,S16,4,test,okeoke semono wae saka aku maternun ya sambun urungoke tekan sakmene dawane,okeoke semono wae saka aku maternun ya sambun urungoke tekan sakmene dawane
+S19_0027,S19,4,test,ning perjalanan tak sempetke ngerngokke musik nggomodal semangat sakdurunge ketemu materi kudiah lan dosen,ning perjalanan tak sempetke ngerngokke musik nggomodal semangat sakdurunge ketemu materi kudiah lan dosen
+S19_0065,S19,4,test,basan tekan ngomah kekiran wes dadi adem lan siap nompok kenyataan meneh kanggo ngadepi minggu seng anyar,basan tekan ngomah kekiran wes dadi adem lan siap nompok kenyataan meneh kanggo ngadepi minggu seng anyar
+S19_0080,S19,4,test,iki kanggo nggawe kario utawa inovasi nyata neng bidang teknologi pendidikan lan pengembangan software pembelajaran,iki kanggo nggawe kario utawa inovasi nyata neng bidang teknologi pendidikan lan pengembangan software pembelajaran
+S09_0056,S09,4,test,sadawane dalan iku pemandangane ijo royo royo lan hawane isih seger banget,sadawane dalan iku pemandangane ijo royo royo lan hawane isih seger banget
+S19_0021,S19,4,test,sakwise tangi lan nyiapake awak agenda pisanan singku tu dilakoni yo iku meriksa jadwal kuliah lan numpo tugas,sakwise tangi lan nyiapake awak agenda pisanan singku tu dilakoni yo iku meriksa jadwal kuliah lan numpo tugas
+S19_0078,S19,4,test,tapi yopi meneh kabeh kuwi dadi bagian seko proses ngasah kemampuan ben awake dhewe siap neng do nyo kerja mengko,tapi yopi meneh kabeh kuwi dadi bagian seko proses ngasah kemampuan ben awake dhewe siap neng do nyo kerja mengko
+S01_0003,S01,4,test,nek disurun jelas no sifatku nutku aku iki wong sing seneng nyoba hal anyar tangun jawab lan gampang menasaran,nek disurun jelas no sifatku nutku aku iki wong sing seneng nyoba hal anyar tangun jawab lan gampang menasaran
+S01_0083,S01,4,test,panganan sing pangin tak seneng itu,panganan sing pangin tak seneng itu
+S16_0075,S16,4,test,nah sore kita ndelok sunset nangite warna orin campur kungu adhiku dadi tantrem wayem pol ses,nah sore kita ndelok sunset nangite warna orin campur kungu adhiku dadi tantrem wayem pol ses
+S01_0029,S01,4,test,misasi mergo aku yo aktif naik organisasi kampus kadang aku kudu melu rapat lan ngurus kegiatan bareng konco konco,misasi mergo aku yo aktif naik organisasi kampus kadang aku kudu melu rapat lan ngurus kegiatan bareng konco konco
+S16_0109,S16,4,test,muga muga ndang seman kapin jakarta tango lo ya neng iso ngrampungke si san iki tugas akhir iki minggu ngrangpung cukup data wis ra ngpung lulus,muga muga ndang seman kapin jakarta tango lo ya neng iso ngrampungke si san iki tugas akhir iki minggu ngrangpung cukup data wis ra ngpung lulus
+S01_0031,S01,4,test,terus nek bengi biasane aku nggarap tugas maneh belajar utawi sirhat karo nonton video lan ngurung rakna musik,terus nek bengi biasane aku nggarap tugas maneh belajar utawi sirhat karo nonton video lan ngurung rakna musik
+S19_0026,S19,4,test,tapi kadangkalo yu nyenengake amargo iso ngrasakake hawa seger lan ndelok suasana jogja sing wes mulai sibuk,tapi kadangkalo yu nyenengake amargo iso ngrasakake hawa seger lan ndelok suasana jogja sing wes mulai sibuk
+S19_0060,S19,4,test,kanggo aku liburan ning alam kuwi pancen dadi coro paling ampuh kanggo balik ki tenogo sakdurunge bali adep adepan karo kenyataan,kanggo aku liburan ning alam kuwi pancen dadi coro paling ampuh kanggo balik ki tenogo sakdurunge bali adep adepan karo kenyataan
+S09_0065,S09,4,test,eh bisa atau betawi iku aku nyaran ke banget soto betawi lan mi,eh bisa atau betawi iku aku nyaran ke banget soto betawi lan mi
+S19_0050,S19,4,test,angger ono pemandangan sing apik utawa sekuasana sing penang awak dewe bakal alon alon sampe ngerngokke musik lan ngobrol sampe ning dalan,angger ono pemandangan sing apik utawa sekuasana sing penang awak dewe bakal alon alon sampe ngerngokke musik lan ngobrol sampe ning dalan
+S19_0063,S19,4,test,perjalanan liburan singkat iki ngelingake aku yen ning antara kesibukan lan target target urip sing kudu digayuh,perjalanan liburan singkat iki ngelingake aku yen ning antara kesibukan lan target target urip sing kudu digayuh
+S09_0066,S09,4,test,kangkung betawi menurutku rasane loro panganan kuwi maneh kawar eh ras raso utamane ming kangkung betaw,kangkung betawi menurutku rasane loro panganan kuwi maneh kawar eh ras raso utamane ming kangkung betaw
+S09_0003,S09,4,test,menurutku berkasih kuwi eee pengap sumuk panas eh sasa jan jan,menurutku berkasih kuwi eee pengap sumuk panas eh sasa jan jan
+S19_0062,S19,4,test,senajan awak e rasanya podo pegel amargo perjalanan numpak motor tapi ing jero atine rasane seneng lan plong banget,senajan awak e rasanya podo pegel amargo perjalanan numpak motor tapi ing jero atine rasane seneng lan plong banget
+S16_0090,S16,4,test,warkah atau orang orang yang pergi kak elarti tadi nanti hasiliku ya adalah jalur yang bisa kita liat pembubanan nyiah,warkah atau orang orang yang pergi kak elarti tadi nanti hasiliku ya adalah jalur yang bisa kita liat pembubanan nyiah
+S01_0006,S01,4,test,terus iku aku yo termasuk wong sing tanggung jawab nek wes dikei tugas aku bakal usah ngrampungno tugas se api api,terus iku aku yo termasuk wong sing tanggung jawab nek wes dikei tugas aku bakal usah ngrampungno tugas se api api
+S16_0009,S16,4,test,dadi neng transportasi iki adewe sinau kutagan sistem transportasi perkerasan karo perancangan,dadi neng transportasi iki adewe sinau kutagan sistem transportasi perkerasan karo perancangan
+S16_0103,S16,4,test,terus ya wisal lulus aku pengen makarol ing bedang kono hubungane karol teknik si bel dan,terus ya wisal lulus aku pengen makarol ing bedang kono hubungane karol teknik si bel dan
+S01_0084,S01,4,test,susi iku salah satu panganan khas cepang sing bahandas areiku nasi karo iwa,susi iku salah satu panganan khas cepang sing bahandas areiku nasi karo iwa
+S09_0011,S09,4,test,neng iku kuliah kuliah aku mulai jajal jelajah akeh setiap hal,neng iku kuliah kuliah aku mulai jajal jelajah akeh setiap hal
+S19_0016,S19,4,test,kanggo aku sing paling penting yow iku iso njoko semangat lan konsisten ngayu target sing wis tak susun kanggo masa depan,kanggo aku sing paling penting yow iku iso njoko semangat lan konsisten ngayu target sing wis tak susun kanggo masa depan
+S19_0076,S19,4,test,mulai sekonyusun perbandingan model gurih kulung nggawe kwis interaktif nganggo platform game nganting rancang media pembelajaran visual sing menarik,mulai sekonyusun perbandingan model gurih kulung nggawe kwis interaktif nganggo platform game nganting rancang media pembelajaran visual sing menarik
+S01_0081,S01,4,test,bareng teko pengalaman itu aku sinau nek kerja keras komunikasi lan kerja samat,bareng teko pengalaman itu aku sinau nek kerja keras komunikasi lan kerja samat
+S19_0053,S19,4,test,pas mudun seko motor lan nyawang pemandangan ning sekitar rasane koyok kabeh beban tugas lan mumat kuliah langsung ilang saknaliko,pas mudun seko motor lan nyawang pemandangan ning sekitar rasane koyok kabeh beban tugas lan mumat kuliah langsung ilang saknaliko
+S19_0039,S19,4,test,dela pemandangan alam lan adoh siti sekolahyar laptop kui biskaya resep paling ampuh nggo ngilangke stres lan nisi energi meneh,dela pemandangan alam lan adoh siti sekolahyar laptop kui biskaya resep paling ampuh nggo ngilangke stres lan nisi energi meneh
+S01_0032,S01,4,test,dadi kegiatanku saben dino lumayan padet tapi aku tetep nyoba ngatur waktu ben kuliah organisasi lan hobiku isok melaku,dadi kegiatanku saben dino lumayan padet tapi aku tetep nyoba ngatur waktu ben kuliah organisasi lan hobiku isok melaku
+S16_0033,S16,4,test,nah aku ngecek ngeceke ki opo jenengnya pesan pesen pesen ngeccek hp cek wek anggono jadwal kuliah terutu kase kudu rampung ning jenok wi,nah aku ngecek ngeceke ki opo jenengnya pesan pesen pesen ngeccek hp cek wek anggono jadwal kuliah terutu kase kudu rampung ning jenok wi
+S19_0075,S19,4,test,saben dina ne sakliyane mulvuk kelas lan ngurungokke dosyen awak dhewe kerep banget diwanehi tugas nggawe lan nyusun materi pembelajaran,saben dina ne sakliyane mulvuk kelas lan ngurungokke dosyen awak dhewe kerep banget diwanehi tugas nggawe lan nyusun materi pembelajaran
+S16_0038,S16,4,test,awan aku mangan karo konco konco kadang mengobrol sing ora jelas nanging kuwi sing nggawe suasana dadi santai kepina,awan aku mangan karo konco konco kadang mengobrol sing ora jelas nanging kuwi sing nggawe suasana dadi santai kepina
+S16_0061,S16,4,test,ono kedajan sing lucu ade sempet kesasar amergo ngandal eke google mix sing jebolek nonton menyang dalan sing ora caro jogin sing lucuk lah,ono kedajan sing lucu ade sempet kesasar amergo ngandal eke google mix sing jebolek nonton menyang dalan sing ora caro jogin sing lucuk lah
+S16_0083,S16,4,test,lanjut sengake aku sedati mahasiswa tenik si pilihan mawis tak ceritanya nek perkenalan neng uge m nengkatan jelikur utoworongnya utowol dikurang,lanjut sengake aku sedati mahasiswa tenik si pilihan mawis tak ceritanya nek perkenalan neng uge m nengkatan jelikur utoworongnya utowol dikurang
+S16_0034,S16,4,test,nek sarapan aku seneng mangan sega pastine ubera tau godek lah lan ya kabeh wa seneng lah,nek sarapan aku seneng mangan sega pastine ubera tau godek lah lan ya kabeh wa seneng lah
+S19_0066,S19,4,test,nek dieling eling meneh perjalanan nganti iso kuliah ning unye iki koyo dene dalan sing kebak perjuangan lan crita,nek dieling eling meneh perjalanan nganti iso kuliah ning unye iki koyo dene dalan sing kebak perjuangan lan crita
+S16_0104,S16,4,test,dedewe sak tenik sibel lagi rame proyekan proyeksan ning ngono lah opo jeneng aneh ning jogja adek ra ning ngor kota neng jogja kan lagi no proyeka ke,dedewe sak tenik sibel lagi rame proyekan proyeksan ning ngono lah opo jeneng aneh ning jogja adek ra ning ngor kota neng jogja kan lagi no proyeka ke
+S16_0037,S16,4,test,nah tugas yang tersibli kuwi ki rano mandeke saban minggu mesthiana wis yang kutu digarap ya akhir lah projekan gano kapestun desain akhir lah pokok koi,nah tugas yang tersibli kuwi ki rano mandeke saban minggu mesthiana wis yang kutu digarap ya akhir lah projekan gano kapestun desain akhir lah pokok koi
+S09_0005,S09,4,test,hobiku masak mergo cilik aku seneng banget masak kangku wong liyo,hobiku masak mergo cilik aku seneng banget masak kangku wong liyo
+S19_0036,S19,4,test,nek ono cedok kelas utawa sakwise rampung kuliah aku lan konco konco biasane golek warung utawa kantin nggo ngisi wetang lan ngopro santai,nek ono cedok kelas utawa sakwise rampung kuliah aku lan konco konco biasane golek warung utawa kantin nggo ngisi wetang lan ngopro santai
+S09_0042,S09,4,test,luwe konco kanggo jajal makanan dan juga jajel setiap kegiatan yang neng ada di malang ikire,luwe konco kanggo jajal makanan dan juga jajel setiap kegiatan yang neng ada di malang ikire
+S01_0075,S01,4,test,menurutku nduwe konco sing api iku salahatu siji hal sing paling berharga selama kuliah salah siji pengalaman sing,menurutku nduwe konco sing api iku salahatu siji hal sing paling berharga selama kuliah salah siji pengalaman sing
+S09_0055,S09,4,test,aku seneng banget karo perjalanan kuwi mergo guru eh curu e isih api durung akeh wong dan sampai iku juga,aku seneng banget karo perjalanan kuwi mergo guru eh curu e isih api durung akeh wong dan sampai iku juga
+S16_0013,S16,4,test,jadi koyo kak dewe ngavek rekomendasi peraturannya ng pemerintah mentering mentering ono lah terkait nasil data suruwei transportersio ono lan ngekaukai aset analisi seh,jadi koyo kak dewe ngavek rekomendasi peraturannya ng pemerintah mentering mentering ono lah terkait nasil data suruwei transportersio ono lan ngekaukai aset analisi seh
+S09_0054,S09,4,test,brojur aniku koyo curuk aku wes lang jajah neng alam ketimbangan dolan neng kutah,brojur aniku koyo curuk aku wes lang jajah neng alam ketimbangan dolan neng kutah
+S16_0084,S16,4,test,aku lagi ono aing semester semester pungkasan lah semester semester akhir tuwono lernagi ngarap tugas akhir topik sih tak bilih yo gue tentang lrt kuwic adalah topik,aku lagi ono aing semester semester pungkasan lah semester semester akhir tuwono lernagi ngarap tugas akhir topik sih tak bilih yo gue tentang lrt kuwic adalah topik
+S01_0063,S01,4,test,utamane soal kepemimpinan komunikasi lan kerja bareng tim,utamane soal kepemimpinan komunikasi lan kerja bareng tim
+S09_0067,S09,4,test,awih eh eno rasa asin ngupih eh lan lagi poko eh dua panganan miku ku dua cip dicoba sih saranku,awih eh eno rasa asin ngupih eh lan lagi poko eh dua panganan miku ku dua cip dicoba sih saranku
+S16_0080,S16,4,test,lan sing paling penting dolan kuwi dudu mungkap panggonane nanging bab karo sopo lak dewe lungo sopok dewe bareng bareng wis paling penteng kuwi,lan sing paling penting dolan kuwi dudu mungkap panggonane nanging bab karo sopo lak dewe lungo sopok dewe bareng bareng wis paling penteng kuwi
+S16_0027,S16,4,test,dadi nek gopengen ngobrol pertek ping sibil blok babagan transportasi kuliah kutawong pek kutawa ming pengen dolan bareng ya rasa rasa sungkan lah,dadi nek gopengen ngobrol pertek ping sibil blok babagan transportasi kuliah kutawong pek kutawa ming pengen dolan bareng ya rasa rasa sungkan lah
+S19_0071,S19,4,test,nanging pas wis malbu lan jalanan iku liyah neng jurusan teknologi penedikan universitas negrijok jakarta aku justru nemu donyo anyar sing seru banget,nanging pas wis malbu lan jalanan iku liyah neng jurusan teknologi penedikan universitas negrijok jakarta aku justru nemu donyo anyar sing seru banget
+S19_0081,S19,4,test,aku percaya pendidikan sing dikemas kanthi kreatif lan ngona ake teknologi sing tepat bakal bantu ake uwang supaya luwih gampang lan seneng pas sinau,aku percaya pendidikan sing dikemas kanthi kreatif lan ngona ake teknologi sing tepat bakal bantu ake uwang supaya luwih gampang lan seneng pas sinau
+S16_0095,S16,4,test,utawa opo utawa nek semisal rauna pemerataan yo kuwi ingko malah dadi ketimpangan,utawa opo utawa nek semisal rauna pemerataan yo kuwi ingko malah dadi ketimpangan
+S16_0094,S16,4,test,ini kita bisa analisis kita bisa membuat kebijakan rekomendasi terkait pemerataan infrastruktur maupun sarana perasaan untuk menunjang jalur jalor lainnya,ini kita bisa analisis kita bisa membuat kebijakan rekomendasi terkait pemerataan infrastruktur maupun sarana perasaan untuk menunjang jalur jalor lainnya
+S16_0024,S16,4,test,jata cetakkuwe ra mulu mulu aku penjadi wong sing migunani sing iso nggawe inovasi ra nggo mbantu wong aket khususnya neng bidang teknik si bale,jata cetakkuwe ra mulu mulu aku penjadi wong sing migunani sing iso nggawe inovasi ra nggo mbantu wong aket khususnya neng bidang teknik si bale
+S16_0091,S16,4,test,mana jalan sek kui abot utawa rame utawa paling padep utawa dalan sek sepi sek kurang ngono peminate poko kurang sibuk lah ngono,mana jalan sek kui abot utawa rame utawa paling padep utawa dalan sek sepi sek kurang ngono peminate poko kurang sibuk lah ngono
+S16_0086,S16,4,test,jadi judulnya itu iki judul iki analisi strip assignment moda lrt terhadap integrasi moda feeder,jadi judulnya itu iki judul iki analisi strip assignment moda lrt terhadap integrasi moda feeder
+S16_0102,S16,4,test,jadi padah intinya kita ingin mengenalisis lah pangkitan tarikan wana yang membangkitkan ini kerameyan wana lah intinya,jadi padah intinya kita ingin mengenalisis lah pangkitan tarikan wana yang membangkitkan ini kerameyan wana lah intinya
+S19_0009,S19,4,test,sakliyane dolan menyang alam minongko wong sleman sing omah lan kegiatane ora aduh seko swasara jogja aku yang seneng banget nikmati perjalanan neng dalan,sakliyane dolan menyang alam minongko wong sleman sing omah lan kegiatane ora aduh seko swasara jogja aku yang seneng banget nikmati perjalanan neng dalan
+S19_0073,S19,4,test,tapi yo sinau kepiyek carane nggabungke pendidikan karo teknologi media lan nggawe mekanik ben proses sinau kuwi dadi luwih interaktis lan nyenengake,tapi yo sinau kepiyek carane nggabungke pendidikan karo teknologi media lan nggawe mekanik ben proses sinau kuwi dadi luwih interaktis lan nyenengake
+S16_0012,S16,4,test,nah kui ngkot putih jurnal ki satu ki dua terus presri lis utawa kabeh jenenge kui warto berita karo polisi brief,nah kui ngkot putih jurnal ki satu ki dua terus presri lis utawa kabeh jenenge kui warto berita karo polisi brief
+S09_0070,S09,4,test,sepiro abote masalah seng tak adepi aku tetep mesem karo wong liyo malahan wong wong seng cedek aku iku sampe rangah kalau aku lagi duwe masalah,sepiro abote masalah seng tak adepi aku tetep mesem karo wong liyo malahan wong wong seng cedek aku iku sampe rangah kalau aku lagi duwe masalah
+S16_0087,S16,4,test,jadi intinya adalah kita mengintegrasi jalur perjalanan atau trayek moda fidar untuk menuju ke rrt dan keluar rrt,jadi intinya adalah kita mengintegrasi jalur perjalanan atau trayek moda fidar untuk menuju ke rrt dan keluar rrt
+S09_0057,S09,4,test,sing pak sing tak saneng,sing pak sing tak saneng
+S16_0015,S16,4,test,terus lain kuwi aku ya tau proyekan babagan struktur ya tau analisis struktur pemutian rumah sakit analisis kekotan struktur ruko ya tau,terus lain kuwi aku ya tau proyekan babagan struktur ya tau analisis struktur pemutian rumah sakit analisis kekotan struktur ruko ya tau
+S09_0037,S09,4,test,sing paling aku inget neng kuliah iku,sing paling aku inget neng kuliah iku
+S01_0074,S01,4,test,kadang awake dhewe doi dolan mangan bareng utowong ngobro sampe bengi,kadang awake dhewe doi dolan mangan bareng utowong ngobro sampe bengi
+S09_0058,S09,4,test,ya ikumi mergo aku kurang seneng mangan segoi soale teksturemi lebih kenyal dan juga kalau segoiku kan kur ora kenyal sama sekali lan rasane ngono ngono ae,ya ikumi mergo aku kurang seneng mangan segoi soale teksturemi lebih kenyal dan juga kalau segoiku kan kur ora kenyal sama sekali lan rasane ngono ngono ae
+S16_0056,S16,4,test,ora ono rencaono seng iso kuwi malah dadi tenanan mong sedino ren dino sakdurunge nak doi wei siap siap ngemas klampi ngemah panganan ngemahi kabehane pokoknya lan golek info pangananan panganannya ngapik,ora ono rencaono seng iso kuwi malah dadi tenanan mong sedino ren dino sakdurunge nak doi wei siap siap ngemas klampi ngemah panganan ngemahi kabehane pokoknya lan golek info pangananan panganannya ngapik
+S09_0061,S09,4,test,sendok mergo,sendok mergo
+S09_0052,S09,4,test,bab sing paling tak senengi minggu iki ya iku mlaku mlaku,bab sing paling tak senengi minggu iki ya iku mlaku mlaku
+S16_0039,S16,4,test,sakwise iku aku bali ngara proy ya aku ngara tugas akhir uga proy proy kliannya sing tak senengi kaya ato nggawe system mengenai transportasi atau utawa ngono jutga reset updatean reset sek kudu dipaperno neng dosen sesu e ngono lah,sakwise iku aku bali ngara proy ya aku ngara tugas akhir uga proy proy kliannya sing tak senengi kaya ato nggawe system mengenai transportasi atau utawa ngono jutga reset updatean reset sek kudu dipaperno neng dosen sesu e ngono lah
+S09_0064,S09,4,test,kaya aku warak pati ngerti panganan khas daripakasih nanging yenpaya panganans khas jakarta,kaya aku warak pati ngerti panganan khas daripakasih nanging yenpaya panganans khas jakarta
+S09_0007,S09,4,test,nalika smp aku seneng banget karo tantangan,nalika smp aku seneng banget karo tantangan
+S09_0016,S09,4,test,dudu ini kuliah ku ora ora sinau tok ning kelas,dudu ini kuliah ku ora ora sinau tok ning kelas
+S09_0071,S09,4,test,awawan sing paling tak rasa ke ya iku aku iso sinau akeh lajaran anyar ning saben pas sa urib,awawan sing paling tak rasa ke ya iku aku iso sinau akeh lajaran anyar ning saben pas sa urib
+S09_0068,S09,4,test,nifat sing paling dambar kaya aku yaiku aku wongnya ceria tenan iki menurutku,nifat sing paling dambar kaya aku yaiku aku wongnya ceria tenan iki menurutku

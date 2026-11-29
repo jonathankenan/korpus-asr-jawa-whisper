@@ -1,0 +1,450 @@
+utt_id,speaker,fold,split,pred_raw,pred_norm
+S02_0062,S02,3,test,ლლ ვვ იი ეე მმ ნრთ რ სს თნ უუ ღღ ფფ ყო ოშყ ცჟც ჟ შ კკ ძძ ჰჰ ხხ ჲჲ წჺ ტწ ჩჱ ჱტ ჸჭჸ ჭ ქქ ჺპ პჾ ჾჩ ჷჷ ზჳზ ჳ აბ ბა გ,
+S06_0048,S06,3,test,ស្ំៅ៊់ោៀែះៈ៉,
+S02_0115,S02,3,test,ლლ ღღ იი ვვ მემ ე სს რრ უუ თთ ნნ ფფ ყჟო ცშკბდგ჏჋ა჌ზყ ჟ შ კ ოც ძძ ჰჰ ხხ ჲჲ წჺ ჩჩ ჸჭტჀ჉წ ჱჱ ჭ ჺპქჾ ჷჸ ტ ქ ჾჷ,
+S02_0080,S02,3,test,sarruzi,sarruzi
+S02_0119,S02,3,test,ლლ ღღ იი ვვ მეთ ე თსმ ს რრ უუ ფფ ყნო ნ ცშჟკ შ ძყ ხძ ჰხ ჩჰ ჟ ჲც წჺ ტჲ ჸწ ჱჱ ჷტ ჭქჭ ქ ოჩ ჺპ პჾ კჸ აჷ ჾა ჯჳბ ჳ ჼზ჻,
+S02_0137,S02,3,test,ლლ ვვ იი ეე მმ თთ ნრნ რ ღღ უუ სს ფფ ყშყ შ ჟჟ კკ ცძო ოც ძ ხხ წჰჲ ჰ ჲჺ ჸჱჸ ჱ ქჭქ ჩწ ჭ ტჩ ჷტ აჷ ჺჾ პპ ჾა ზჳბ ჳ ჼზ ბ,
+S02_0108,S02,3,test,now this one,now this one
+S02_0066,S02,3,test,lā ka shu shu,la ka shu shu
+S02_0219,S02,3,test,ឍ្ំៅ៊់ះ,
+S02_0015,S02,3,test,ស្ំៅៀ់ោ៊ែ៎៉,
+S02_0107,S02,3,test,neng matematika lah,neng matematika lah
+S02_0110,S02,3,test,nondon youtube,nondon youtube
+S02_0138,S02,3,test,ლლ ღღ იი ვვ მეთ ე თბდმ ნნ რრ სს უუ ფფ ყშოყ ცც შ ძძ ჰჰ ხხ წჟკჺ ჟ კ ჸწ ჲჲ ჱჱ ქქ ტტ ჭჭ ჩჩ ჺჸ ჷპა ო აზჾ პ ჾჷ ზ ჳჳ ჼ,
+S02_0195,S02,3,test,ლლ ღღ იი ვვ მეთ ე თმ სს უუ რრ ფნფ ნ ყშო ცყ შ ძძ ჰჰ ხხ წჟც ჟ კკ ოწ ტტ ჲჺ ქქ ჱჱ ჸჲ ჭჭ პპ ჺჾ ჩჸ ჷჩ ჯჳჷ ჾზ ჳ ზჽ ჼ჻ ჽ,
+S02_0146,S02,3,test,ლლ ვვ იი ეე მმ თთ ღღ უუ სს რრ ფფ ყშნოყ ნ შ ძძ ცც ხხ ჩჩ ჰჰ ჟჟ კკ წწ ჲჺ ჸჲ ჱჱ ქქ ტჭ ჭტ ო ჷჸ ჺპ პჾ აა ზჷ ჳჳ ჾზ ბბ დ,
+S02_0126,S02,3,test,ლლ ვვ იი ეე მმ სს რრ უუ თთ ნნ ღღ ფფ ყშყ ცჟო შ ჟ კკ ოძ ძც ხხ წჰჺ ჰ ჲჲ ქქ ტწ ჩჩ ჸჭჱ ჱტ ჭ ჺპ პჾ ჾჸ ჷზჷ ზ ჳჳ ა჻ ჼჼ ჯ,
+S02_0055,S02,3,test,5,5
+S02_0201,S02,3,test,jiu rā mā sā lā,jiu ra ma sa la
+S06_0033,S06,3,test,ស្ំៅ៊់ៀោែះៈ៉៎។,
+S02_0189,S02,3,test,ლლ ვვ იი ეე მმ თთ ნრნ რ სს უუ ღღ ფფ ყშო შ ცყ ჟჟ კკ ოძ ძხც წჰჺ ჰ ხ ტწ ჲქ ქჱ ჱჲ ჸტ ჭჭ ჩჩ ჺპ პჾ აჸ ზზ ჷა ბბ ჾგ გდ დ,
+S02_0191,S02,3,test,ლლ ღღ იი ვვ ეე მმ თთ ნნ რრ სს უუ ფფ ყოშყ ცჟკბდგზ჏჌ა჋Ⴠც შ ჟ კ ო ძძ ჰჰ ხხ წწ ტჺტ ჲჱჸჭპ჉ქ჈ჂჄჩჲ ჸ ჱ ჭ ქ ჩ ჺ ჾ,
+S02_0018,S02,3,test,joba jelas kan,joba jelas kan
+S02_0031,S02,3,test,si nou nè yó chupat soali.,si nou ne yo chupat soali
+S02_0122,S02,3,test,ស្ៜ៝។ ឬ៊៕៓៍់ៅោះ,
+S02_0103,S02,3,test,Juru saan informatika.,juru saan informatika
+S02_0214,S02,3,test,nesate ku le ndi nda ndan,nesate ku le ndi nda ndan
+S02_0094,S02,3,test,भाँण परूँ,
+S02_0148,S02,3,test,ស្់ ឡះំៅៀោ៊ែ។,
+S02_0086,S02,3,test,ლლ ღღ იი ვვ მეთ ე თრმ რ სს უუ ფნო ნ ყფ ცშჟბდგა჏჋კზყ შ ჟ ოძტ჌Ⴠც ძ ტ კ ჰჰ ხხ ჲჲ ჱჱ ჸჭჺ წწ ჩჩ ჺჸ ჭ ჷქჾ ქ ჾჷ ჳჳ,
+S02_0111,S02,3,test,ლლ ღღ სს ვივ ი რრ მემ ე უუ ფნთ თფ ნ ყშო შ ცყ ძძ ჰჰ ჟჟ კკ წც ხხ ოწ პპ ჩჺ ჲჲ ჱჱ ჸჭქ ჭ ქჩ აჸ ტტ ჺჾ ჷა ჾჷ ზზ ჳჳ ჯ჻ ჼ,
+S02_0112,S02,3,test,ლლ ნნ მიმ ი რრ ვევ ე სს უუ ღთ თღ ყჟობდგზკ჏ა჌჋Ⴠშფყ,
+S02_0105,S02,3,test,ლლ ღღ იი ვვ მემ ე სს რრ უუ თთ ფნო ნ ყფ შშ ჩყ ცჟკ ძძ კც ჟ ჰჰ ხხ ჲჲ წჺ ჸჩ ჱჱ ქწ ჭქ ტჭ ოტ ჺპ პჾ ჾჸ ჷა აჷ ზზ ჳ჻ ჼჳ ჶ,
+S02_0136,S02,3,test,ლლ ღღ,
+S02_0123,S02,3,test,ლლ ნნ მმ იი რრ ეე თთ უუ სს ფფ ღღ ყშყ შ ვვ ჟკ კჟ ცობ ო ძძ ჰჰ ხხ ჲც წჲ ჩჺ ტჩ ჱჱ ჸჭპ ქქ ჭ პწ ჺჸ ჷტ აჾ ჾა ზზ ჳჳ დ ბჷ,
+S02_0038,S02,3,test,ლლ ღღ იი ვვ მეთ ე,
+S02_0154,S02,3,test,ლლ ნნ იი მრეთ ე რ თმ ვვ ღღ უუ სს ფფ ყჟო ცშყ შ ჟ კკ ძძ ჰჰ ხხ ტც წწ ოჩ ჩჲ ჲჺ ქჱ ჸქ ჱჸ ჭტ პჭ ზპ ჺჾ ჾზ ჷჷ ჳჳ ა჻ ჼჼ ჯ,
+S02_0079,S02,3,test,ឍ្់៍កះៀំៅ៊ោ។៉៎ែៈ៑៌៓ៃ៝ៜ៕៛០៟័៏ៗ,
+S02_0140,S02,3,test,ლლ ღღ იი ვვ მეთ თმ ე სს რრ უუ ფნფ ნ ყშო ცყ შ ტჟც ძძ ჟ ჰტ წჰ ხხ ჲჺ ჩჲ ჱჱ ჸწ ჭჭ ქქ ოკ კპ პა ჺჩ ჷჸ აბ ზზ ჳჾ ჾდ ბ჏ დ,
+S02_0052,S02,3,test,sering si kebablasan yuk,sering si kebablasan yuk
+S02_0083,S02,3,test,nèo nèononon san chan nai yoh,neo neononon san chan nai yoh
+S02_0157,S02,3,test,10,10
+S02_0121,S02,3,test,ლლ ვვ იი ეე მმ თთ ღღ უუ რრ სს ფფ ყშნობჟკდგა჏ზყ,
+S02_0205,S02,3,test,ლლ ღღ იი ვვ მეთ ე თმ სს უუ რრ ფნფ ყოშყ ნ შ ცჟბ ჟ ძკდ წძ ჰც ხხ ტჰ ჲჺ ჱჱ ჸჲ ჷტ ჭწ ქჭ კ ო ჩქ ჺპ პჾ ჾჩ ჯჸ ჳჷ ზჳ ჼზ ჶ,
+S02_0024,S02,3,test,seneng nonton lah pasilis,seneng nonton lah pasilis
+S02_0069,S02,3,test,ლლ ღღ იი ვევ ე მმ სს რრ უუ თთ ფფ ყნო ნ შშ ჟჟ ცყ ძკც ხძ კ ჰხ ჲჰ წჲ ჸჭჱ ტწ ჩჺ ჱჸ ქქ ოტ ჭ ზპ ჺჾ პჩ ჷზ ჾბ ჳდ ბგ დ჏ გ,
+S02_0163,S02,3,test,ლლ ღღ იი რრ სს მემ უუ ე თთ ფფ ნშნ ყჟოვბდგკზ჏჌ა჋ყ,
+S02_0193,S02,3,test,ლლ ღღ სს ვივ ი მეთ ე თრმ რ უუ ფნფ ნ ყჟო ცშყ ჟ შ ძძ ჰჰ წც ხხ ჲჺ ჸჲ ჱჱ ტწ ქქ ჩჭტ კჸ ჭ ოკ ჷპ პჾ ჺჩ ჾჷ ზჳზ ჳ ა჻ ჼჼ გ,
+S02_0145,S02,3,test,mong yong gata gateng me.,mong yong gata gateng me
+S02_0077,S02,3,test,ლლ იი ვვ მემ ე თთ სს უუ რრ ღნო ნ ფფ ყშღ ცყ შ ძძ ჰჰ ჟჟ კც წკ ხხ ჲჲ ოწ ჩჱ ჱჭ ტქჺ ჸტ ჭპ ქ პჩ ჺჸ ჷჾ ჯჳჷ ჳ ჾზ ზბ აა ბ,
+S02_0117,S02,3,test,ស្ំៅ៊់ះៀោ។,
+S02_0142,S02,3,test,ლლ ღღ იი ვვ მემ ე სს უუ რრ ფნთ ნ ყფ თშყ ცჟო შ ძძ ჰჰ ჟ ხც წხ ჩჺ ჲჲ ჸჱ ჱჸ ტწ ჷჭ ჭკ ოტ კქ ქპ პჩ ჺჾ ჾბ ჳჳ ზზ ბჷ ად დ,
+S02_0159,S02,3,test,ლლ ღღ იი ვვ ეე თთ მმ უუ სს რრ ფფ ყნოშყ ნ შ ცკჟბდგ჋჏ა჌ზც ჟ ძძ ჰჰ ხხ ჲჲ წჱტჀ჉წ ჩჺჭპქჩ ჸჸ ჱ ჷჷ ჭ ტ ო ქ კ ჺ ჾჾ,
+S02_0078,S02,3,test,ლლ ღღ სს მრიმ ი რ უუ ფფ ეე თთ ნშნ ყყ ცჟოვბკდგ჏჋აზ჌ჀჄც ვ ჟ შ კ ო ძძ პპ ტხტ ხ ჰჰ ჲჺ ჸჲ ჱჱ წჭწ ჩჸ ჭ ქქ ჺჾ ჷჩ ჾ,
+S02_0058,S02,3,test,soli setu ghi rasani paleng tenang,soli setu ghi rasani paleng tenang
+S02_0125,S02,3,test,ლლ ღღ იი ვვ მემ ე თთ სს უუ რრ ფნფ ყოშყ ნ შ ცჟკბდ ჟ ძძ ჰჰ წც ხხ ჲჺ ჸჲ ჱჱ ტწ ჭტ კ ჩჭ ქქ პპ ო ჺჸ ზჩ ჷზ ჳჾ ჾჳ ჯჷ ჼ჻,
+S02_0187,S02,3,test,ឍ្ំៅ៊់ះៀោ។៉៎ៈ៑៓ែៃ៍ទ៌៝ៜ៕ៗ៏៛៟០័៚៘៤១៙៖២៨៧៩៮៫៦៪៺៱៭៥៸៯៻៣៽៾៷៰៶៲៼៿៬៹៳៴៵៞េ� only,only
+S02_0090,S02,3,test,ស្់ៀំៅ៊ោះែៈ៉៎ៃ។៍៑៌៓៝៕ៜ៛៏ៗ៟ទ័០៚េ១៘៣៤៻២៖៺៱៩៨៧៥៮៫៭៦៸៪៰៯៽៙៾៹៶៷៿៲៼៬៳៴៵៞� only,only
+S02_0097,S02,3,test,yó ngaman pha'at kaya wak tu lah,yo ngaman pha'at kaya wak tu lah
+S02_0053,S02,3,test,ლლ ღღ იი ვვ ეე მმ თთ სს რრ უუ ფნფ ყოშყ ნ შ ცჟკბდ ძძ ჰჰ ხხ ჟ კ ო წც ჲჱ ჸჲ ჱწ ქჭ ტტ ჭქ ჩჺ პპ ჺჾ ზჸ ჷჩ ჳზ ჾჳ აჷ ჼ჻,
+S02_0085,S02,3,test,mong bek tul wang hi wil yak,mong bek tul wang hi wil yak
+S02_0218,S02,3,test,ស្។៕៓់៎៊ោ៍ៅំះៈ៉៑ៃៀែ៌៝ៜ៛៏័៟ទៗ០៚៻៘៤១៺,
+S02_0153,S02,3,test,abe klusiyā.,abe klusiya
+S02_0093,S02,3,test,trus kumpola haloku larkas,trus kumpola haloku larkas
+S02_0186,S02,3,test,ស្ំៅ៊់ៀោ។ែៈ៑៉៎៓ះ,
+S02_0211,S02,3,test,ឍ្ំៅៀ់ោះ៊។៉៎ែៈ៑ៃ៓៍ទ៌៝ៜ៕៏៛៟០័៚ៗ,
+S02_0143,S02,3,test,ឍ្ំៅៀ់ះោ៊។៉៎ែៈៃ៑៓៌៍ទ៏៝ៜ៕៛៟០័ៗ,
+S02_0141,S02,3,test,kèr chobarang ngak e wong,ker chobarang ngak e wong
+S02_0199,S02,3,test,Lunggui ǐ lā ǎ lā xè ǀ,lunggui i la a la xe
+S02_0130,S02,3,test,ლლ ვვ იი ეე მმ ნნ რრ სს უუ თთ ღღ ფფ ყოშყ ცჟგბდკზ჏ა჌჋Ⴠც ჟ შ ო კ ტტ წძხპ჉წ ძ ჰჰ ხ ჲჭქჱ ჸჲ ჱჸ ჭ ქ პ ა ჷჺ ჺჾ ჩჩ,
+S02_0051,S02,3,test,rāk rākso yō pa lingwis na ma le m,rak rakso yo pa lingwis na ma le m
+S02_0128,S02,3,test,pĒ tānya nèm rəsmi ʻilan,pe tanya nem r smi ilan
+S02_0144,S02,3,test,amba pengalaman ke,amba pengalaman ke
+S02_0063,S02,3,test,ឍ្ំៅៀះ ឋ់ក៊ោៃ។៉,
+S02_0203,S02,3,test,ლლ ვვ ეე იი მმ სს რრ უუ თთ ღღ ნჟნ ფფ ყშყ ცოკბც შ ჟ კ ო ძძ ჰჰ ხხ წწ ჲჺ ჸჲ ჱჱ ტტ ჭჭ ქქ ჩჸ ჺჩ ჷპა ჳჳ პ ჾჾ ჯჷ ჼზდ ზ,
+S02_0047,S02,3,test,par kelas ake mangan bengi,par kelas ake mangan bengi
+S02_0181,S02,3,test,di වවන්නයක් කිර්ව,di
+S02_0216,S02,3,test,msi nambah terus emangan yuk,msi nambah terus emangan yuk
+S02_0118,S02,3,test,mong yó a kere yó rai so,mong yo a kere yo rai so
+S02_0198,S02,3,test,yóu manyang garaw bhu sami,you manyang garaw bhu sami
+S15_0064,S15,3,test,आसाना की कच्ट्द कछटट सकर लोनो,
+S02_0065,S02,3,test,"so, tangin rhodo awan",so tangin rhodo awan
+S02_0169,S02,3,test,"waa, ǐ ǎk ǒk ʒr ǀge Ǆr ʕr ɑng ǔ Ǒng",waa i ak ok r ge dzr r ng u ong
+S02_0182,S02,3,test,"mantung lah, delo panganan nese",mantung lah delo panganan nese
+S02_0100,S02,3,test,ឍ្ំៅៀ់ោ៊ះ៉,
+S02_0020,S02,3,test,mong yuha jan yuho setanga setangan yeng hope ni,mong yuha jan yuho setanga setangan yeng hope ni
+S02_0147,S02,3,test,kadang rapa tekan bengigi yor,kadang rapa tekan bengigi yor
+S02_0092,S02,3,test,"me go kipi yasai, ipai thai se.",me go kipi yasai ipai thai se
+S02_0006,S02,3,test,nèrep nyang pantayo janiyo cedak,nerep nyang pantayo janiyo cedak
+S02_0061,S02,3,test,nai migwi kadang saya kepikiran senen,nai migwi kadang saya kepikiran senen
+S02_0068,S02,3,test,di loe kampang lah di ajao lara ke,di loe kampang lah di ajao lara ke
+S02_0134,S02,3,test,mong yóu sa ǐ jiwis ro ǎdò ǒngge,mong you sa i jiwis ro ado ongge
+S02_0019,S02,3,test,ស្។៕៓៊់ៅោ៎៑ំះៀៈ៉,
+S02_0208,S02,3,test,ლლ ღღ იი ვევ ე მმ სს რრ უუ თთ ფფ ყნო ნ შშ ცჟკ ჟ კც ხყ ძხ ჰძ წჰ ჲჺ ჸჲ ჱჱ ქქ ტწ ჭტ ჩჭ ოპ პჩ ჺჸ ჷჾ ზზ ჳჳ ჾჷ ჯჽ ჼ჻ ჶ,
+S02_0030,S02,3,test,"Akay, si sen keleme lu.",akay si sen keleme lu
+S02_0212,S02,3,test,bi yóu shíng Ṣa līng pha phó rīt yó,bi you shing sa ling pha pho rit yo
+S02_0072,S02,3,test,spew this up,spew this up
+S02_0139,S02,3,test,"rengonao yo, si nao",rengonao yo si nao
+S02_0011,S02,3,test,mong yoha to to so busy,mong yoha to to so busy
+S02_0152,S02,3,test,ლლ ეე იი ვვ მმ თთ ნრნ რ სს უუ ღღ ფფ ყშო შ ცჟკ ჟ კძ ძყ ოც წხჰჺ ჰ ხ ჲჲ ქქ ჱჱ ჸწ ტჭტ ჩჩ ჭ ჺპ პჾ აჸ ჷა ზზ ჳჳ ჾჷ ჯჽ ჼ,
+S02_0209,S02,3,test,mongen nāgirākirī gi saku udduz yu,mongen nagirakiri gi saku udduz yu
+S02_0084,S02,3,test,ស្។៍់ ឡ៊ះៀៅំោៃៈ៉,
+S02_0120,S02,3,test,yel le ndeng ʻitepi ndang bandung ʰikir,yel le ndeng itepi ndang bandung hikir
+S02_0040,S02,3,test,mua las miitan on alah,mua las miitan on alah
+S02_0113,S02,3,test,so kono aw melay kapikiran,so kono aw melay kapikiran
+S02_0109,S02,3,test,tròs sa ʻwijin ʾgĭinuaʻu,tros sa wijin giinua u
+S02_0045,S02,3,test,ស្ៃ ឡះំ វៀៅ ល់ោ៊។,
+S02_0082,S02,3,test,ლლ ღღ იი ვვ მემ ე სს უუ რრ თთ ნნ ფჟო ყფ ჟ შშ ცყ წკც ძძ ჰჰ ხხ ჲჲ ჩწ კ ჸჩ ჱჱ ქპ ტჺ ოჭ ჭქ პჸ ჷტ ჺჾ ზჳჷ ჳ ჾზ აბ გა ბ,
+S02_0076,S02,3,test,"Wadduk terkaantung zi, onok len jana",wadduk terkaantung zi onok len jana
+S02_0054,S02,3,test,"yóu, monokwilah biasa biasa wa e zi",you monokwilah biasa biasa wa e zi
+S18_0019,S18,3,test,atu Ṣir shola Ṛūpū,atu sir shola rupu
+S02_0162,S02,3,test,ლლ ღღ იი სს მრუთ უ რ ფფ ეე თმ ყნობვჟდგზკ჏ა჌჋შყ,
+S02_0171,S02,3,test,"yö, nilainen tutab amanai si basku yun",yo nilainen tutab amanai si basku yun
+S06_0035,S06,3,test,yó kesel tapis aqe senenghe si,yo kesel tapis aqe senenghe si
+S02_0014,S02,3,test,"so, yoyoyoy, semarangі tutep omakulah",so yoyoyoy semarang tutep omakulah
+S02_0167,S02,3,test,mong yuk atang yuk onakababelsan yelah,mong yuk atang yuk onakababelsan yelah
+S02_0039,S02,3,test,ლლ ღღ იი სს რრ უუ მეთ თმ ე ფნფ ნ ყშოვბჟკდგზ჏აყ,
+S02_0089,S02,3,test,ឍ្ំៅ់ះ ឋក៊ោៀ។៍ក បក,
+S02_0151,S02,3,test,tròs betul lah harong gara duka skulia,tros betul lah harong gara duka skulia
+S02_0027,S02,3,test,soallek ilä nyantai di bang basket,soallek ila nyantai di bang basket
+S02_0070,S02,3,test,"Pohenek, satu yaw dinolipuran tenan lah.",pohenek satu yaw dinolipuran tenan lah
+S02_0102,S02,3,test,Ako si ʻʻi ʰa ʸi ˋi ɣ ʱu ʲi ə ʷ ʳɣɣ,ako si i ha yi i u ji w r
+S02_0192,S02,3,test,"Yī būsāmi la, nengsi bang li ma",yi busami la nengsi bang li ma
+S02_0131,S02,3,test,so ʻʻɔʻaʻnā ʾʰiʾ ʰoʰaʰ ʲiʿaʸaʷaʿ,so a na hi hohah ji ayawa
+S02_0222,S02,3,test,ឍ្ំៅៀះ ឋ់កោ៊៉,
+S18_0066,S18,3,test,tīnò kūi kenò ta anggo istiraha,tino kui keno ta anggo istiraha
+S02_0060,S02,3,test,ស្ំៅៀះ ឡ់ោ៊ែៈ៉,
+S02_0074,S02,3,test,"nè, nè nè",ne ne ne
+S02_0124,S02,3,test,ლლ ღღ იი ვვ ეე მსთ ს რრ უუ თმ ფნფ ნ ყშოყ ცჟკბ ჟ შ კ ძძ ჰჰ ხხ წც ჲჺ ჩჲ ჸჱ ჱჸ ტწ ჭჭ ქქ ო ჷტ ჺპ პჾ ჾჩ ჯჳჷ ჳ ზზ ჼ჻ ჶ,
+S02_0008,S02,3,test,ឍ្់ះ ឋក៊ោៀៅំែៈ៉,
+S02_0028,S02,3,test,ლლ ღღ იი ვევ ე მმ უუ სს რრ ფფ ყთ თშყ ნნ შ კჟობგდკ ჟ ცძც ძ ო ჰჰ ტხტ წჲზ჏჋Ⴠა჉წ პპ ხ ჲ ჸჱჺჭქ჌ჄჂ ჩჸ ჱ ჭ ქ ჺ ჷჾ,
+S02_0088,S02,3,test,adeng pekiran pengen tulan yang di yunoh,adeng pekiran pengen tulan yang di yunoh
+S02_0221,S02,3,test,ლლ ღღ იი ვვ ეე მმ ნნ რრ სს თთ უუ ფჟო ყფ ცშყ ჟ შ კკ ოც ძძ ჰჰ ტხჺ წჱპტ ხ ჲჲ ჱ ჸწ ქჭ პ ჭქ ჩჸ ჷჩ ჺჾ ჳჳ ჾჷ ზზ ბბ აგ გ,
+S02_0064,S02,3,test,"nèg nè, satu ghi pender pender kray",neg ne satu ghi pender pender kray
+S02_0101,S02,3,test,mengapa mengabil kulia dan jursan tersebut.,mengapa mengabil kulia dan jursan tersebut
+S02_0037,S02,3,test,nè keseyarihan si paleng biasa ni aku tangi nye so,ne keseyarihan si paleng biasa ni aku tangi nye so
+S02_0046,S02,3,test,ლლ ღღ იი სს უუ მრეთ ე რ თფმ ფ ნშნ ვვ ყჟობგდზკყ,
+S15_0068,S15,3,test,awan ni ʻadem nganti tanganku rado kaku,awan ni adem nganti tanganku rado kaku
+S15_0004,S15,3,test,umurku sa ekwe sarong polosi ji taon,umurku sa ekwe sarong polosi ji taon
+S02_0114,S02,3,test,arap melbu jurusan seng emang ngon wubungan nilah,arap melbu jurusan seng emang ngon wubungan nilah
+S02_0129,S02,3,test,ស្់ ឡះំ វៀៅ លោ៊ៃ ភ។៍ែ,
+S02_0133,S02,3,test,this is the most dangerous in the middle of the semester,this is the most dangerous in the middle of the semester
+S02_0197,S02,3,test,ឍ្ំៅៀ់ះោ៊។៉,
+S15_0043,S15,3,test,ន្់ ឍះំ ធក៍ក បៀក,
+S02_0043,S02,3,test,"nāra ngopi gīgādang rasan yó, durong tangi tanana.",nara ngopi gigadang rasan yo durong tangi tanana
+S15_0057,S15,3,test,ឍ្ំៅៀ់ ឋះោ៊។៉,
+S02_0213,S02,3,test,nè aw ke kè yè mangan skotu gisai,ne aw ke ke ye mangan skotu gisai
+S02_0044,S02,3,test,Læsarigi klasku si ake si Singawan.,l sarigi klasku si ake si singawan
+S02_0033,S02,3,test,abi yaw iso kenang wang a ke chuk yaw so kono,abi yaw iso kenang wang a ke chuk yaw so kono
+S15_0049,S15,3,test,so වව සින්ති හැතයිවයක් ශි මි,so
+S15_0062,S15,3,test,ស្់ ឡះ៓៊។,
+S02_0071,S02,3,test,ლლ ღღ სს იი რრ უუ მეთ ე თმ ფფ ნშნ ყჟოვბგდ჏჋აკზ჌Ⴠყ,
+S02_0012,S02,3,test,"kluarge sii, iseneng semarang kapeh",kluarge sii iseneng semarang kapeh
+S02_0087,S02,3,test,nge ndu ndulanan hape nda ndar a project ndan,nge ndu ndulanan hape nda ndar a project ndan
+S02_0135,S02,3,test,salionek ulia si yoh baling me lu organisasi,salionek ulia si yoh baling me lu organisasi
+S02_0190,S02,3,test,5.5.5,5 5 5
+S02_0096,S02,3,test,kong kong,kong kong
+S02_0025,S02,3,test,"tròs su yi su yí kya kere me lume aen, o yi go, sarru.",tros su yi su yi kya kere me lume aen o yi go sarru
+S15_0058,S15,3,test,Dha gunghe anget lagi lan rodo bedes,dha gunghe anget lagi lan rodo bedes
+S02_0200,S02,3,test,dha bhaan emang naek malem si semaran ngora padeo panas,dha bhaan emang naek malem si semaran ngora padeo panas
+S18_0060,S18,3,test,जना जांकषर ना नें आतिको सनर,
+S15_0060,S15,3,test,Ako isa mangan ngalli tolong jagum orang apusi inanan.,ako isa mangan ngalli tolong jagum orang apusi inanan
+S02_0017,S02,3,test,nè ndi ndige,ne ndi ndige
+S02_0075,S02,3,test,nè li pur gyo mirip yoh karasat tu yo,ne li pur gyo mirip yoh karasat tu yo
+S02_0095,S02,3,test,ლლ ღღ იი სს მრეთ უუ რ ე თმ ფფ ყნოვბგდჟზ჏კაყ,
+S18_0047,S18,3,test,NIPJA KELASI CHI ASI,nipja kelasi chi asi
+S06_0011,S06,3,test,ស្ំៅ៊់ះ,
+S18_0045,S18,3,test,루지 වව සින් හැන ැ,
+S02_0013,S02,3,test,ლლ ღღ იი სრს რ მემ უუ ე თთ ფნფ ნ ყშჟო ცყ შ ჟ ძძ ჰჰ ხხ ვვ ჲც კკ ობ ბგდ გ პპ აა დზ჏ ტტ წჭ჋ ჱჱ ჸჲ ჭ ქწ ჩჸ ჷჩ ზ ჺჺ ჾ,
+S15_0074,S15,3,test,so ane so ya adem nanging suasana ni tentrem,so ane so ya adem nanging suasana ni tentrem
+S02_0207,S02,3,test,11 ʻmakanan favorit ʾan alas ʿan,11 makanan favorit an alas an
+S15_0028,S15,3,test,jod tar kui a kuki mangat kulia,jod tar kui a kuki mangat kulia
+S02_0104,S02,3,test,ស្ំៅៀ៊់ោះែៈ៉៎។ៃ៑៌៓៝៕ៜ៍៏៛ៗ៟ទ០័៚េ១៘៣៤៖២៙៺៨៩៧៦៱៪៫៭៮៥៸៻៰៯៽៹៾៶៷៿៬៼៲៳៴៵៞� shiha,shiha
+S15_0094,S15,3,test,ឍ្ំៅ់ះ ឋក៊ោៀ។៍ក,
+S02_0021,S02,3,test,ლლ ღღ იი სრს რ უუ მეთ ე თმ ფფ ყნშყ ნ შ ცჟოვბგდზკ჏ა჌Ⴠ჋Ⴤ჉჈ჍჃ჊჎ჁჇჂჅ჆ხტწჱძჭც,
+S02_0003,S02,3,test,ឍ្ំៅៀ់ ឋះោ៊។៍ក៉៎ៃៈ៑ែ៓៌៝ៜ៕៏៛ៗ,
+S02_0220,S02,3,test,nā xiū chū shī biasa ne bukāe shī mängi yō,na xiu chu shi biasa ne bukae shi mangi yo
+S15_0003,S15,3,test,ឍ្់ ឋះៀំ ង៊ៅោក។៉,
+S15_0096,S15,3,test,Ako yö pengen siina ulueh dur neneok sempatan.,ako yo pengen siina ulueh dur neneok sempatan
+S02_0099,S02,3,test,nè ʻʻa ʰɾɾ,ne a h
+S06_0064,S06,3,test,ლლ ეე იი ვვ მმ ნრთ რ სს თჟნ უუ ღღ ფფ ყოშყ ცკბგდ ჟ კ შ ო გ აა ძძ ტტ ხხ წც ჰჰ ჸჲ ჲჸ ჱჱ პწ ჩჺ ქჭ ჭპ ჺქ ჷჩ ზზ ჳჾ ჾ჏,
+S02_0026,S02,3,test,saye saya mongen tak kita senengi si padel zio tabi yoh,saye saya mongen tak kita senengi si padel zio tabi yoh
+S02_0173,S02,3,test,topik tige makanan,topik tige makanan
+S02_0158,S02,3,test,Dijen yang paling mengesankan yang an dainekat semasa kuliyah.,dijen yang paling mengesankan yang an dainekat semasa kuliyah
+S02_0161,S02,3,test,"so, ʻʻiʻa ʰʻin ʸʻon ʾolʻah ʱʰa ɣʰak ʷlʻombo ʳʰoʰiʰ ʲa ˜rʰeng ʜing",so i a h in y on ol ah ha hak wl ombo rhohih ja rheng ing
+S18_0046,S18,3,test,ḍᵗᵃᵉᵍᶦᵇᶉᶜᵈᵒᵏᶔᶗᶏᵄᶒᶂᶕᶇᵕᵊᶍᴇᴏᴄᵔᵀᶄᴅᶅᴀᴔᴜᶓᶀᵅᵜᴓᴂᴊᴉᴍἀἔἓᵓἄἅἏἎἋᴎᴋἕᴆᴕἉἈᴒἒᴈἆἍỔễồỏỄịọᰏᰍḏḅ,dtaeg b cdok t oeooeio db
+S02_0081,S02,3,test,mong yó kadeng ke se labi yó boas.,mong yo kadeng ke se labi yo boas
+S02_0150,S02,3,test,"pas makang si yoke, rasak ek biye taran ek kerchot",pas makang si yoke rasak ek biye taran ek kerchot
+S18_0065,S18,3,test,Jan setu minggu aku peraile momo,jan setu minggu aku peraile momo
+S02_0202,S02,3,test,ឍ្ំៅៀ់ ឋះោ៊ែៃ។៉,
+S02_0194,S02,3,test,ឍ្់ៀៅ៊ោ។ះំ៎ែៈ៉ៃ៑៌៍ទ៓៝ៜ៕៏៛៟០័៚ៗ,
+S02_0009,S02,3,test,"ngomonghe mong rodod blak blak an, tapio ha pi an wonghe.",ngomonghe mong rodod blak blak an tapio ha pi an wonghe
+S02_0056,S02,3,test,ន្់ ប៍ំ ឡះៅ វៀ៊ោ រ៑។កៃ ផ៎ែៈ,
+S02_0166,S02,3,test,ឍ្ំៅ់ ឋះៀោ៊។៍ក៉៎ែៈ៑ៃ៓៌៝៕ៜ៛៏ៗ,
+S18_0008,S18,3,test,tīnggó bútó sá bén dī náné,tinggo buto sa ben di nane
+S15_0065,S15,3,test,kanxaku malang buyu soale lambe gu abang kape,kanxaku malang buyu soale lambe gu abang kape
+S02_0023,S02,3,test,aww lex yoh lex basket padel yoh mergo,aww lex yoh lex basket padel yoh mergo
+S02_0042,S02,3,test,lo se sarapan si baling biasa mong yoroti yarongwobi lah,lo se sarapan si baling biasa mong yoroti yarongwobi lah
+S06_0029,S06,3,test,rgw yaku bale 40 menit neng omakku menen,rgw yaku bale 40 menit neng omakku menen
+S02_0174,S02,3,test,nè nè tè nge nè dè dhe dhe tè dhè dha dhe,ne ne te nge ne de dhe dhe te dhe dha dhe
+S06_0002,S06,3,test,ឍ្ៜ៛។ ឋ៘៕៝ៗ៓,
+S02_0160,S02,3,test,nè emang gulya hi emang ake si tugas tugase,ne emang gulya hi emang ake si tugas tugase
+S02_0149,S02,3,test,twosak yoh ager ager gi yoh me lo makeng ning jakarta,twosak yoh ager ager gi yoh me lo makeng ning jakarta
+S02_0067,S02,3,test,"biasa nè konco konco yo, lak ek loongar jinek sep tu yo",biasa ne konco konco yo lak ek loongar jinek sep tu yo
+S02_0057,S02,3,test,"nè, haku si sing waleng ta seneng hi hi, paleng si 2 settu yoh",ne haku si sing waleng ta seneng hi hi paleng si 2 settu yoh
+S15_0083,S15,3,test,"nè isong gawe luye cepat, mesti a khe sing diwontong ke.",ne isong gawe luye cepat mesti a khe sing diwontong ke
+S15_0051,S15,3,test,"Orang anti rong dino, wees budal tenan. Aw karo konchaku.",orang anti rong dino wees budal tenan aw karo konchaku
+S02_0041,S02,3,test,"berkuik palen gaya dus, beresi kasur, ben kamare rapi",berkuik palen gaya dus beresi kasur ben kamare rapi
+S02_0048,S02,3,test,"nèi benghi lhe, yan waktor nèis koosong si wo maja maja jem si",nei benghi lhe yan waktor neis koosong si wo maja maja jem si
+S02_0170,S02,3,test,warak melaku ka be untung si asistane hapi an zi bas ku zi,warak melaku ka be untung si asistane hapi an zi bas ku zi
+S18_0049,S18,3,test,Waya eso a ku esmru po nong o mai.,waya eso a ku esmru po nong o mai
+S18_0058,S18,3,test,ឍ្ំៅ៊់ះ ឋកៃោៀ។៎ែៈ៑៉,
+S02_0034,S02,3,test,skop adel mongin aku yokeenal konco konco anye lah sko judusan liya ni,skop adel mongin aku yokeenal konco konco anye lah sko judusan liya ni
+S02_0106,S02,3,test,pasak sayo ma'agi yaw man panjan rodod jagud lah,pasak sayo ma'agi yaw man panjan rodod jagud lah
+S02_0022,S02,3,test,"pasket lah, padel sepak bolen, ngejim",pasket lah padel sepak bolen ngejim
+S18_0001,S18,3,test,kalal ke jenang gubanya,kalal ke jenang gubanya
+S02_0132,S02,3,test,"and it's a big deal to get it right, okay, so good",and it's a big deal to get it right okay so good
+S02_0210,S02,3,test,ឍ្ំៅៀ់ោ៊។៍កះៈ៉៎៑ៃ៓ែ៌៝៕ៜ៏ៗ៟័៛០៚៘៻១៤៣៨៺,
+S15_0059,S15,3,test,pan dre'e ngangghti awa pas bengat ke anggohawa pengunungan,pan dre'e ngangghti awa pas bengat ke anggohawa pengunungan
+S02_0059,S02,3,test,"Rounoklas, ǎsukes biasa ne bes tak gara, biopasti nu biasa.",rounoklas asukes biasa ne bes tak gara biopasti nu biasa
+S15_0084,S15,3,test,nha salianikul yag aw kiyo gara pegawian nyoto,nha salianikul yag aw kiyo gara pegawian nyoto
+S15_0052,S15,3,test,"soko pandung, kita mangkat Ṣo Ṭ ṭo",soko pandung kita mangkat so t to
+S18_0048,S18,3,test,ḍḍ ḅḅ ḇḇ ḀḜḏḀ Ḝ ḏ ḕḕ ḉḉ ḝḝ ḟḟ ḘḘ ḤḗḔḎḚḑḛḙḊḄḠḤ,dd bb bb aeda e d ee cc ee ff ee heededeedbgh
+S02_0073,S02,3,test,ლლ ღღ ნნ იი რრ მემ უუ სს ე ფფ ყთ თშო ცჟვბგდკც ვ ჟ შ კ ხხ ძყ ჰძ ჲჰ ჩჲ წტ჏჋ ტ ოჩ ჸწ პჱჺ ჱ ჭჭ ქქ ჺპ აჸ ჷჾ ჾა ჳზ჌,
+S15_0009,S15,3,test,nang kuliyaki sa jen ni kulayhe lumayan abod ako,nang kuliyaki sa jen ni kulayhe lumayan abod ako
+S02_0050,S02,3,test,"nè, orai yó paleng mong dulanan hape, nge scroll nge-scroll",ne orai yo paleng mong dulanan hape nge scroll nge scroll
+S02_0005,S02,3,test,nè ʻʻa ʰʰɾɾ ʸɾʰ ʷɾə ʱɾ,ne a hh y h w
+S02_0215,S02,3,test,ស្ំៅៀ់ វ៊ះោ៎៉ ឡ។៍ែៈៃ៑៌៝,
+S02_0004,S02,3,test,"kota ne si janiora gede gede banget mong yaw tatep lengkap, be maju",kota ne si janiora gede gede banget mong yaw tatep lengkap be maju
+S02_0091,S02,3,test,ლლ ვვ ეე იი მმ სს რრ უუ თთ ღღ ფფ ყნშყ ნ შ ცჟოკბდგზა჏჋჌Ⴠხტც ჟ ძძ ჰჰ ხ ჲჺჱჭწპ჉ქჩჲ წ ტ ო ჭ კ ჸჸ ჱ ქ ჩ ა ჷ ჺ ჾჾ,
+S18_0020,S18,3,test,Nè we sola tsùpù māsā gārung gòchok āe,ne we sola tsupu masa garung gochok ae
+S02_0164,S02,3,test,e mong ngejar tugas besary ghi tekan malemai zi tekan tengah bengi,e mong ngejar tugas besary ghi tekan malemai zi tekan tengah bengi
+S15_0006,S15,3,test,"Asakhu, akhus akho, ku to chuk chö, nin jewo.",asakhu akhus akho ku to chuk cho nin jewo
+S15_0071,S15,3,test,Aku nyobesusumurni angat lan roti bakar.,aku nyobesusumurni angat lan roti bakar
+S02_0002,S02,3,test,ឍ្់៍កះំៅៀោ៊។៉៎ែៈៃ៑៓៌៝៕ៜៗ៏៛៟័០៚៘៤១៣២៙៖៨៧៩៺,
+S15_0093,S15,3,test,awo hui garep banget namo ni kleroengseng jawe ako bengen nyirah monokat,awo hui garep banget namo ni kleroengseng jawe ako bengen nyirah monokat
+S18_0002,S18,3,test,umor ku so vita limo taon,umor ku so vita limo taon
+S15_0045,S15,3,test,ngewanolah gambaran kese harian ku,ngewanolah gambaran kese harian ku
+S18_0056,S18,3,test,ឍ ច ឋ ង ឡ វ ប ល ភ ផ ស ន ធ រ ឣ គ ត ហ ដ ឈ ជ ណ ឬ ក ឆ ញ ឃ ឝ ខ ឦ ឧ អ ឤ ឰ ឱ យ ព ឮ ី ឩ ា ិ ឭ ឯ ឴ ឨ ឺ ឫ ឹ ើ ម ូ ឥ ឪ ឵ ឿ ឲ ុ ឳ ឞ ួ ទ ថ ឌ � only �ow � I'm not sure if I can do it. ឦ� �掃 ក � over � now,only ow i'm not sure if i can do it over now
+S18_0035,S18,3,test,"Nèng pānté, ā uko ukaeseng duā plesèr.",neng pante a uko ukaeseng dua pleser
+S06_0018,S06,3,test,"and then... hmmm... yoo, pokaynya nyak bangetah turunin",and then hmmm yoo pokaynya nyak bangetah turunin
+S18_0010,S18,3,test,ḍᵗᵃᵉᵍᶦᵈᵒᵇᵏᵎᵐᵔᵄᵊᵕᵀᵜᵘᵌᵝᵖᵚᵑᵓᵟᵙᵆᵅᵁᵋᵂᵛᵢᵤᵦᶔᶉᶜᶅᶏᶠᵣᵡᵥᵠᶕᶗᶒᶐᶄᶀᶂᶇᶍᴏᴇᴀᴄᴅᴜᴔᴓᴉᴕᴍ᷏᷅ᷔ᷄᷉ᷗᴈᴒᴂ,dtaeg dobk m t u p u wviu c fr v
+S02_0204,S02,3,test,yaw sering konco konco nè bas dulan yaw,yaw sering konco konco ne bas dulan yaw
+S15_0046,S15,3,test,ស្់ៀំ ឡ៊ះៅ វោ។៍ែ,
+S02_0001,S02,3,test,Dāgā mātān nārāṁ,daga matan naram
+S06_0047,S06,3,test,ឍ្ៜ៛៝ ឋ៘។ៗ៕៓៑៊៎់ទោ៍ទ,
+S15_0020,S15,3,test,"jitajitaku ki, aku pengen jadi uang succes.",jitajitaku ki aku pengen jadi uang succes
+S18_0059,S18,3,test,Aku ison delo caht ca dolati an renan,aku ison delo caht ca dolati an renan
+S15_0054,S15,3,test,"Adem, ayem, lana ke huit pinus, yng pingir ke dan.",adem ayem lana ke huit pinus yng pingir ke dan
+S06_0004,S06,3,test,na konjok konjol mungkin wisrati sumarang koyopia ya,na konjok konjol mungkin wisrati sumarang koyopia ya
+S02_0184,S02,3,test,14 ʻĀmākanan kās daĀrā ʾajipi ʷoba,14 amakanan kas daara ajipi woba
+S06_0012,S06,3,test,so ǎlán ǒlungò ǐng ǀng Āng dǒu Ǆi ǆ ǂng ɒn ǔ ǉ ǅ ǚ,so alan olungo ing ng ang dou dzi dz ng n u lj dz u
+S18_0055,S18,3,test,syen ketinggalan kadang buku kadang kudung,syen ketinggalan kadang buku kadang kudung
+S02_0155,S02,3,test,aww yaw mongen kekiatan yaw kuliyah organisasi lah makeng lah,aww yaw mongen kekiatan yaw kuliyah organisasi lah makeng lah
+S06_0032,S06,3,test,"Bola balik Jakarta, Bandung, Marakit Keselsi.",bola balik jakarta bandung marakit keselsi
+S02_0036,S02,3,test,4. ceritakan kegiatan kesaharian anda,4 ceritakan kegiatan kesaharian anda
+S06_0013,S06,3,test,"na, aquseneng olaraga sa ajanin",na aquseneng olaraga sa ajanin
+S18_0050,S18,3,test,Nha phke ukoran venes kola karo sarapan,nha phke ukoran venes kola karo sarapan
+S02_0177,S02,3,test,aww nera iwak lah sayong no rineo lo senengan betahan jin,aww nera iwak lah sayong no rineo lo senengan betahan jin
+S15_0086,S15,3,test,pengalaman ku yi yenggaw yaku ngerti beda ni ilmu enkelas karo kerjweng lapangan,pengalaman ku yi yenggaw yaku ngerti beda ni ilmu enkelas karo kerjweng lapangan
+S18_0040,S18,3,test,ឍ ច ឋ ង វ ល ភ ឡ ស ផ ប រ ធ ហ ន ត គ ឣ ក ឬ ដ ឈ ជ ណ ឆ ឦ ញ ឃ ឝ ខ ឤ អ ឰ ឧ ឱ យ ព ឩ ឮ ឯ ី ិ ឭ ឫ ឨ ា ើ ម ឺ ឹ ឪ ឥ ឴ ូ ឲ ឵ ុ ឿ ឳ ឞ ទ ួ ថ ឌ � only �ow � I'm not sure if I can do it. ឦ� �掃 ក � over � now,only ow i'm not sure if i can do it over now
+S02_0116,S02,3,test,nè basmile kampo sih awale emang pengenen yubat mutus koos marang,ne basmile kampo sih awale emang pengenen yubat mutus koos marang
+S15_0032,S15,3,test,next ʻʻanju ʰanjuʰ ʸanju,next anju hanjuh yanju
+S06_0043,S06,3,test,tawon ngarab insya'u lho akul lulus,tawon ngarab insya'u lho akul lulus
+S18_0005,S18,3,test,uko momong ana'e tonggoku,uko momong ana'e tonggoku
+S15_0090,S15,3,test,"adang kesel, adang stres, tapi yaw pengalaman kuwi larang ergani.",adang kesel adang stres tapi yaw pengalaman kuwi larang ergani
+S15_0078,S15,3,test,Ako lagi onoing semester-semester pungkasan lan lagi gharap tugasahir.,ako lagi onoing semester semester pungkasan lan lagi gharap tugasahir
+S06_0024,S06,3,test,"dan kono aku lati an, napa olahrage juga",dan kono aku lati an napa olahrage juga
+S06_0023,S06,3,test,"nā, ʻesem wa ʾakī yaku yo me lu ex-school geninge cheerleader",na esem wa aki yaku yo me lu ex school geninge cheerleader
+S15_0002,S15,3,test,I'm not a chef.,i'm not a chef
+S15_0024,S15,3,test,mula ne wekar kuki ngantionu te lu nan kadang ki kabeh tapatani,mula ne wekar kuki ngantionu te lu nan kadang ki kabeh tapatani
+S02_0049,S02,3,test,"Dikadan yu shinau, gada projek, pemenera tu gaisu gais kampus.",dikadan yu shinau gada projek pemenera tu gaisu gais kampus
+S02_0029,S02,3,test,Padel tíyo iso kāru guyun lah kāro konjok konjot trus yok kon jok kon kī lue,padel tiyo iso karu guyun lah karo konjok konjot trus yok kon jok kon ki lue
+S15_0055,S15,3,test,I will open the window and see if it feels good.,i will open the window and see if it feels good
+S06_0045,S06,3,test,"S.T.I.K.I., syngkatan sekos sistem dan teknologi informasi.",s t i k i syngkatan sekos sistem dan teknologi informasi
+S06_0022,S06,3,test,40 minit suko mahu ku tekan es yamaku,40 minit suko mahu ku tekan es yamaku
+S18_0016,S18,3,test,Neng paus pinjukui aku ngerti kesehatane awaku,neng paus pinjukui aku ngerti kesehatane awaku
+S02_0032,S02,3,test,"I'm not happy with the school, so I'm going to go to the school.",i'm not happy with the school so i'm going to go to the school
+S15_0001,S15,3,test,sugeung enjing bapa ibu rencang rencangsadoya,sugeung enjing bapa ibu rencang rencangsadoya
+S06_0061,S06,3,test,ლლ ღღ იი სრს რ მემ უუ ე თთ ფფ ნნ ყშყ ვვ ჟჟ ცობგდ გ ო შ კკ ბ აძპა დც ძ პ ჰჰ ხხ წჭჱ ჸჲტ჏ ჲ ჱჸ ტ ჭ ჩჺ ჺწ ჷჩ ჯჾ ჾქ჻,
+S06_0008,S06,3,test,"na, aku ki kenapa pengen melebu ITB",na aku ki kenapa pengen melebu itb
+S15_0041,S15,3,test,wale ne kurang duru kan eso er malah rai so emikir ya na ono,wale ne kurang duru kan eso er malah rai so emikir ya na ono
+S06_0015,S06,3,test,ស្ំ ឡ់ះ វៀៅ លោ៊៉ ហ។៎ែ,
+S02_0180,S02,3,test,"yaw rakh mungin juga si yaw ke mangan sotun, ngangutangan kan yaw lak mungkin",yaw rakh mungin juga si yaw ke mangan sotun ngangutangan kan yaw lak mungkin
+S18_0054,S18,3,test,Buca buca kuibinda nangin kadang ono sen ketinggalan,buca buca kuibinda nangin kadang ono sen ketinggalan
+S02_0035,S02,3,test,"nèw ralor raga yo, paleng yutularan hape ngoding, ngoding projekt kono lak.",new ralor raga yo paleng yutularan hape ngoding ngoding projekt kono lak
+S15_0082,S15,3,test,so alley basis data kui onoeng ndi ndii so ko aplikasi jile nganti sistem gede,so alley basis data kui onoeng ndi ndii so ko aplikasi jile nganti sistem gede
+S06_0019,S06,3,test,"nha, aku gedening semarang, SD SMP SMA kuning semaran",nha aku gedening semarang sd smp sma kuning semaran
+S15_0037,S15,3,test,"nè lagi orakasalagi, naku ia seneng ngopi karo konjok konjol",ne lagi orakasalagi naku ia seneng ngopi karo konjok konjol
+S02_0175,S02,3,test,this is the most beautiful building in the world,this is the most beautiful building in the world
+S15_0066,S15,3,test,nè koe reti,ne koe reti
+S15_0014,S15,3,test,ლლ ღღ სს იი რრ მემ ე უუ თთ ნნ ფფ ყვბგდოჟზკყ ცშც ვ ჟ შ ჰჰ ძძ ტხტ წწ ხ ჲჱჺ ჸჲ ჱ ჷჭპ჏ა჋ ჩჸ ჭ ჺჾ პ ჾქჩ კ ო ქ ჳჷ ზ,
+S18_0036,S18,3,test,ḍᵗᵉᵃᵍᶦᵏᵒᵈᵇᵎᵄᵁᵔᵀᵊᵕᵜᵝᵘᵐᵌᵚᵖᵑᵓᵟᵙᵋᵅᵆᵂᵛᵦᶔᶉᶅᶜᶠᵠᶙᶏᶕᶗᶒᶄᶐᶀᶎᶓᶇᶍᴀᴏᴄᴇᴅᴓᴔᴜᴍ᷅ᷔ᷄᷍ḏ᷏ḄḅḔḍ ᵃ ᵗ ᵜ ᵒ,dteag kodb u t um p wv cf dbbed a t o
+S18_0052,S18,3,test,"Nè, bè rè sè ré sè ngó mán, jamor. Bè rén jamor ná tinggó só.",ne be re se re se ngo man jamor be ren jamor na tinggo so
+S18_0030,S18,3,test,tàn kuí ʻā kun dò rŏ mď dżön ngo chek ʰálon ʱálon bà yé,tan kui a kun do ro md dzon ngo chek halon alon ba ye
+S18_0039,S18,3,test,"I am so happy to be able to eat the new food, the curry.",i am so happy to be able to eat the new food the curry
+S06_0001,S06,3,test,yun yun,yun yun
+S18_0038,S18,3,test,"Sa lea ne ku yi u ko, aku tau pek nek menyang badung.",sa lea ne ku yi u ko aku tau pek nek menyang badung
+S15_0023,S15,3,test,"jijurwai, nè ora ono wekar, aw keki iso turu turu.",jijurwai ne ora ono wekar aw keki iso turu turu
+S15_0067,S15,3,test,"Ako demen ba'at kaya roba mandangani, ono kawa kedi syng metu kabut putih lan angbune pelerang.",ako demen ba'at kaya roba mandangani ono kawa kedi syng metu kabut putih lan angbune pelerang
+S15_0026,S15,3,test,Ako mriksop pesen jadwal kulia lang tugas yang kudurampong dinoiku,ako mriksop pesen jadwal kulia lang tugas yang kudurampong dinoiku
+S02_0010,S02,3,test,"nè, saya yeng naku kulianing bandung, jijinit pas mulih yoh kadang adang yoh, kangen zi hawanis marang",ne saya yeng naku kulianing bandung jijinit pas mulih yoh kadang adang yoh kangen zi hawanis marang
+S18_0061,S18,3,test,"mong mong bujabuja kuwi, kadang kadang yawanya, tapi atiku seneng.",mong mong bujabuja kuwi kadang kadang yawanya tapi atiku seneng
+S15_0070,S15,3,test,nge-gunan syen nge nge ngunu,nge gunan syen nge nge ngunu
+S06_0062,S06,3,test,ლლ ნნ იი მემ რრ ე სს უუ თთ ღღ ფფ ყვო ვ ცჟშყ ჟ შ კკ ოც ძძ ჰჰ ტხჺ წჲჸ ხ ჲ ჸჱტ ჱ ქწ პქ ჩჭპ ჭ ჺჩ ჷჾ აბ ჳჳ ჾჷ ზზ ჼ჻ ჯ,
+S06_0003,S06,3,test,I was a bandung but I was angry.,i was a bandung but i was angry
+S06_0020,S06,3,test,ន្់៍៊ៃ ប។កះៅោំ៎ៀ៉,
+S18_0031,S18,3,test,āku weti merke le nong bāng mong tor phanter phanternong menyang gunong.,aku weti merke le nong bang mong tor phanter phanternong menyang gunong
+S18_0067,S18,3,test,"mūkomūko aku tīpārengin sehat, aishwā kāro tatep mōmōng kārosu pejāan.",mukomuko aku tiparengin sehat aishwa karo tatep momong karosu pejaan
+S02_0196,S02,3,test,"jenek muli, yang semarang sih meseenek misalkan kadeng dihaja lungo malem-malem",jenek muli yang semarang sih meseenek misalkan kadeng dihaja lungo malem malem
+S18_0063,S18,3,test,ḍḍ ḅḅ ḀḇḀ ḇ ḜḜ ḏḏ ḛḉḗḕḟḝḛ ḤḘḤ Ḙ ḣḠḣ ḥḥ ḸḡḙḎḚḔḑḒḃḐḄḈḊḋḆḂḓḌḖḦḨḸ,dd bb aba b ee dd eceefee heh e hgh hh lgedeeddbdbcddbbddehhl
+S06_0017,S06,3,test,nè barol haragagi rasan hai pengen turu,ne barol haragagi rasan hai pengen turu
+S15_0011,S15,3,test,I can go back to UTS,i can go back to uts
+S18_0022,S18,3,test,ឍ្ំៅ៊់ះ ឋកោៀ។៍ក ងក,
+S15_0063,S15,3,test,"Suwey akun malak kaya bojah, meti ngeresiki ingklambi banjur langsung di pangan.",suwey akun malak kaya bojah meti ngeresiki ingklambi banjur langsung di pangan
+S18_0041,S18,3,test,"MĒr kho āku ār rho, āru pek neku wi, kenong gó rhe fte sen ākú.",mer kho aku ar rho aru pek neku wi kenong go rhe fte sen aku
+S15_0077,S15,3,test,I see that I am still in formatica. I still in ITB. I am in ITC.,i see that i am still in formatica i still in itb i am in itc
+S02_0178,S02,3,test,so ʻɔɔ ɔʻi ɪ ɕɔˋɔ,so i
+S06_0057,S06,3,test,so it's not a bad idea to go to school,so it's not a bad idea to go to school
+S15_0047,S15,3,test,ლლ ეე იი ვვ მმ ნრნ რ სს თთ უუ ღჟ ფღ ყოშფ ჟკყ ცძც შ კ ძ ო ხხ წჰწ ჰ ჩჩ ჲჲ ჸჺჱ ჱჸ ტჭქპ პტ ქ ჭ აჷა ჷ ჺ ზჳჾ ჳ ჾზ ბბ გ,
+S18_0037,S18,3,test,"ḍaku yāró nong gone pa'ku ṣdur, nong medhuró, nONG tubhan.",daku yaro nong gone pa'ku sdur nong medhuro nong tubhan
+S15_0087,S15,3,test,"yng ng la shig yng kha rpih rapi yng lapangan, ono wé masalas yng orang ono yng buku.",yng ng la shig yng kha rpih rapi yng lapangan ono we masalas yng orang ono yng buku
+S15_0005,S15,3,test,ឍ្់៍កះ ងោក ប៊។ក,
+S02_0176,S02,3,test,yun yun ʻʻa ʰan ʸan ɣ ʳɛ ʷɛ kɔ ʯɛm ɚɔreng ʾan ˰an,yun yun a han yan r w k m reng an an
+S15_0076,S15,3,test,jolanki oralarang larang tenan oralang nosing rumit lah acara ni nanyen aku balikaro atisigar,jolanki oralarang larang tenan oralang nosing rumit lah acara ni nanyen aku balikaro atisigar
+S15_0040,S15,3,test,nganen ndan nda ndana ndang ndi ndo ndong ndung ndu ndun ndon ndone nden  ndeng nding ndaw ndul ndatur ndam ndak nduk ndur    ngane ndap ndah ndab ndip nday ndad ndandang   dap   indi   raka ndal ndin ndantang  dup ndhik ndg ndt ndr ndd ndn ndng ndm nd ndk ndl nds ndf nd,nganen ndan nda ndana ndang ndi ndo ndong ndung ndu ndun ndon ndone nden ndeng nding ndaw ndul ndatur ndam ndak nduk ndur ngane ndap ndah ndab ndip nday ndad ndandang dap indi raka ndal ndin ndantang dup ndhik ndg ndt ndr ndd ndn ndng ndm nd ndk ndl nds ndf nd
+S15_0044,S15,3,test,Jör du ru par kuwi yö du ru yö duru,jor du ru par kuwi yo du ru yo duru
+S15_0025,S15,3,test,"so, ʻʻiʻa ʰan ʸiʰa ɣiʸa ˜ʰiʷa əʷ ʷʰɣ ʱɣɣʰ ʲɣ˜r ʳɣ'ɣ",so i a han yiha iya hiwa w wh h j r r '
+S18_0017,S18,3,test,mūgomūgō ʁaku diparingi sehat lānwara sa'umur hijuku,mugomugo aku diparingi sehat lanwara sa'umur hijuku
+S18_0007,S18,3,test,"nè nong pasar, aku plonjô sayuran pera sa lialian nè",ne nong pasar aku plonjo sayuran pera sa lialian ne
+S15_0008,S15,3,test,"neng bandungi aku kuliyak west patang taun, ar patang tāun west ar pululus lah.",neng bandungi aku kuliyak west patang taun ar patang taun west ar pululus lah
+S18_0033,S18,3,test,ḍḍ ḅḅ ḀḇḀ ḇ ḜḜ ḏḏ ḛḉḗḊḄḈḕḟḝḔḚḎḛ,dd bb aba b ee dd ecedbcefeeede
+S06_0014,S06,3,test,"Aka waragas yang tak cobo misale koyok melayu, terus mungah gunung.",aka waragas yang tak cobo misale koyok melayu terus mungah gunung
+S15_0048,S15,3,test,I want to go back to Sokollembang and I want the history of the city,i want to go back to sokollembang and i want the history of the city
+S15_0099,S15,3,test,nā moki moki aku biso lanjut berkembanglan mikunani tango wong yaw,na moki moki aku biso lanjut berkembanglan mikunani tango wong yaw
+S18_0057,S18,3,test,ḍᵗᵃᵉᵍᶦᵏᵒᵈᵇᵄᵔᵎᵕᵘᵖᵐᵜᵝᵊᵚᵌᵓᵀᵆᵅᵟᵁᵋᵂᵑᵙᵛᵢᵤᵣᵡᵦᶔᶉᶜᶅᶏᶠᵠᶕᶗᶒᶄᶐᶀᶂᶇᶓᶍᴏᴇᴀᴄᴅᴔᴜᴓᴍ᷅ᷔ᷄᷆ᴆᶎᴉᴊᴂᴈᴒ,dtaeg kodb upm t u w viur c f
+S18_0009,S18,3,test,Lán aku senang kek yata ngājī tle se lán jarā,lan aku senang kek yata ngaji tle se lan jara
+S06_0010,S06,3,test,"And then I was happy to go to the concert, the ITB was happy, I went to the concerts.",and then i was happy to go to the concert the itb was happy i went to the concerts
+S18_0051,S18,3,test,rhen we sarapan puja mangat sekola aku banju reseg reseg ngoma,rhen we sarapan puja mangat sekola aku banju reseg reseg ngoma
+S06_0056,S06,3,test,"nā, tapī yō rā mong organizasito akuyokulia, tus akuyon duekonco konco",na tapi yo ra mong organizasito akuyokulia tus akuyon duekonco konco
+S15_0075,S15,3,test,"aw ng'rti, kadang wang hi butuh panggunan sing ura rame mong kanggo ngasolan ngobrol khanokoncho",aw ng'rti kadang wang hi butuh panggunan sing ura rame mong kanggo ngasolan ngobrol khanokoncho
+S02_0007,S02,3,test,"Nè bengi zi, kota nilum ayam rame, bong yaw ora se ureplah, karon eng bandung.",ne bengi zi kota nilum ayam rame bong yaw ora se ureplah karon eng bandung
+S15_0056,S15,3,test,"Disi di si, kita he mampir warong pingir dalang kono.",disi di si kita he mampir warong pingir dalang kono
+S15_0061,S15,3,test,Gita menyang ke bun seroberi. Ako isaw metik dewe dadi orang mongtoku.,gita menyang ke bun seroberi ako isaw metik dewe dadi orang mongtoku
+S18_0053,S18,3,test,"Lán, nyaap ke mam nasi gangu sore.",lan nyaap ke mam nasi gangu sore
+S18_0021,S18,3,test,Bar kui aku nyab ke bojah bojaj sarapan areb mangkat sekolah,bar kui aku nyab ke bojah bojaj sarapan areb mangkat sekolah
+S18_0064,S18,3,test,ti yab mar ke je bhucha bhucha kon go wa jajanan karo waja karo duit.,ti yab mar ke je bhucha bhucha kon go wa jajanan karo waja karo duit
+S15_0030,S15,3,test,"nè kelashe kosong, aku biasa ni gharap tukes, eng kaffe kaffengunu",ne kelashe kosong aku biasa ni gharap tukes eng kaffe kaffengunu
+S06_0054,S06,3,test,ឍ្់៍កះ ឋក ង៊ោក,
+S15_0034,S15,3,test,"nā sāwise kui, akukhi bali gara projek pribadi.",na sawise kui akukhi bali gara projek pribadi
+S15_0053,S15,3,test,"jalan ni lumayan machet, nanging paswish melibu jalan munggah lamanyang lembang, wah, hal ane langsung bedok",jalan ni lumayan machet nanging paswish melibu jalan munggah lamanyang lembang wah hal ane langsung bedok
+S02_0188,S02,3,test,"so, it's so good, chicken, soup, dog, vegetables, vegetables and then, it is so good",so it's so good chicken soup dog vegetables vegetables and then it is so good
+S15_0081,S15,3,test,"nhaan jod, mungkin kono syng mikir kok susah susah temen gono kan nhaen nyatane topik ek gaw yaku penasaran",nhaan jod mungkin kono syng mikir kok susah susah temen gono kan nhaen nyatane topik ek gaw yaku penasaran
+S18_0018,S18,3,test,ḍᵗᵃᵉᵍᶦᵈᵇᶉᶜᵏᶔᶏᵒᶒᵄᶂᶗᶕᶇᵀᶍᴀᵔᵜᶄᵐᶅᶎᶀᴏᴄᴇᴅᴜᴓᶁᴔᴍἀἄἅἎᴛᶓᴎἓἔἏἋᴒᴋᶋἒἉᴈᴉἈἆᴆἕᴊἊᴂἁἍᰏᰄᰀᰅᰍḏỔᰋᰔ,dtaeg db ck o t m do
+S15_0027,S15,3,test,nè sarapan ako senang mangan gudek solle ako nengjuk jangan ako mangan guldek,ne sarapan ako senang mangan gudek solle ako nengjuk jangan ako mangan guldek
+S15_0050,S15,3,test,wī wītāni mong' omong' an' koro koncho la koyo ayo ngādim sedi lo gianan an' na,wi witani mong' omong' an' koro koncho la koyo ayo ngadim sedi lo gianan an' na
+S15_0073,S15,3,test,"nā pāse bengi, kita hirā langsung bali, kitā lunggu neng ka fechili singh ono lampu-lampu ne.",na pase bengi kita hira langsung bali kita lunggu neng ka fechili singh ono lampu lampu ne
+S15_0092,S15,3,test,ន្់ ឡៀះ វោំ ល៊ៅ ភ។៍ៃ បក៎៉ ផ៑ៈែ៓,
+S18_0034,S18,3,test,ឍ្ំៅៀះ ឋ់ម៊ោ។ ងក៍ម ប៉៎ែៃ៑ៈ ន៝៓ក តៜ៌៕៏ក,
+S06_0037,S06,3,test,ន្ំៅ៊់ បះៀោ។ម៑៉,
+S15_0012,S15,3,test,A kooki saiki magwees nang jogja patang dino.,a kooki saiki magwees nang jogja patang dino
+S18_0042,S18,3,test,ḍḍ ḅḅ ḀḇḀ ḇ Ḝḏḉ ḛḜ ḏ ḘḕḗḎḄḈḛ ḕ ḟḟ ḝḝ ḠḠ ḤḘ ḸḤ ḣḡḔḚḣ ḥḥ ḡ ḢḙḦḑḸ ḪḫḨḢ ḭḭ ḫ ḧḬḾḧ,dd bb aba b edc ee d eeedbce e ff ee gg he lh hgeeh hh g hehdl hhhh ii h himh
+S06_0009,S06,3,test,"nā sīfāt sīfat sīng ta duen iki, pertama aku seneng kerja keras.",na sifat sifat sing ta duen iki pertama aku seneng kerja keras
+S02_0172,S02,3,test,man ju sayang paling taeyling si ya akhirakirik yoy yoy emang tugas malem tengahabungi muter muter bandung si,man ju sayang paling taeyling si ya akhirakirik yoy yoy emang tugas malem tengahabungi muter muter bandung si
+S02_0168,S02,3,test,paski ano tugas i ji detaen yus main mepet meng yuca kseng mongo kerja me di kelarki sisah sisahan wak tu,paski ano tugas i ji detaen yus main mepet meng yuca kseng mongo kerja me di kelarki sisah sisahan wak tu
+S18_0029,S18,3,test,"neng gunung morya, aku ngojek api aku weti, aku terus nangis",neng gunung morya aku ngojek api aku weti aku terus nangis
+S18_0032,S18,3,test,ឍ្ំៅះ ឋ់ក៊ោៀ។ ងក ប៉៎៓៌៝៕៑៍ក,
+S02_0165,S02,3,test,"and then when the man was coming, he was waiting for the car, waiting for his car,",and then when the man was coming he was waiting for the car waiting for his car
+S15_0091,S15,3,test,I think the most beautiful thing in the world is this. The Oral No. Singistan.,i think the most beautiful thing in the world is this the oral no singistan
+S06_0021,S06,3,test,"but the most I'm very excited about the SMA because every time I go to the gym, I'm tired.",but the most i'm very excited about the sma because every time i go to the gym i'm tired
+S15_0097,S15,3,test,ლლ ღღ იი სს რრ უუ მეთ ე თმ ფფ ყნვბგდო ნ ცშჟკზ჏აყ ვ გ ჟ შ კ ძძ ჰჰ ხხ ჲც ჸჲ წჱპტ჋჉ პ ჩჭწ ჱ ჭ ქქ ოჸ ჷჺ ტ ჺჩ ჳჾ ჾ,
+S06_0044,S06,3,test,nā kono po ako jipo jurusan ʻeste in ʸ,na kono po ako jipo jurusan este in y
+S15_0029,S15,3,test,"khaenyeonwakelas, aqokwi mewiyawabukelas kadang, kadang nyambolos. Mwurunga okei 2 sen, lan nyatet singh benting benting.",khaenyeonwakelas aqokwi mewiyawabukelas kadang kadang nyambolos mwurunga okei 2 sen lan nyatet singh benting benting
+S15_0013,S15,3,test,"nā, sakso aku bakal palik lakin ang pandung puat kulia, ngonu.",na sakso aku bakal palik lakin ang pandung puat kulia ngonu
+S15_0069,S15,3,test,We took photos of the mountain and the mountain. I thought it was a strange fire.,we took photos of the mountain and the mountain i thought it was a strange fire
+S06_0046,S06,3,test,"Gwiki mirib technik informatika,",gwiki mirib technik informatika
+S15_0039,S15,3,test,"nā bengi, akoki mangan lo, anek bengian mangan. Jut, nerus ke garab opposing durung rampung.",na bengi akoki mangan lo anek bengian mangan jut nerus ke garab opposing durung rampung
+S18_0006,S18,3,test,ឍ្ំៅ ឋ់ក បះៀោ ឡ៊។ក,
+S15_0031,S15,3,test,nā tu gas informati kaki ora ono mandeke musti ono trus sabun minggu ki musti o no wa isengku du di garab guno,na tu gas informati kaki ora ono mandeke musti ono trus sabun minggu ki musti o no wa isengku du di garab guno
+S06_0016,S06,3,test,"Nè, kenapa aku seneng olaragaki mergw awa'i dadi sehat?",ne kenapa aku seneng olaragaki mergw awa'i dadi sehat
+S15_0042,S15,3,test,"nge-nge-turu, nge nge ngurungakke lagu sedelok.",nge nge turu nge nge ngurungakke lagu sedelok
+S18_0004,S18,3,test,ḍᵗᵃᵉᵍᶦᵒᵈᵇᶜᵏᶉᶗᶏᵄᶒᶂᶔᶅᶕᶇᵀᶄᵊᶁᶎᶍᴀᵔᵜᶀᴄᴏᴇᴅᴊᴉᴆᶓᶃᶈᶋᶆᴎᴓᴔᴁᴜᴍἀἄἅἓἔἎἏἋᴂᴈᴋἈἆἒᴒἉἊἕἍḄỔỄḅễḏỏ,dtaeg odbck t boebedo
+S15_0022,S15,3,test,Dino dino ku kyi biasa ni di bibiti nalika tangi esok kira kira jam jam bitu jam bituu,dino dino ku kyi biasa ni di bibiti nalika tangi esok kira kira jam jam bitu jam bituu
+S15_0018,S15,3,test,"So, it's okay, but I'm happy to see you.",so it's okay but i'm happy to see you
+S15_0038,S15,3,test,"ngepini ngebrol bab apawai, nge nge saka tugas nanti bab sing or apending babar belas",ngepini ngebrol bab apawai nge nge saka tugas nanti bab sing or apending babar belas
+S18_0025,S18,3,test,Bar kui akku ngu nunggo ni buja puja nganti ibu ne kondur kerjoh,bar kui akku ngu nunggo ni buja puja nganti ibu ne kondur kerjoh
+S15_0021,S15,3,test,"So, ʻʻa ʰʰe ʸʰi ʷʰo ʳʰa ɣʰu ʱʰos ʾas ʲa ˰u e ʿo ˳ʳo ɡʰon ʜi ɚe ɝʰə ʔl ʺi ˢə ˡʸi əʸ ʟo ə ɟʰɣə ət ʠo  ʢəʰ ʀo ƒu ɛ ʂə Ə ʕʰö ʝə  ɠə ən ʒə Ṣə",so a hhe yhi who rha hu hos as ja u e o ro hon i e h l i s lyi y o h t o h o u ho n s
+S15_0095,S15,3,test,"nha sawee se lulus, a kuki pengen gaweing bidang sing on a hubengani karo kesepesan buatan lan pengembangan aplikasi.",nha sawee se lulus a kuki pengen gaweing bidang sing on a hubengani karo kesepesan buatan lan pengembangan aplikasi
+S15_0033,S15,3,test,"nā kādeng monga burul syin orang jiles nāgīng kuigi syin gawe sosana diri santai, gong noh. soalik kan ono koncho koncho",na kadeng monga burul syin orang jiles naging kuigi syin gawe sosana diri santai gong noh soalik kan ono koncho koncho
+S06_0027,S06,3,test,"nè, nè nè ngmol biasaen nè aku mwomwutremutrto si yora tukwopopo biasa aca sma",ne ne ne ngmol biasaen ne aku mwomwutremutrto si yora tukwopopo biasa aca sma
+S15_0088,S15,3,test,nha jut aw kia melu lomba lembo nga nga kaya lombak peta digital nan lombar ancagan usaha nga no,nha jut aw kia melu lomba lembo nga nga kaya lombak peta digital nan lombar ancagan usaha nga no
+S15_0036,S15,3,test,"Sorry, I usually don't feel sad sometimes I'm a little worried sometimes I get stressed out",sorry i usually don't feel sad sometimes i'm a little worried sometimes i get stressed out
+S06_0042,S06,3,test,ლლ ეე იი ვვ მმ ნრთ რ სს უუ თჟნ ღღ ფფ ყოშყ ცც შ ჟ კკ ო ტტ ძძ ჰჰ წხჺ ხ ჲჲ ჸწ გპგ პ ჩჸ ჱჱ ჭჭ ქქ ჷჩ აბ ჺჷ ზზ ჳჾ ჾდ ბ,
+S02_0179,S02,3,test,"nè, kewale kaya mangan nasi an singh ne restaurant lain lain emeng mangan ekudu ngangusen dok garbu yung ngangushen dok karbu ay",ne kewale kaya mangan nasi an singh ne restaurant lain lain emeng mangan ekudu ngangusen dok garbu yung ngangushen dok karbu ay
+S18_0014,S18,3,test,ḍᵗᵃᵉᵍᶦᵏᵒᵇᵈᵎᵄᵁᵔᵊᵕᵌᵜᵝᵘᵐᵖᵚᵀᵓᵟᵅᵆᵋᵙᵑᵂᵛᵢᵤᵣᵡᵦᶔᶉᶜᶏᶗᶕᶒᶐᶇᶅᶓᶄᶀᶍᴀᴏᴇᴄᴅᴓᴔᴜᴍ᷏᷅ᷔ᷄᷍ḏḔḅḄḕᴕᷕḜᷓ,dtaeg kobd u ump t wviur c debbe e
+S18_0015,S18,3,test,"Sa ʻalia ne kui, aku seneng kece kesehatan. ʾono ʿeng pos yandu lan pos pin du.",sa alia ne kui aku seneng kece kesehatan ono eng pos yandu lan pos pin du
+S06_0036,S06,3,test,ლლ ღღ იი სს უუ რრ მემ ე თთ ნჟნ ვვ ყობგდ჋჏ზკა჌ფშყ,
+S18_0012,S18,3,test,ḍᵗᵉᵃᵍᶦᵇᵈᵒᵏᵎᵄᵊᵔᵁᵐᵀᵜᵝᵕᵘᵌᵖᵚᵓᵑᵟᵆᵅᵋᵂᵙᵣᵢᵛᵦᶔᶉᶜᶅᶠᵤᵡᵥᵠᶼᵫᵰᵺᵸᵨᵬᵮᵪᵾᵧᵩᵼᶸᶰᶯᵷᵞᵭᵽᵴᵿᵶᵵᵱᵻᵹᵯᶕᶗ,dteag bdok umt u p w riv c fu v
+S15_0079,S15,3,test,"so peksing tak pilihiku, ndi yaw inti ineki cara ni gawe bansi sedata ku'i luwe cepet nganggu kolah pitakon",so peksing tak pilihiku ndi yaw inti ineki cara ni gawe bansi sedata ku'i luwe cepet nganggu kolah pitakon
+S18_0062,S18,3,test,sa lianimomong aku uganyapengu persiapan kegiatan ana-anak sekolah koyo to marghe di,sa lianimomong aku uganyapengu persiapan kegiatan ana anak sekolah koyo to marghe di
+S06_0051,S06,3,test,"Dedy aku luwe mile sinau sing liyo, meregoneg STI ki orang mong sinau ngodin tapi hake ono bisnis.",dedy aku luwe mile sinau sing liyo meregoneg sti ki orang mong sinau ngodin tapi hake ono bisnis
+S15_0089,S15,3,test,nā pās loomba akuki gu du mikin sepet sole kan sepet makāreya barang kelompok lang ngaturake gagasan yin ngarepe juri,na pas loomba akuki gu du mikin sepet sole kan sepet makareya barang kelompok lang ngaturake gagasan yin ngarepe juri
+S06_0059,S06,3,test,"nā, akun du e ake koncho skotepibi, skotipibi ono alma ono",na akun du e ake koncho skotepibi skotipibi ono alma ono
+S06_0053,S06,3,test,"Lama kuliyaki, akwa akhe baek mellu organisasi, organisasi koyo, himpunan ngonok.",lama kuliyaki akwa akhe baek mellu organisasi organisasi koyo himpunan ngonok
+S18_0044,S18,3,test,ឍ្ំៅ ឋ់កះ ង៊ោក ប៍ក,
+S06_0007,S06,3,test,"And then I will... I will be cold, cold, slow, I will also be cold.",and then i will i will be cold cold slow i will also be cold
+S15_0015,S15,3,test,"because I like to play informatics, I like coding, I also like to do programming.",because i like to play informatics i like coding i also like to do programming
+S15_0080,S15,3,test,Aku nyoba nga bongke ke serdasean buatan supaya si sistem mirki isong yirong yiro ngono. Cara paling irit kanggun jubo datalu pie.,aku nyoba nga bongke ke serdasean buatan supaya si sistem mirki isong yirong yiro ngono cara paling irit kanggun jubo datalu pie
+S15_0085,S15,3,test,"I know Melu gwen to help the painter based on the design of the building, Kango, Sawijining, Layanan. And the bottom of this building is the building of the general Wes Umumon.",i know melu gwen to help the painter based on the design of the building kango sawijining layanan and the bottom of this building is the building of the general wes umumon
+S06_0041,S06,3,test,"nonton la, opo rasik rasik kamar la, apo ang loondri la, apa ko e nilasaek ke sing durung di kerjaek ke samingku kui ngon na.",nonton la opo rasik rasik kamar la apo ang loondri la apa ko e nilasaek ke sing durung di kerjaek ke samingku kui ngon na
+S18_0003,S18,3,test,ḍᵗᵉᵃᵍᶦᵏᶜᶠᶼᶶᶺᶯᶸᶱᶰᶴᶽᶻᶷᶫᶲᶪᶵᶾᶮᶔᶕᶏᵒᶉᶅᶙᶎᶒᵎᵇᶗᶐᶨᶤᶀᶭᶄᶡᶹᶢᶝᶘᶖᶑᶚᶇᵀᵄᵈᶟᶍᴏᴄᴇᴀᴅᴜᴔᴍἱᴠᴎᴓᶧᶛᶣᶌᶂ,dteag kcf z o b t d
+S18_0027,S18,3,test,"Takan goma, aku dara se menai ono goma. Lan ictirahat, takan eso menai.",takan goma aku dara se menai ono goma lan ictirahat takan eso menai
+S06_0067,S06,3,test,nā trus makan panganan sing rātā senengkui duren mergau am būne rāenāpōl trus,na trus makan panganan sing rata senengkui duren mergau am bune raenapol trus
+S15_0007,S15,3,test,nā saye ki auki lagi kulia neng jurusan informatika nang insitu technologi bandung nang bandung ne koe reti nang,na saye ki auki lagi kulia neng jurusan informatika nang insitu technologi bandung nang bandung ne koe reti nang
+S15_0072,S15,3,test,"panchen serhana sure, cemen nangek kan naliko hawane adem panganan koyo ngonokui rasani luwe enak ngonoh tinimbang panganat restoran",panchen serhana sure cemen nangek kan naliko hawane adem panganan koyo ngonokui rasani luwe enak ngonoh tinimbang panganat restoran
+S18_0023,S18,3,test,umbāi kesetelikok lān māsā lān ku kānggū pāngm pūcah pūcā,umbai kesetelikok lan masa lan ku kanggu pangm pucah puca
+S18_0028,S18,3,test,ឍ្ំៅះ ឈ់ៀោ៊។ ងក៍ក បែ៎៉៝៌៓៑៕ៈក,
+S06_0050,S06,3,test,"And then why I was so confused, I was confused. I was not able to understand it. But my faculty was confused too.",and then why i was so confused i was confused i was not able to understand it but my faculty was confused too
+S06_0049,S06,3,test,"I was a teacher in the school, I was in the practice, but I didn't understand the language. I felt that in the informatics technique,",i was a teacher in the school i was in the practice but i didn't understand the language i felt that in the informatics technique
+S06_0039,S06,3,test,"Biais ane, weis kesel dino sep tu akun nek li bur dino minggu ki biis anek akun langsung turu te par sedino.",biais ane weis kesel dino sep tu akun nek li bur dino minggu ki biis anek akun langsung turu te par sedino
+S15_0019,S15,3,test,Ḥ'ᵃᵗᵉᵈᵒᵍᵏᵇᵄᵁᵔᵀᵜᵘᵕᵖᵐᵎᵊᵝᵚᵌᵓᵟᵅᵑᵋᵆᵂᵤᵙᵛᵢᵣᵡᵦᵰᵨᵠᵥᵫᵧᵸᵬᵺᵾᵮᵪᵩᵷᵼᵭᵽᵴᵵᵱᵿᵶᵯᵹᵻᵞᵳᵲ� only,h'atedogkb u t u pm wu vir v only
+S15_0010,S15,3,test,"So, usually, I go back to Jukje, I went back to Nangoma because I was busy with the bandung.",so usually i go back to jukje i went back to nangoma because i was busy with the bandung
+S15_0098,S15,3,test,"Ako percaya lah, ne, pendidikanan pengalaman ku'i kudu melaku bareng. Gha cukup mong pintering teori nanging juga kuduu isong ga wezing nyata.",ako percaya lah ne pendidikanan pengalaman ku'i kudu melaku bareng gha cukup mong pintering teori nanging juga kuduu isong ga wezing nyata
+S06_0040,S06,3,test,"yaw, biasa ni metumong gomangan, bergwib balik meneh, nguturulan. yaw me time lah, na jendingi yaw waktu dewe lah.",yaw biasa ni metumong gomangan bergwib balik meneh nguturulan yaw me time lah na jendingi yaw waktu dewe lah
+S06_0034,S06,3,test,"nge-gweseo, entu pengalaman anyar, seko intern, se ko maganghe, tersi jeseo kumpul, bi koncho koncho sing bandung, tiap rebulan, tiab airepekan.",nge gweseo entu pengalaman anyar seko intern se ko maganghe tersi jeseo kumpul bi koncho koncho sing bandung tiap rebulan tiab airepekan
+S15_0017,S15,3,test,"because other than school, I'm still in school. I'm in the school of the Lianism.",because other than school i'm still in school i'm in the school of the lianism
+S06_0068,S06,3,test,I'm not happy with the sweet side of the food but the people are not happy about it. I'm really sad about it guys.,i'm not happy with the sweet side of the food but the people are not happy about it i'm really sad about it guys
+S18_0026,S18,3,test,अगु बालिँ आप आन्जुर बढ़िए आकुबआलि नोमा,
+S06_0005,S06,3,test,"I want to be a part of the family, but I'm not. I'm very hot. I have a cold.",i want to be a part of the family but i'm not i'm very hot i have a cold
+S06_0030,S06,3,test,"Next, I will be the intern for Jakarta.",next i will be the intern for jakarta
+S06_0028,S06,3,test,ន្់ៀោៅ ប៊ំះែៃ៎៉ វ៍ៈ។ក៑៌៓ក ឡៜក,
+S15_0016,S15,3,test,I was very happy with my son.,i was very happy with my son
+S18_0024,S18,3,test,"Jen, puja puja, uspali sekola, aku banjur niyapke mandi, karus ma'um.",jen puja puja uspali sekola aku banjur niyapke mandi karus ma'um
+S15_0035,S15,3,test,"I'm not a part of the family, because I'm happy with the family of the women.",i'm not a part of the family because i'm happy with the family of the women
+S18_0043,S18,3,test,"mūko mūkko, aku dipahrengi sihatteros ison nyambut gawelan kulet duit kenongu seneng seneng ngonenggume lu nungo lu nga jaro barang dakkan peknik",muko mukko aku dipahrengi sihatteros ison nyambut gawelan kulet duit kenongu seneng seneng ngonenggume lu nungo lu nga jaro barang dakkan peknik
+S18_0011,S18,3,test,"Neng sekol ha lam siakui ono pelajaran ngaji, taofik, olah raka, gambar, mewar nai jan seran lain lain.",neng sekol ha lam siakui ono pelajaran ngaji taofik olah raka gambar mewar nai jan seran lain lain
+S06_0031,S06,3,test,"Nha, saiki paling ginosenen be'e sloso akon enjakarta harabunen enj bandung kamis jumate aku pelik jakarta l'an septu minggone tapia akon eng bandung.",nha saiki paling ginosenen be'e sloso akon enjakarta harabunen enj bandung kamis jumate aku pelik jakarta l'an septu minggone tapia akon eng bandung
+S06_0052,S06,3,test,"nge-teng organisasi, nge teng perusahaan, nga-tang lakak, ngani ngana, ngoding-ngana.",nge teng organisasi nge teng perusahaan nga tang lakak ngani ngana ngoding ngana
+S06_0025,S06,3,test,"Nha, abar aku olara gacir lirkay, aku biasane balek ki mampir se, mampiri nengmol.",nha abar aku olara gacir lirkay aku biasane balek ki mampir se mampiri nengmol
+S06_0058,S06,3,test,koncho koncho kuki ake banget bentue ya ake banget si fatiseng bedo bedo mulai seko menangan terus di jaguyon angel sampe sing iso di jaguyan barengan te cekakak cekaka,koncho koncho kuki ake banget bentue ya ake banget si fatiseng bedo bedo mulai seko menangan terus di jaguyon angel sampe sing iso di jaguyan barengan te cekakak cekaka
+S06_0065,S06,3,test,ឍ្់៍កះំៅោៀ៊៎ៃ។៉ៈ៑៌៓៝៕ៜ៛ែ៟០ៗ៏៚័៘៻៺៱៪៹៸៧១៤៩៨២៭៬៫៦៽៮៷៰៶៯៾៥៼៿៲៳៴៙៣៖៞៵េ� shi នន ្ ៕ ៜ ៧ ៩ ៪,shi
+S18_0013,S18,3,test,ḍᵗᵉᵃᵍᶦᵒᵈᵇᵏᵎᵔᵘᵐᵜᵄᵁᵕᵀᵚᵝᵖᵊᵌᵓᵟᵑᵙᵛᵢᵡᵤᵣᵦᶔᶉᶜᶠᵅᵆᵠᶕᶗᶏᶒᶅᶙᶀᶄᶓᶐᶎᶇᶈᶛᶍᴀᴏᴇᴄᴅᴓᴔᴜᴉᴊᴍ᷏᷅ᷔ᷉᷄᷍ḏḅ,dteag odbk um u t p vi ur cf db
+S06_0038,S06,3,test,I was in the hospital for 2 weeks. I was very sick. I had a fever. I couldn't sleep. I didn't feel well. I went to the hospital. I got a fever and I was sick.,i was in the hospital for 2 weeks i was very sick i had a fever i couldn't sleep i didn't feel well i went to the hospital i got a fever and i was sick
+S06_0006,S06,3,test,"But, I was very happy with the two of them. The family was very friendly. And I was happy with their family.",but i was very happy with the two of them the family was very friendly and i was happy with their family
+S06_0060,S06,3,test,"nana, apple, nangura, noe, ngan sebagi ni",nana apple nangura noe ngan sebagi ni
+S06_0066,S06,3,test,"I feel like I'm light. So when I'm in the light, I feel really light. I feel light. It's really light, it's really good. I felt like I was in the middle of the night. I was feeling like I am in the center. I'm feeling like in the back. I am feeling like a little bit of light.",i feel like i'm light so when i'm in the light i feel really light i feel light it's really light it's really good i felt like i was in the middle of the night i was feeling like i am in the center i'm feeling like in the back i am feeling like a little bit of light
+S06_0069,S06,3,test,"nè, nè pake nèo pake, nene pake pake tèrgantung bakan nene, nne pake pechelan, nge nene nene yaw, nnene pakenan nne, nnen nene.",ne ne pake neo pake nene pake pake tergantung bakan nene nne pake pechelan nge nene nene yaw nnene pakenan nne nnen nene
+S06_0055,S06,3,test,"I was a part of the organization, I joined ITB, I was in the PANITYA TOUR, I also participated in the OSKM PANITIA, I have been a mentor, I am also a member of the external HMF,",i was a part of the organization i joined itb i was in the panitya tour i also participated in the oskm panitia i have been a mentor i am also a member of the external hmf
+S06_0070,S06,3,test,"yonganongan, gusin dutu ogar pulaya. Poco yaya tergantung lah panganan neopongan. Ngah, nek koncho koncho ngerti semarang kwin duwe panganans has daera, yaya iku bandeng presto kui wajib di jobo enak pol nek kueh reti, ne, koncho koncho reti bandeng juana wah kui",yonganongan gusin dutu ogar pulaya poco yaya tergantung lah panganan neopongan ngah nek koncho koncho ngerti semarang kwin duwe panganans has daera yaya iku bandeng presto kui wajib di jobo enak pol nek kueh reti ne koncho koncho reti bandeng juana wah kui
+S06_0063,S06,3,test,"nha tiku koyok, aw net di net di ilengki koyek seru koye seneng tapi sedi mergwes reisong ulang mene akhe banget si paling cabut kelas si cabut net misal e, net misale akumbi konchokon choes bosen kelas ngono teko toko isoneng paskal isonenge peveje poko e isonge cabut seko ite bing",nha tiku koyok aw net di net di ilengki koyek seru koye seneng tapi sedi mergwes reisong ulang mene akhe banget si paling cabut kelas si cabut net misal e net misale akumbi konchokon choes bosen kelas ngono teko toko isoneng paskal isonenge peveje poko e isonge cabut seko ite bing

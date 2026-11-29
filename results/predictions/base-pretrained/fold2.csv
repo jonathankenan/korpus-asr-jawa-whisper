@@ -1,0 +1,654 @@
+utt_id,speaker,fold,split,pred_raw,pred_norm
+S10_0209,S10,2,test,um,um
+S13_0078,S13,2,test,Rua,rua
+S10_0119,S10,2,test,Nang malang.,nang malang
+S10_0045,S10,2,test,Peru,peru
+S13_0095,S13,2,test,Gan,gan
+S13_0066,S13,2,test,Rose,rose
+S13_0088,S13,2,test,Rose,rose
+S10_0257,S10,2,test,kawak ke juliani kiri.,kawak ke juliani kiri
+S10_0025,S10,2,test,um let,um let
+S13_0043,S13,2,test,Pudnaia,pudnaia
+S10_0094,S10,2,test,pasmang astis ali,pasmang astis ali
+S10_0042,S10,2,test,"Jaja, jaja, kaya kaya.",jaja jaja kaya kaya
+S10_0170,S10,2,test,Nuanola tabi la,nuanola tabi la
+S10_0212,S10,2,test,iki lahoka.,iki lahoka
+S10_0139,S10,2,test,Kru se nga kefra ngati ko.,kru se nga kefra ngati ko
+S10_0145,S10,2,test,Nihar i siing paling,nihar i siing paling
+S10_0271,S10,2,test,...,
+S10_0029,S10,2,test,Hela Beru koja.,hela beru koja
+S10_0252,S10,2,test,i kye chan ni sa bae le pang,i kye chan ni sa bae le pang
+S10_0207,S10,2,test,"Oh, oh yo, tu lan!",oh oh yo tu lan
+S10_0008,S10,2,test,...,
+S10_0010,S10,2,test,ba ka nek ma chatai?,ba ka nek ma chatai
+S10_0062,S10,2,test,lukalita lukatrasi.,lukalita lukatrasi
+S10_0167,S10,2,test,kaur kawian.,kaur kawian
+S10_0122,S10,2,test,Saat,saat
+S10_0158,S10,2,test,Kapirilasutakoye senlang,kapirilasutakoye senlang
+S10_0236,S10,2,test,araf.,araf
+S10_0280,S10,2,test,Ikua ku mengatiai man me.,ikua ku mengatiai man me
+S10_0048,S10,2,test,Ako fo mo andres ako jo...,ako fo mo andres ako jo
+S10_0178,S10,2,test,Ngaonole elipur paling,ngaonole elipur paling
+S10_0194,S10,2,test,Tapat no? Basta e bebe!,tapat no basta e bebe
+S10_0327,S10,2,test,"Bishpaling, somono da.",bishpaling somono da
+S13_0030,S13,2,test,um,um
+S10_0017,S10,2,test,"Lush, akese wa sawa.",lush akese wa sawa
+S10_0284,S10,2,test,terdua bekasin tapi,terdua bekasin tapi
+S05_0045,S05,2,test,Nen ena ra say hat si,nen ena ra say hat si
+S10_0061,S10,2,test,kaya mbianiku kating,kaya mbianiku kating
+S10_0117,S10,2,test,"Nangonononono, traspass",nangonononono traspass
+S10_0184,S10,2,test,neraplopukulena ngili,neraplopukulena ngili
+S10_0255,S10,2,test,di tako ni pertayan goyangin.,di tako ni pertayan goyangin
+S10_0292,S10,2,test,Maka nangin,maka nangin
+S10_0295,S10,2,test,Yago sa nangai sa te ayam.,yago sa nangai sa te ayam
+S10_0022,S10,2,test,kwarang lubi ngonos,kwarang lubi ngonos
+S10_0254,S10,2,test,Saat kailet,saat kailet
+S10_0018,S10,2,test,kaispo hon yua anji an,kaispo hon yua anji an
+S10_0038,S10,2,test,nyan,nyan
+S10_0102,S10,2,test,oke se tapikko jo,oke se tapikko jo
+S10_0073,S10,2,test,si ako se nang trash merodko,si ako se nang trash merodko
+S10_0144,S10,2,test,Pitu i ki omir mire pa.,pitu i ki omir mire pa
+S10_0224,S10,2,test,Nihau mesinunokta,nihau mesinunokta
+S05_0017,S05,2,test,...yang menit menit pun kasan.,yang menit menit pun kasan
+S10_0031,S10,2,test,...,
+S10_0065,S10,2,test,"3,4,5,6,7,7",3 4 5 6 7 7
+S10_0160,S10,2,test,Saalé sesu esatuhu.,saale sesu esatuhu
+S10_0244,S10,2,test,ketsumashita atalo adi bebes,ketsumashita atalo adi bebes
+S10_0276,S10,2,test,"Sahtar, si el ko si el ako sa lang pa pa.",sahtar si el ko si el ako sa lang pa pa
+S05_0033,S05,2,test,Puchay el guion dros,puchay el guion dros
+S10_0090,S10,2,test,I ako sa mga mga melok melok.,i ako sa mga mga melok melok
+S10_0172,S10,2,test,kaito lupuranemet dilut,kaito lupuranemet dilut
+S10_0199,S10,2,test,Saar leh,saar leh
+S10_0243,S10,2,test,Kekosakahas sambiak,kekosakahas sambiak
+S10_0314,S10,2,test,gwnd,gwnd
+S10_0237,S10,2,test,...to addyga yuk.,to addyga yuk
+S10_0321,S10,2,test,kula pan krotu.,kula pan krotu
+S10_0077,S10,2,test,Ratchim,ratchim
+S13_0048,S13,2,test,mongo ni se juna,mongo ni se juna
+S10_0153,S10,2,test,s'est de ne pas s'diennes.,s'est de ne pas s'diennes
+S10_0228,S10,2,test,"Añar, ngonononasi.",anar ngonononasi
+S10_0287,S10,2,test,nang sakitaran kefin,nang sakitaran kefin
+S10_0164,S10,2,test,"Oshi, mengonota",oshi mengonota
+S10_0041,S10,2,test,"Aku mali, aku tengnya deh.",aku mali aku tengnya deh
+S10_0056,S10,2,test,Baleng sanangiku komik kornan.,baleng sanangiku komik kornan
+S10_0136,S10,2,test,Y'a ndi ndia ngonong ngonikulah,y'a ndi ndia ngonong ngonikulah
+S10_0129,S10,2,test,Trosh le,trosh le
+S10_0002,S10,2,test,Tapi aku biasai ni celo indi.,tapi aku biasai ni celo indi
+S10_0112,S10,2,test,"Sao Manapi, aku mestiiko jo.",sao manapi aku mestiiko jo
+S10_0126,S10,2,test,percepatan dua tahun.,percepatan dua tahun
+S10_0189,S10,2,test,Muncholikus yang pertama teknik,muncholikus yang pertama teknik
+S10_0262,S10,2,test,Nihikoyani nada sum bersih.,nihikoyani nada sum bersih
+S10_0302,S10,2,test,maman aku,maman aku
+S10_0015,S10,2,test,se enala udereik,se enala udereik
+S10_0070,S10,2,test,Mungkin mga lah el,mungkin mga lah el
+S10_0183,S10,2,test,Bia naku karosak jatana.,bia naku karosak jatana
+S10_0036,S10,2,test,...susatuhong main.,susatuhong main
+S10_0081,S10,2,test,kut,kut
+S10_0132,S10,2,test,...today matalong dino mat dino,today matalong dino mat dino
+S10_0201,S10,2,test,Aki rei,aki rei
+S13_0061,S13,2,test,"Yo, nangisengapur.",yo nangisengapur
+S05_0075,S05,2,test,Saalai sa kuiwan barang,saalai sa kuiwan barang
+S10_0051,S10,2,test,"Sayang, sayang nakalaporn ni saamit.",sayang sayang nakalaporn ni saamit
+S10_0098,S10,2,test,"Ali, ki tu suasta.",ali ki tu suasta
+S10_0168,S10,2,test,"...mama, bonota si ol'",mama bonota si ol'
+S10_0206,S10,2,test,Nostalaka ni semasa kulia.,nostalaka ni semasa kulia
+S10_0223,S10,2,test,pleichara meloloom,pleichara meloloom
+S10_0290,S10,2,test,Mungkin saja nè ono seng dè ano,mungkin saja ne ono seng de ano
+S10_0309,S10,2,test,Makanan hashtaira kuk,makanan hashtaira kuk
+S10_0103,S10,2,test,Aki paneng nombi en ang esti,aki paneng nombi en ang esti
+S10_0135,S10,2,test,"Nangka mar, aku garapte.",nangka mar aku garapte
+S10_0249,S10,2,test,Kami akan jumai kusim paling cepet lah.,kami akan jumai kusim paling cepet lah
+S13_0104,S13,2,test,E o piyasana raing si chi,e o piyasana raing si chi
+S10_0006,S10,2,test,kuko yakuabu batenti liit yur,kuko yakuabu batenti liit yur
+S10_0108,S10,2,test,Sarangan Kalah.,sarangan kalah
+S10_0216,S10,2,test,Terus aku menarmeni rotiwi.,terus aku menarmeni rotiwi
+S10_0219,S10,2,test,Kaya,kaya
+S10_0233,S10,2,test,Jumaikiseng sareng,jumaikiseng sareng
+S10_0320,S10,2,test,1 jupurni,1 jupurni
+S10_0155,S10,2,test,keseo e dinos tu,keseo e dinos tu
+S05_0025,S05,2,test,"Sanangdolan, Neng Jo Bu",sanangdolan neng jo bu
+S10_0004,S10,2,test,nangko,nangko
+S10_0039,S10,2,test,Kekusareng si kolumian sareng,kekusareng si kolumian sareng
+S10_0047,S10,2,test,si joro bi guak ke sole guma,si joro bi guak ke sole guma
+S10_0080,S10,2,test,Naka ngarti pelajara na opon.,naka ngarti pelajara na opon
+S10_0188,S10,2,test,2 runganakan,2 runganakan
+S10_0232,S10,2,test,"Naka si lumena, naka si poncho ko da ja ja du",naka si lumena naka si poncho ko da ja ja du
+S10_0266,S10,2,test,"...dia fin angera, tras laktiku, aku...",dia fin angera tras laktiku aku
+S10_0014,S10,2,test,...,
+S13_0065,S13,2,test,Nos tengo foto foto apera,nos tengo foto foto apera
+S10_0032,S10,2,test,Terus aku ikut fomongan jujur.,terus aku ikut fomongan jujur
+S10_0069,S10,2,test,"Kambar ku yokapia, pibong.",kambar ku yokapia pibong
+S10_0092,S10,2,test,dan saya menggunakan,dan saya menggunakan
+S10_0124,S10,2,test,terang si nao,terang si nao
+S10_0159,S10,2,test,Juman aku luasan ang tinajum at,juman aku luasan ang tinajum at
+S10_0260,S10,2,test,dan rasa berayat kat salah,dan rasa berayat kat salah
+S10_0205,S10,2,test,"Mee, o po se me?",mee o po se me
+S05_0012,S05,2,test,"Nanginayu sa krabu, yu trebe kyu",nanginayu sa krabu yu trebe kyu
+S10_0105,S10,2,test,1 tdc di 1 tp di 1 ch,1 tdc di 1 tp di 1 ch
+S10_0238,S10,2,test,iku kanchaku katte pepe,iku kanchaku katte pepe
+S10_0312,S10,2,test,Tabi kojone o no,tabi kojone o no
+S10_0315,S10,2,test,Ako lali pokuette,ako lali pokuette
+S10_0019,S10,2,test,ke rumah sakui ko enak si digaik,ke rumah sakui ko enak si digaik
+S10_0078,S10,2,test,misi ala komu rasaku ison garap.,misi ala komu rasaku ison garap
+S10_0152,S10,2,test,Kua sel banget di no commis,kua sel banget di no commis
+S10_0217,S10,2,test,"Aku yang ganti lambuti, Wei.",aku yang ganti lambuti wei
+S10_0241,S10,2,test,...,
+S10_0297,S10,2,test,Thank you for watching!,thank you for watching
+S10_0308,S10,2,test,leng yut terkantong banganan ni,leng yut terkantong banganan ni
+S10_0318,S10,2,test,"Roto Lanjom, terus jurona.",roto lanjom terus jurona
+S10_0020,S10,2,test,nyan tay trus kaya slow,nyan tay trus kaya slow
+S10_0072,S10,2,test,Lepojokoan ket esti,lepojokoan ket esti
+S10_0134,S10,2,test,"Dedi le agung kak guli ya, iawas aku",dedi le agung kak guli ya iawas aku
+S10_0250,S10,2,test,1 kejedean senpaleng,1 kejedean senpaleng
+S10_0275,S10,2,test,terresti panau ambit de di palestin,terresti panau ambit de di palestin
+S13_0014,S13,2,test,kui sinekan di kras,kui sinekan di kras
+S10_0068,S10,2,test,"Aku suwan nga marioan, tapi",aku suwan nga marioan tapi
+S10_0026,S10,2,test,kisipati fatseg mendescript,kisipati fatseg mendescript
+S10_0058,S10,2,test,Nago ket bien ket es,nago ket bien ket es
+S10_0106,S10,2,test,Tabeo aku sesareng melo melo ngomboi.,tabeo aku sesareng melo melo ngomboi
+S10_0174,S10,2,test,1 tb. kumasa,1 tb kumasa
+S10_0304,S10,2,test,nangikutr kaandong bangananio.,nangikutr kaandong bangananio
+S10_0259,S10,2,test,23,23
+S10_0044,S10,2,test,Sennangya je lhe lhe,sennangya je lhe lhe
+S10_0131,S10,2,test,"Saikir paling kuliah, tapi kuliah ku",saikir paling kuliah tapi kuliah ku
+S10_0225,S10,2,test,Mela Lomba saiki,mela lomba saiki
+S10_0165,S10,2,test,dioka apalabu bisan,dioka apalabu bisan
+S10_0147,S10,2,test,Saulai nga po saulai hirin,saulai nga po saulai hirin
+S10_0281,S10,2,test,"Aprosteva lesunme, ki ako senand.",aprosteva lesunme ki ako senand
+S10_0299,S10,2,test,"1,5,5",1 5 5
+S05_0009,S05,2,test,"Saikii, aku liyan en en hendung.",saikii aku liyan en en hendung
+S10_0221,S10,2,test,siltber tahan hittup munole.,siltber tahan hittup munole
+S10_0317,S10,2,test,Dapuruae kaya,dapuruae kaya
+S10_0323,S10,2,test,a,a
+S10_0011,S10,2,test,iku paling met pasliburan,iku paling met pasliburan
+S10_0109,S10,2,test,tapi opengati komkan dari yawes.,tapi opengati komkan dari yawes
+S10_0151,S10,2,test,"kem sore, tadi koya",kem sore tadi koya
+S10_0162,S10,2,test,"Saksinol diper aku, kesanek",saksinol diper aku kesanek
+S10_0242,S10,2,test,"Pellean, Kaneline, Anbe, Nafar",pellean kaneline anbe nafar
+S10_0279,S10,2,test,o eska emig,o eska emig
+S13_0016,S13,2,test,Tapio Ralei si Nau lah,tapio ralei si nau lah
+S10_0012,S10,2,test,"Ketika, satoa, wala, neng bandung.",ketika satoa wala neng bandung
+S10_0023,S10,2,test,i na aina ng,i na aina ng
+S10_0054,S10,2,test,Amei ikimu jokornan mojok,amei ikimu jokornan mojok
+S10_0067,S10,2,test,nabika seru agam barang,nabika seru agam barang
+S10_0074,S10,2,test,Ketjritane saruditi ako sa sa sa,ketjritane saruditi ako sa sa sa
+S10_0079,S10,2,test,...so I'll show Ali.,so i'll show ali
+S10_0181,S10,2,test,informasi na pa,informasi na pa
+S10_0246,S10,2,test,"Sahti, saag mahat katam mo mo si",sahti saag mahat katam mo mo si
+S05_0088,S05,2,test,...di asane ako toku...,di asane ako toku
+S10_0046,S10,2,test,...and let hope be,and let hope be
+S10_0084,S10,2,test,"...mohakilin sakola, aku yara roh mungkin...",mohakilin sakola aku yara roh mungkin
+S10_0111,S10,2,test,"Nihai ku, nangas di nangasa mbesapi.",nihai ku nangas di nangasa mbesapi
+S10_0150,S10,2,test,Aro panno skat isu,aro panno skat isu
+S10_0197,S10,2,test,mgaatting,mgaatting
+S10_0306,S10,2,test,agak takut agak,agak takut agak
+S10_0316,S10,2,test,"Miko, korong suikit.",miko korong suikit
+S10_0141,S10,2,test,Jumah ku carang lato dia korang lappi,jumah ku carang lato dia korang lappi
+S10_0071,S10,2,test,"Tapi, aku semangalai dia di O.S.",tapi aku semangalai dia di o s
+S10_0161,S10,2,test,Amlai arili pura,amlai arili pura
+S10_0202,S10,2,test,a,a
+S10_0283,S10,2,test,Yumasyo aku kai sofoto berum,yumasyo aku kai sofoto berum
+S10_0055,S10,2,test,komik tapi si ngakom,komik tapi si ngakom
+S10_0214,S10,2,test,agota uglosat,agota uglosat
+S05_0067,S05,2,test,sebarang buat mga ke,sebarang buat mga ke
+S05_0074,S05,2,test,Najan kesel naengi seru.,najan kesel naengi seru
+S10_0085,S10,2,test,Nang SDaku lumayan pin.,nang sdaku lumayan pin
+S10_0088,S10,2,test,dan berh tetap di komkon melo melo,dan berh tetap di komkon melo melo
+S10_0096,S10,2,test,Horaa roh taa pikojonele esti suesa,horaa roh taa pikojonele esti suesa
+S10_0120,S10,2,test,kaya kuna asrama,kaya kuna asrama
+S10_0176,S10,2,test,Sa sakali tapi lo ya ke,sa sakali tapi lo ya ke
+S10_0196,S10,2,test,kak sa mga sa mang iku.,kak sa mga sa mang iku
+S10_0213,S10,2,test,Nekko?,nekko
+S10_0220,S10,2,test,Up for your gyminee.,up for your gyminee
+S10_0277,S10,2,test,Sauletemgo dipeles gafin gantres,sauletemgo dipeles gafin gantres
+S10_0149,S10,2,test,Nihiko aku penuh banget.,nihiko aku penuh banget
+S10_0222,S10,2,test,1 tb. kulea,1 tb kulea
+S10_0227,S10,2,test,dan berkanala nabih wangmang,dan berkanala nabih wangmang
+S10_0064,S10,2,test,nai nai,nai nai
+S10_0087,S10,2,test,Ako ti remon lang si sa janeta.,ako ti remon lang si sa janeta
+S10_0130,S10,2,test,"...saharihari, kakiatan ku saharihary...",saharihari kakiatan ku saharihary
+S10_0273,S10,2,test,fot jalo foto baren menolā,fot jalo foto baren menola
+S10_0311,S10,2,test,...panganan hasteirahualpo.,panganan hasteirahualpo
+S10_0192,S10,2,test,"Nangite pekan, yowas aku ayeri dafkaran.",nangite pekan yowas aku ayeri dafkaran
+S10_0193,S10,2,test,Sahti,sahti
+S10_0239,S10,2,test,Terus ambat saya kiset serenggulan barang.,terus ambat saya kiset serenggulan barang
+S10_0274,S10,2,test,"Yobas, aku mau ngariplay isangisang top.",yobas aku mau ngariplay isangisang top
+S10_0285,S10,2,test,"...ok lah, sale foto, pero masio foto",ok lah sale foto pero masio foto
+S10_0301,S10,2,test,nangikur.,nangikur
+S10_0326,S10,2,test,"...dan betem betem, bet, bet me, me, go, kurang senang sih.",dan betem betem bet bet me me go kurang senang sih
+S13_0025,S13,2,test,Naniya din min go stop,naniya din min go stop
+S10_0007,S10,2,test,kututi satsapila,kututi satsapila
+S10_0030,S10,2,test,"Aku s'anung bangkap ya, Jelhopy, okay?",aku s'anung bangkap ya jelhopy okay
+S10_0093,S10,2,test,"Mela lomba, tu maqlis kaksa sarangat",mela lomba tu maqlis kaksa sarangat
+S10_0100,S10,2,test,1 tbc di temenakri,1 tbc di temenakri
+S10_0125,S10,2,test,Tabao kun na SMI ku melo,tabao kun na smi ku melo
+S10_0182,S10,2,test,nangite pe soale,nangite pe soale
+S10_0187,S10,2,test,kaya jine,kaya jine
+S10_0230,S10,2,test,"nangkulia, iku lak pas",nangkulia iku lak pas
+S10_0307,S10,2,test,"Yo, is it così?",yo is it cosi
+S10_0066,S10,2,test,...,
+S10_0099,S10,2,test,"Tafri pasning, SMP, RUMLO, PUSH",tafri pasning smp rumlo push
+S10_0127,S10,2,test,"...diaf, drongtaun ako waslo los",diaf drongtaun ako waslo los
+S10_0218,S10,2,test,I am a no no no go no go na ikodah sen,i am a no no no go no go na ikodah sen
+S10_0288,S10,2,test,kiset lumayan cadet migara asa uwam,kiset lumayan cadet migara asa uwam
+S10_0296,S10,2,test,Kat mien ako sa nang sa de ayam.,kat mien ako sa nang sa de ayam
+S10_0305,S10,2,test,...tabi lek menganasi pada ngayon.,tabi lek menganasi pada ngayon
+S10_0005,S10,2,test,...mungkin marco.,mungkin marco
+S10_0040,S10,2,test,Ako ndi luke video guang gay sa soato,ako ndi luke video guang gay sa soato
+S10_0114,S10,2,test,"Niheng krain kagliyimu, yosu monan las",niheng krain kagliyimu yosu monan las
+S10_0133,S10,2,test,...sorapu beka mesi.,sorapu beka mesi
+S10_0272,S10,2,test,kawai,kawai
+S10_0324,S10,2,test,terima kasih kerana.,terima kasih kerana
+S10_0231,S10,2,test,...so we'll be...,so we'll be
+S13_0074,S13,2,test,iwa peci pas benge mengi,iwa peci pas benge mengi
+S05_0039,S05,2,test,Kuliahe kadangan di sore,kuliahe kadangan di sore
+S10_0021,S10,2,test,...slowly fing ono la.,slowly fing ono la
+S10_0037,S10,2,test,kartu kuna kona lihmomoromor,kartu kuna kona lihmomoromor
+S10_0083,S10,2,test,kaya sa ren di kongkan melok lomba lombang,kaya sa ren di kongkan melok lomba lombang
+S10_0163,S10,2,test,"Balekampung, no, nang terenggalin.",balekampung no nang terenggalin
+S10_0215,S10,2,test,klasat toileku rusat,klasat toileku rusat
+S10_0235,S10,2,test,1 tb kumar,1 tb kumar
+S10_0245,S10,2,test,Sarang Dulan Barang terus yo merkosa klas,sarang dulan barang terus yo merkosa klas
+S10_0113,S10,2,test,"Mam, tak, balik?",mam tak balik
+S10_0091,S10,2,test,Tami pas na asaim peiku aku,tami pas na asaim peiku aku
+S10_0116,S10,2,test,"Di kabesar, tapi...",di kabesar tapi
+S10_0142,S10,2,test,niririr,niririr
+S10_0203,S10,2,test,nai yopi katonglapuste ka kele ka,nai yopi katonglapuste ka kele ka
+S10_0267,S10,2,test,Perna kat sengaku lagi buka buka story,perna kat sengaku lagi buka buka story
+S10_0300,S10,2,test,Aku remnemu panganan singaku sende,aku remnemu panganan singaku sende
+S10_0313,S10,2,test,"Aku lali tabi jenonya apa, apa manco?",aku lali tabi jenonya apa apa manco
+S10_0033,S10,2,test,kaya,kaya
+S05_0015,S05,2,test,Da di kadang malah suwerampungin.,da di kadang malah suwerampungin
+S10_0110,S10,2,test,Ako hiya sa nangsa ngay?,ako hiya sa nangsa ngay
+S10_0115,S10,2,test,...tru se rengi.,tru se rengi
+S10_0123,S10,2,test,"Tidakun, nang isemai kurotunda blak.",tidakun nang isemai kurotunda blak
+S10_0185,S10,2,test,kawakulet kulet ae biani ko,kawakulet kulet ae biani ko
+S10_0198,S10,2,test,Ako mlo bu informatika ko maus,ako mlo bu informatika ko maus
+S10_0240,S10,2,test,kawasih,kawasih
+S10_0269,S10,2,test,"...stori na kafin, perutari plai loh.",stori na kafin perutari plai loh
+S10_0270,S10,2,test,...o i nte ni ka tari play lu,o i nte ni ka tari play lu
+S10_0013,S10,2,test,"NIC, Marcos Apigia.",nic marcos apigia
+S10_0226,S10,2,test,Aku es molaing ara propos al te a.,aku es molaing ara propos al te a
+S10_0256,S10,2,test,Aku mas ti sing pertama ta e-ling e-le,aku mas ti sing pertama ta e ling e le
+S10_0265,S10,2,test,Sa ngpangan aku ngayon ko tim pangat,sa ngpangan aku ngayon ko tim pangat
+S10_0282,S10,2,test,Pergo no ano foto bear,pergo no ano foto bear
+S10_0234,S10,2,test,tulan parang ayo.,tulan parang ayo
+S13_0018,S13,2,test,Tinoa kurasa nong posochovo.,tinoa kurasa nong posochovo
+S10_0034,S10,2,test,misalkan ako lagi in social media,misalkan ako lagi in social media
+S10_0095,S10,2,test,"si juur esteku kushua astai om, mungkin",si juur esteku kushua astai om mungkin
+S10_0173,S10,2,test,dan kita bisa ke balikampung si sali nanggung,dan kita bisa ke balikampung si sali nanggung
+S10_0251,S10,2,test,nga saanin pasaku kuliah,nga saanin pasaku kuliah
+S10_0264,S10,2,test,...todos...,todos
+S13_0058,S13,2,test,talam rang kau por ai Ling,talam rang kau por ai ling
+S10_0148,S10,2,test,kum mes iku,kum mes iku
+S05_0006,S05,2,test,Nangin ngayaksel kiugasru.,nangin ngayaksel kiugasru
+S10_0177,S10,2,test,"Nangkalmari, voce!",nangkalmari voce
+S10_0291,S10,2,test,Jumah aku sing tayeleng ikung.,jumah aku sing tayeleng ikung
+S10_0060,S10,2,test,Moldaima indru pik,moldaima indru pik
+S10_0089,S10,2,test,Ako jo jo ae trus,ako jo jo ae trus
+S10_0156,S10,2,test,"Dudi ke nyamtai, soalibas mulai",dudi ke nyamtai soalibas mulai
+S10_0157,S10,2,test,"i por, ikago sinumida cungap.",i por ikago sinumida cungap
+S10_0180,S10,2,test,"dan duong, jurosan, kun system dan teknologi.",dan duong jurosan kun system dan teknologi
+S10_0294,S10,2,test,Alasani apa? Aku ga arrozi.,alasani apa aku ga arrozi
+S10_0059,S10,2,test,"di akhir, lakai saya mimpin.",di akhir lakai saya mimpin
+S10_0322,S10,2,test,kara meragon,kara meragon
+S10_0104,S10,2,test,se luya akih.,se luya akih
+S10_0211,S10,2,test,...di seng aku kemungkin dia cel,di seng aku kemungkin dia cel
+S10_0248,S10,2,test,sa je neomai,sa je neomai
+S10_0261,S10,2,test,Nihu,nihu
+S10_0179,S10,2,test,Cakyaku kuliah na ngisiototeknologi,cakyaku kuliah na ngisiototeknologi
+S10_0186,S10,2,test,Kaya kaya kaila,kaya kaya kaila
+S10_0293,S10,2,test,dan yang paling aku semin ngiko sa te ayam.,dan yang paling aku semin ngiko sa te ayam
+S13_0062,S13,2,test,"Seng Baleng, tak eh Ling Ji",seng baleng tak eh ling ji
+S13_0106,S13,2,test,Asa npp neng itp,asa npp neng itp
+S10_0050,S10,2,test,kaya ku,kaya ku
+S10_0171,S10,2,test,kawai,kawai
+S10_0191,S10,2,test,Informatikasi ngapit nangdi. Muncula.,informatikasi ngapit nangdi muncula
+S10_0195,S10,2,test,Aku koyo terata.,aku koyo terata
+S10_0082,S10,2,test,Mereka agung ratio. Terus mian iku.,mereka agung ratio terus mian iku
+S10_0146,S10,2,test,Aku san ng iku harin.,aku san ng iku harin
+S10_0154,S10,2,test,i koho se nansabelit yumata gukala po la po trus,i koho se nansabelit yumata gukala po la po trus
+S10_0208,S10,2,test,"Nangor, nang bandu",nangor nang bandu
+S10_0268,S10,2,test,1 tb.,1 tb
+S10_0137,S10,2,test,i,i
+S10_0003,S10,2,test,Asangku takutrengele jangat timu,asangku takutrengele jangat timu
+S10_0200,S10,2,test,cari biyan ku ko yo akashi ng otingonala,cari biyan ku ko yo akashi ng otingonala
+S10_0258,S10,2,test,iegu pas oska m,iegu pas oska m
+S10_0278,S10,2,test,Ketso,ketso
+S10_0057,S10,2,test,...telek main ru pig aku suannang,telek main ru pig aku suannang
+S10_0143,S10,2,test,Thanks more stuff.,thanks more stuff
+S10_0204,S10,2,test,"informatika, yumeono esti i ngunokan.",informatika yumeono esti i ngunokan
+S10_0053,S10,2,test,ikut paling gambar abit mainru.,ikut paling gambar abit mainru
+S10_0063,S10,2,test,Saikia aku mali soak senang nyoban nyobani.,saikia aku mali soak senang nyoban nyobani
+S10_0101,S10,2,test,"...tukunga me, tuku sajede.",tukunga me tuku sajede
+S10_0289,S10,2,test,"Y'all okay lah, iko aku senlang banget sih.",y'all okay lah iko aku senlang banget sih
+S10_0303,S10,2,test,dan menggei sendo opotanglan.,dan menggei sendo opotanglan
+S10_0138,S10,2,test,naku ngalakonihopio bi,naku ngalakonihopio bi
+S10_0210,S10,2,test,Aku yosi nung hel hel sing anja.,aku yosi nung hel hel sing anja
+S10_0028,S10,2,test,Mungkin aku semangasur,mungkin aku semangasur
+S10_0107,S10,2,test,"kaya kaya,",kaya kaya
+S10_0140,S10,2,test,"terslak ke pengan metu ya, kometu",terslak ke pengan metu ya kometu
+S10_0286,S10,2,test,lingo,lingo
+S10_0175,S10,2,test,nk,nk
+S10_0253,S10,2,test,Mungkin nolernak sebenerej cuma aku lagi ke ingateng,mungkin nolernak sebenerej cuma aku lagi ke ingateng
+S10_0024,S10,2,test,kambunga hala mangul,kambunga hala mangul
+S10_0027,S10,2,test,Aoka roce.,aoka roce
+S05_0022,S05,2,test,Insalu bunto masang databes ngonomorkoi,insalu bunto masang databes ngonomorkoi
+S10_0325,S10,2,test,tawai,tawai
+S10_0121,S10,2,test,"Jauh, wang asama.",jauh wang asama
+S10_0052,S10,2,test,"Saiki, sen katbi en.",saiki sen katbi en
+S05_0044,S05,2,test,i,i
+S10_0049,S10,2,test,Surat Surat Paket je je hel hel sing anjar,surat surat paket je je hel hel sing anjar
+S10_0086,S10,2,test,"Aku yang udah ngerti, tapi aku jujur.",aku yang udah ngerti tapi aku jujur
+S10_0035,S10,2,test,kira kira,kira kira
+S05_0021,S05,2,test,"Salihane kuwi, aku sen ngulik sefer de wei.",salihane kuwi aku sen ngulik sefer de wei
+S10_0016,S10,2,test,Kau kak wakia polusi ko na ngbandom.,kau kak wakia polusi ko na ngbandom
+S10_0043,S10,2,test,"Talingonosi, aku fomu antros aku yo",talingonosi aku fomu antros aku yo
+S10_0247,S10,2,test,"Huis paling kuikut, to, konjogonjogu",huis paling kuikut to konjogonjogu
+S13_0076,S13,2,test,pertunjukan kembangapin newarang.,pertunjukan kembangapin newarang
+S05_0004,S05,2,test,"apamene, pas jemangkat lan mulik antor.",apamene pas jemangkat lan mulik antor
+S05_0032,S05,2,test,"Semakin masasin baling seru, baconyaka.",semakin masasin baling seru baconyaka
+S10_0190,S10,2,test,informatika.,informatika
+S10_0166,S10,2,test,Nga Nga,nga nga
+S13_0098,S13,2,test,"Anna, langsung school out.",anna langsung school out
+S05_0018,S05,2,test,Hobi kuki singbaling utama ngoding.,hobi kuki singbaling utama ngoding
+S13_0096,S13,2,test,Pond nail styling x 2.5x4,pond nail styling x 2 5x4
+S10_0319,S10,2,test,a,a
+S05_0024,S05,2,test,"Pasas de, aku isi boja biasa",pasas de aku isi boja biasa
+S10_0001,S10,2,test,"1 tb kumat, 1 tp kumit, 1,5 tp",1 tb kumat 1 tp kumit 1 5 tp
+S10_0009,S10,2,test,"dan kono ko sapi banget, terus carang banget matchet",dan kono ko sapi banget terus carang banget matchet
+S10_0076,S10,2,test,Kuiwa kuiwa akunang estep,kuiwa kuiwa akunang estep
+S05_0086,S05,2,test,Tegoguri di masa ngangosantan.,tegoguri di masa ngangosantan
+S13_0107,S13,2,test,Periyan si Chi lang sung nuk bubling.,periyan si chi lang sung nuk bubling
+S13_0001,S13,2,test,"Lua, Chen Nunggu, Afri na.",lua chen nunggu afri na
+S05_0027,S05,2,test,Tros dismeni e bu mr go mulitalat,tros dismeni e bu mr go mulitalat
+S05_0030,S05,2,test,"Acomulai Sino Programming, na na na!",acomulai sino programming na na na
+S10_0169,S10,2,test,veitoru i esterahep,veitoru i esterahep
+S05_0072,S05,2,test,"Kami, kaki, kaka, kata, kakata,",kami kaki kaka kata kakata
+S10_0298,S10,2,test,...,
+S10_0128,S10,2,test,kwa sa nu na.,kwa sa nu na
+S13_0029,S13,2,test,"Rituale, sensore, tamling mo.",rituale sensore tamling mo
+S13_0057,S13,2,test,Kuih lipu daneng sengapor.,kuih lipu daneng sengapor
+S11_0096,S11,2,test,Saikki aku is melabu tahun pun kasan kuliah.,saikki aku is melabu tahun pun kasan kuliah
+S05_0069,S05,2,test,Nangkanboski maja maja mong.,nangkanboski maja maja mong
+S13_0002,S13,2,test,umurku ron pulotawan.,umurku ron pulotawan
+S13_0064,S13,2,test,e,e
+S10_0310,S10,2,test,Si se moa ti ti joba ti si ra go karo,si se moa ti ti joba ti si ra go karo
+S13_0117,S13,2,test,Plus... yeah!,plus yeah
+S10_0118,S10,2,test,SMA,sma
+S13_0012,S13,2,test,Kacilet aku hopi ne minecam,kacilet aku hopi ne minecam
+S05_0048,S05,2,test,Kuala kuala kulia kul di nojumat tra delongar,kuala kuala kulia kul di nojumat tra delongar
+S13_0051,S13,2,test,"Yo, la cobo, bueno la la coo",yo la cobo bueno la la coo
+S11_0079,S11,2,test,Halika ueng i awake dewe bali menyang filan.,halika ueng i awake dewe bali menyang filan
+S13_0060,S13,2,test,"mumbong, mumbung, tak rom bongan.",mumbong mumbung tak rom bongan
+S13_0010,S13,2,test,Rose...,rose
+S10_0263,S10,2,test,...,
+S13_0034,S13,2,test,"I tola na mine, port game.",i tola na mine port game
+S05_0011,S05,2,test,Nesifatku aku ki wangnya rada pendium neidurung ke nao.,nesifatku aku ki wangnya rada pendium neidurung ke nao
+S05_0089,S05,2,test,Nihin Mura,nihin mura
+S05_0007,S05,2,test,"Akeh Ahafi, Ake Bangurna Nongkong, Lan Akeha Jarang.",akeh ahafi ake bangurna nongkong lan akeha jarang
+S11_0051,S11,2,test,Pek Tokubi aku lwngabarang wawong kancak.,pek tokubi aku lwngabarang wawong kancak
+S10_0097,S10,2,test,tu konga ne no ko ya? ake,tu konga ne no ko ya ake
+S11_0036,S11,2,test,"Kami, kaki, kaka, kaku, kata, kakaki,",kami kaki kaka kaku kata kakaki
+S05_0052,S05,2,test,Nasana plong beban seminggu ko iri lang setit.,nasana plong beban seminggu ko iri lang setit
+S05_0051,S05,2,test,"Ngapi, Ngapulwa, Ngidul.",ngapi ngapulwa ngidul
+S10_0229,S10,2,test,Takaanjaukanjaukko,takaanjaukanjaukko
+S13_0050,S13,2,test,"Bule muli, besak nosora nesentek.",bule muli besak nosora nesentek
+S13_0075,S13,2,test,...,
+S11_0080,S11,2,test,Ngang ngang ngay ngay nga ngay ra ngay,ngang ngang ngay ngay nga ngay ra ngay
+S13_0036,S13,2,test,Rano rutini taksi takji noel tapio,rano rutini taksi takji noel tapio
+S05_0002,S05,2,test,"Kui so, yobo seti seti",kui so yobo seti seti
+S13_0007,S13,2,test,"...cerusan, teknik informatika.",cerusan teknik informatika
+S05_0059,S05,2,test,"Nero, competitive, jadi aku isobre kembal.",nero competitive jadi aku isobre kembal
+S11_0089,S11,2,test,Saikia ku arob cerita bebangan padidikan ku.,saikia ku arob cerita bebangan padidikan ku
+S13_0013,S13,2,test,tati bihen ke tigaikam eratili,tati bihen ke tigaikam eratili
+S05_0049,S05,2,test,"Kutak, kutak.",kutak kutak
+S11_0017,S11,2,test,Bia sana ya aku tangi turu manunjat walkuliaku,bia sana ya aku tangi turu manunjat walkuliaku
+S05_0003,S05,2,test,"So, so now, this is a very good design, this one is a bit of a disadvantage.",so so now this is a very good design this one is a bit of a disadvantage
+S13_0035,S13,2,test,Apo yung mung neng kos tulanan uno.,apo yung mung neng kos tulanan uno
+S11_0048,S11,2,test,"Hayanganu, kegiatanku, sabendinanananika anakuli ya.",hayanganu kegiatanku sabendinanananika anakuli ya
+S05_0005,S05,2,test,danas eh orakaruan polosun eh yolumayan,danas eh orakaruan polosun eh yolumayan
+S13_0032,S13,2,test,iosem benteng rangan ti poros banget,iosem benteng rangan ti poros banget
+S11_0069,S11,2,test,"Pamanangan vantainalika, sore beda, karunalikaesu.",pamanangan vantainalika sore beda karunalikaesu
+S05_0028,S05,2,test,Pasasem pe aku mulai sanan karo kombutar serin nenguarnet.,pasasem pe aku mulai sanan karo kombutar serin nenguarnet
+S05_0047,S05,2,test,kaya ku denosing paling nyaman keki dino jumat.,kaya ku denosing paling nyaman keki dino jumat
+S05_0077,S05,2,test,"Nya kola gisusar, mas dige lo mnger wangi.",nya kola gisusar mas dige lo mnger wangi
+S13_0037,S13,2,test,"Orang boh sendiri lah, meninone",orang boh sendiri lah meninone
+S05_0014,S05,2,test,Terus aku ada profeksionis negara tugaski pengen api tenani.,terus aku ada profeksionis negara tugaski pengen api tenani
+S05_0085,S05,2,test,"Nenepanganan, Panganan Singpalita Senengiki Nasibuduk.",nenepanganan panganan singpalita senengiki nasibuduk
+S05_0046,S05,2,test,"Nangin, tioman ne, tu gaya se ake.",nangin tioman ne tu gaya se ake
+S13_0004,S13,2,test,aku kait chile uripenin ke laten,aku kait chile uripenin ke laten
+S10_0075,S10,2,test,...,
+S13_0005,S13,2,test,scoobai yang ti asem a,scoobai yang ti asem a
+S05_0050,S05,2,test,"Kamiya, kakiya,",kamiya kakiya
+S05_0036,S05,2,test,"Biasa ne, lasungi ceng hapeset, lalo adus",biasa ne lasungi ceng hapeset lalo adus
+S05_0071,S05,2,test,Desson nya aku saklam pakarobaca sing podo,desson nya aku saklam pakarobaca sing podo
+S13_0079,S13,2,test,Se suet huilanen yunifersal stutio.,se suet huilanen yunifersal stutio
+S05_0034,S05,2,test,"Nangin ugai si buk, persiapan mul bukuli ya.",nangin ugai si buk persiapan mul bukuli ya
+S13_0042,S13,2,test,Rolus,rolus
+S05_0010,S05,2,test,"Hauanel, huyadam, nenging kadang ahu kangenera meni jangarta.",hauanel huyadam nenging kadang ahu kangenera meni jangarta
+S13_0072,S13,2,test,Rose...,rose
+S11_0062,S11,2,test,"Nali ke awan, juaja nain, mana dar, wanas bitt, bangat.",nali ke awan juaja nain mana dar wanas bitt bangat
+S11_0004,S11,2,test,Saya kaya kudal di mazwa teknik informatika.,saya kaya kudal di mazwa teknik informatika
+S13_0033,S13,2,test,"Tros, atel yoti ca con to to land.",tros atel yoti ca con to to land
+S13_0047,S13,2,test,Opoje,opoje
+S13_0023,S13,2,test,"terus menganyo, rattan tu pengtelu seti no",terus menganyo rattan tu pengtelu seti no
+S05_0098,S05,2,test,Nedolan ng Jakarta,nedolan ng jakarta
+S11_0002,S11,2,test,Apulahirengbandung tanggal rumpulpapat tuni.,apulahirengbandung tanggal rumpulpapat tuni
+S13_0120,S13,2,test,"Tapi orangutenglah sesok, dilawai semesternaharap.",tapi orangutenglah sesok dilawai semesternaharap
+S11_0035,S11,2,test,"Sausemang, ngahan awan, kadang aku ralak sumuli.",sausemang ngahan awan kadang aku ralak sumuli
+S13_0020,S13,2,test,"Yopanjan anhel nana, homong kromo, ya tiyo.",yopanjan anhel nana homong kromo ya tiyo
+S13_0084,S13,2,test,Nara salai ngap? Nara salah ilin?,nara salai ngap nara salah ilin
+S11_0043,S11,2,test,"Sausahaan, mengang benginya, huban jur, nyapak ke awak ke dewek, ngomuli.",sausahaan mengang benginya huban jur nyapak ke awak ke dewek ngomuli
+S05_0020,S05,2,test,Rasa ni puas banget na misale so ala singang ngel ahira iso ketemu jo banin,rasa ni puas banget na misale so ala singang ngel ahira iso ketemu jo banin
+S13_0054,S13,2,test,kaya rang mato na awan yukatwai na nangang kaompo smato,kaya rang mato na awan yukatwai na nangang kaompo smato
+S11_0054,S11,2,test,"Suasaanana, isi sepi lan, hawanne uga isi adem.",suasaanana isi sepi lan hawanne uga isi adem
+S05_0081,S05,2,test,"Kita panik banget, ngantiono sing menangis.",kita panik banget ngantiono sing menangis
+S05_0026,S05,2,test,Manebel Belan Karakon Chokon Choku.,manebel belan karakon chokon choku
+S13_0045,S13,2,test,"Lho, kemabapun si se nyo nora marai satres",lho kemabapun si se nyo nora marai satres
+S13_0003,S13,2,test,se eso nofember umorku se di kor,se eso nofember umorku se di kor
+S05_0008,S05,2,test,"Wangye menekowarno, soko ngandingan di onno",wangye menekowarno soko ngandingan di onno
+S13_0006,S13,2,test,"bagi pindah, neng pandung, gukulia",bagi pindah neng pandung gukulia
+S13_0111,S13,2,test,"Uys, makan yuan, telung ulan, goker ca pra tak.",uys makan yuan telung ulan goker ca pra tak
+S05_0078,S05,2,test,Dedean simpeling ora isota lali kegi pasmeluhia keton.,dedean simpeling ora isota lali kegi pasmeluhia keton
+S05_0041,S05,2,test,"Kaliannya kulia, aku uge lagi magang tadi air software engineer.",kaliannya kulia aku uge lagi magang tadi air software engineer
+S05_0062,S05,2,test,"kenggau KM, WMKM, UTO system, SIMBEDU, urusan sabedino.",kenggau km wmkm uto system simbedu urusan sabedino
+S11_0064,S11,2,test,yang tentang cari jasin panas kuwi awake dewe banjur tuku asenul,yang tentang cari jasin panas kuwi awake dewe banjur tuku asenul
+S13_0080,S13,2,test,"Foto foto, yoh, yung mong nakko na ako si nengarong yoh",foto foto yoh yung mong nakko na ako si nengarong yoh
+S05_0019,S05,2,test,"Aku sendang melokompetitif programing garap garap soal, algoritma nganggosi plus plus",aku sendang melokompetitif programing garap garap soal algoritma nganggosi plus plus
+S05_0060,S05,2,test,"Nihila Informatika, Mergo Vivid SMA, Akupancan, Uyseneng, Karo Programming.",nihila informatika mergo vivid sma akupancan uyseneng karo programming
+S11_0041,S11,2,test,"Sausia Rampung Sinau, utawa ngarfu gaya sakubanjur mga nbingi.",sausia rampung sinau utawa ngarfu gaya sakubanjur mga nbingi
+S05_0076,S05,2,test,oynchoku sing baling cedakui wong er setiakawaan,oynchoku sing baling cedakui wong er setiakawaan
+S05_0083,S05,2,test,"Lancar, lancar lancara, laccin aja nura menangun juala CG, rosan nya bangga bangga.",lancar lancar lancara laccin aja nura menangun juala cg rosan nya bangga bangga
+S11_0025,S11,2,test,"Kanti numpak motor, aku bisa lwi, flexible na lika mankat, lan muli.",kanti numpak motor aku bisa lwi flexible na lika mankat lan muli
+S05_0065,S05,2,test,"Aku gus nang melu hai ketan alombe, tetahia alombee ainin komfes kar hai ketanaifes.",aku gus nang melu hai ketan alombe tetahia alombee ainin komfes kar hai ketanaifes
+S05_0016,S05,2,test,Kelamaan kuio kuui kadaeng seneng nundenunda kewean banjur ke susur,kelamaan kuio kuui kadaeng seneng nundenunda kewean banjur ke susur
+S05_0043,S05,2,test,"Kami kata, kata.",kami kata kata
+S05_0053,S05,2,test,"Elagui prei, a vu sing ber to ma ma si dituru sing suwe",elagui prei a vu sing ber to ma ma si dituru sing suwe
+S05_0001,S05,2,test,"Halo, jenengku farao, aku aslinya soko jangarta, luatep piatte, jangartas latan.",halo jenengku farao aku aslinya soko jangarta luatep piatte jangartas latan
+S05_0068,S05,2,test,"Saikiaku, gaya lagi magang, jadi sokerasa kayak kerjana yang indusi drenananan.",saikiaku gaya lagi magang jadi sokerasa kayak kerjana yang indusi drenananan
+S13_0011,S13,2,test,"Ibu, gua sale, klaten, ayak gua salis marang.",ibu gua sale klaten ayak gua salis marang
+S05_0066,S05,2,test,"Salianekui, aku melur gari saji kampus, sinawangator, lan, acarilun kredi.",salianekui aku melur gari saji kampus sinawangator lan acarilun kredi
+S11_0090,S11,2,test,"Saya kaya kukulia in Institu Technology Bandung, utawa ITB jude sandaking informatika.",saya kaya kukulia in institu technology bandung utawa itb jude sandaking informatika
+S05_0040,S05,2,test,Selasalane ta ang go gara up to guys na yang perk bus to neng kan tin karokan joko joko kuh,selasalane ta ang go gara up to guys na yang perk bus to neng kan tin karokan joko joko kuh
+S11_0057,S11,2,test,"Saoisen, Loh, Sanra, Sawa, KDW, Banjur, Gol, Sarapan, In, Matuhara, Sanjur.",saoisen loh sanra sawa kdw banjur gol sarapan in matuhara sanjur
+S11_0063,S11,2,test,"serangin, katoan pandanglan hawanik karasa baras.",serangin katoan pandanglan hawanik karasa baras
+S11_0032,S11,2,test,"dan mengenai kemahat, dan mengengatkan kemuhat.",dan mengenai kemahat dan mengengatkan kemuhat
+S05_0087,S05,2,test,Terus lawe onwam goreng tempeorreng dok baladu di hun karosomil kacang,terus lawe onwam goreng tempeorreng dok baladu di hun karosomil kacang
+S05_0042,S05,2,test,"Hiddi, Ono, Dino, Sing, Kudu, Bagibak, Tuh, Antarane, Waktukulia, Karoga, Gawian, Ghantor.",hiddi ono dino sing kudu bagibak tuh antarane waktukulia karoga gawian ghantor
+S05_0038,S05,2,test,"Jam bitu, otto jam walu aku budalukulia.",jam bitu otto jam walu aku budalukulia
+S11_0077,S11,2,test,"Saviset sedi nama putolan, mestihwae awake dewek, vis klasa luw.",saviset sedi nama putolan mestihwae awake dewek vis klasa luw
+S13_0008,S13,2,test,Ako ndue a tisi chi. Lala nang. Chitang ngay pop.,ako ndue a tisi chi lala nang chitang ngay pop
+S11_0039,S11,2,test,"iyan sinau, in ka fe suasaanye beda lan aku luih gampang tetemalek.",iyan sinau in ka fe suasaanye beda lan aku luih gampang tetemalek
+S11_0050,S11,2,test,Saya hikaya ku arab tretah babagan pengalaman liburan ku barengacakacaku menyang pengandaraanu.,saya hikaya ku arab tretah babagan pengalaman liburan ku barengacakacaku menyang pengandaraanu
+S11_0067,S11,2,test,Savi sekui awake deweb bali nga sos de la ingfilan.,savi sekui awake deweb bali nga sos de la ingfilan
+S11_0070,S11,2,test,"Lengi te, wibit malih warna lan suasana ne, dadi luih iem.",lengi te wibit malih warna lan suasana ne dadi luih iem
+S13_0069,S13,2,test,"Melion, patong Melion.",melion patong melion
+S11_0026,S11,2,test,"Nangin, perjalanan, gumaantung karokatahanandalan.",nangin perjalanan gumaantung karokatahanandalan
+S11_0033,S11,2,test,"Aku karap mengan inganya si Anahing dari kelepnyawang, sedah kampusidebi.",aku karap mengan inganya si anahing dari kelepnyawang sedah kampusidebi
+S11_0085,S11,2,test,Asuka sadurungen bali awake dewe mengacifut di sik ing manaran.,asuka sadurungen bali awake dewe mengacifut di sik ing manaran
+S13_0085,S13,2,test,...pros... ...apetra... ...tailing guisee.,pros apetra tailing guisee
+S05_0092,S05,2,test,Pahananan sing orata senengheki parerasa nepai banget orakuat,pahananan sing orata senengheki parerasa nepai banget orakuat
+S05_0082,S05,2,test,"Akhirai, 10 menetza durungnya deadline, aurore ketemu jebule, mong salah si ji baris.",akhirai 10 menetza durungnya deadline aurore ketemu jebule mong salah si ji baris
+S13_0071,S13,2,test,"Da, bei seng mo, seng ma kumong akuro ipu u. Dean neokha.",da bei seng mo seng ma kumong akuro ipu u dean neokha
+S13_0101,S13,2,test,"Kaya aku keteka, ada sama aku ni nglatan.",kaya aku keteka ada sama aku ni nglatan
+S05_0063,S05,2,test,"talianekui, prospeker jannya, ugapit, jadi wangtoukui, ya 7,",talianekui prospeker jannya ugapit jadi wangtoukui ya 7
+S11_0060,S11,2,test,Nali kawis takat filan filat awake dewe nga sok lan mubulbarang,nali kawis takat filan filat awake dewe nga sok lan mubulbarang
+S05_0029,S05,2,test,"Nelama, laman, dolanaan game, soya soya, penasaran cara naeng gawee game, kui di gawe",nelama laman dolanaan game soya soya penasaran cara naeng gawee game kui di gawe
+S11_0042,S11,2,test,kada ang aku mangahan barangkaca agumantung karo ka hanan lan jatual kurinas kuwi.,kada ang aku mangahan barangkaca agumantung karo ka hanan lan jatual kurinas kuwi
+S13_0109,S13,2,test,"Yoh, cepu ka ngini ki yang el. Nana nang el. Sana, kita iyo. Sala, surusan kita waal.",yoh cepu ka ngini ki yang el nana nang el sana kita iyo sala surusan kita waal
+S11_0019,S11,2,test,Nangin iyan kuliahaira ra da awan aku biasa biisati hing tangi luisan lay.,nangin iyan kuliahaira ra da awan aku biasa biisati hing tangi luisan lay
+S05_0023,S05,2,test,"nai bosan garalaptop, aku send nang nonton film, utolamain game, barang kancakon caku.",nai bosan garalaptop aku send nang nonton film utolamain game barang kancakon caku
+S11_0005,S11,2,test,"Sabeninna, aku sinau macam perkara babangan teknologi lan komputer.",sabeninna aku sinau macam perkara babangan teknologi lan komputer
+S11_0028,S11,2,test,"Sausia, tekan, kampus, ahubain, jurum melu, huliah manojat wali nakowi.",sausia tekan kampus ahubain jurum melu huliah manojat wali nakowi
+S13_0087,S13,2,test,"...paiye, se chili, pakat, se di, se, na gini diki diki kendo hudusian.",paiye se chili pakat se di se na gini diki diki kendo hudusian
+S11_0040,S11,2,test,Salia nekui aku bisa sinau barang acangancam nalika ngarap tuh ke sekulia.,salia nekui aku bisa sinau barang acangancam nalika ngarap tuh ke sekulia
+S05_0031,S05,2,test,Nelolimpiade komputer lang soko konjaku ono sing yakin pengen kulia ning informatikat.,nelolimpiade komputer lang soko konjaku ono sing yakin pengen kulia ning informatikat
+S13_0039,S13,2,test,"Laki mumut mumutih garaptae a, skripsi.",laki mumut mumutih garaptae a skripsi
+S11_0018,S11,2,test,"Nanna, kulia Esok, aku budutangin lui Esok sebaik. Ya, bisa siap siap, planora terhat.",nanna kulia esok aku budutangin lui esok sebaik ya bisa siap siap planora terhat
+S13_0118,S13,2,test,Ketok eh rapaka jibuk makang se kan dismester walu,ketok eh rapaka jibuk makang se kan dismester walu
+S11_0001,S11,2,test,"Halu, jenong kus tefah medisantok, nangin biasa ney aku di parang ni tefahan.",halu jenong kus tefah medisantok nangin biasa ney aku di parang ni tefahan
+S13_0121,S13,2,test,Nek ratu kini guma kang yuma kag nae oraiyo wiss. Monu.,nek ratu kini guma kang yuma kag nae oraiyo wiss monu
+S05_0094,S05,2,test,"Ui, aku yura de orasan ng banganan singkepadi san. Saale watangku gampang loro.",ui aku yura de orasan ng banganan singkepadi san saale watangku gampang loro
+S05_0037,S05,2,test,"Terus arapan, singe mampang, kadang roti, kadangan tukus segon yang marun cadak kosku.",terus arapan singe mampang kadang roti kadangan tukus segon yang marun cadak kosku
+S13_0015,S13,2,test,"Tapi aku tulanan kan di kras, bindi no.",tapi aku tulanan kan di kras bindi no
+S11_0046,S11,2,test,Nanging hiyen kabehwis rampo ako lubih milisantai lan nyap pake awakeh dewe kangguturu.,nanging hiyen kabehwis rampo ako lubih milisantai lan nyap pake awakeh dewe kangguturu
+S11_0071,S11,2,test,"Awake Dewey banjurim motosake, kangwonumapalan motermotorin sakitar pantai.",awake dewey banjurim motosake kangwonumapalan motermotorin sakitar pantai
+S13_0100,S13,2,test,"Yomong, Yom, Yoh, Wisei Singh Palin, Dailing.",yomong yom yoh wisei singh palin dailing
+S11_0091,S11,2,test,sadurungaim lebu jurosani ki aku durung tausi naw kodding,sadurungaim lebu jurosani ki aku durung tausi naw kodding
+S13_0067,S13,2,test,"pading pandara ku yoo link hotel, laran set, terus panjut",pading pandara ku yoo link hotel laran set terus panjut
+S11_0095,S11,2,test,Sarajan mang kono aku nyoba terusi nulan rampung ake tang joku,sarajan mang kono aku nyoba terusi nulan rampung ake tang joku
+S11_0065,S11,2,test,Miturutku ngombs jendol nali ke awan panas kuipancen pas banget.,miturutku ngombs jendol nali ke awan panas kuipancen pas banget
+S05_0013,S05,2,test,"Aku, huangyi penasaran, seneng ulik barang anjar, utamannya, sing ono hubungannya kar komputer.",aku huangyi penasaran seneng ulik barang anjar utamannya sing ono hubungannya kar komputer
+S13_0068,S13,2,test,"Mera salah, eh, lenki. Mera kli ruki neng.",mera salah eh lenki mera kli ruki neng
+S11_0045,S11,2,test,"iyan isi anatuga singkududiramunga ke, aku bisa ngerusake tugas heribut",iyan isi anatuga singkududiramunga ke aku bisa ngerusake tugas heribut
+S11_0072,S11,2,test,Nani kanumpak kapa laku bisa neler bemanangat segada sakat sedat.,nani kanumpak kapa laku bisa neler bemanangat segada sakat sedat
+S13_0017,S13,2,test,"jadi yo SD, SMB, SMA, koraging si cheat rules",jadi yo sd smb sma koraging si cheat rules
+S13_0021,S13,2,test,Ya tu chi tu. Ghe. Sampon. Kakengkulah. Matur.,ya tu chi tu ghe sampon kakengkulah matur
+S11_0098,S11,2,test,"Aku bakal terus ngumpai akis, kaya kabe bisa rampong kanti bechi lan aku bisa lulus akai db.",aku bakal terus ngumpai akis kaya kabe bisa rampong kanti bechi lan aku bisa lulus akai db
+S05_0055,S05,2,test,"Nepreine du, wau, aku mulin yang jakarta ketemu keluarga. Nengomah aku seneng banget masakan ebu.",nepreine du wau aku mulin yang jakarta ketemu keluarga nengomah aku seneng banget masakan ebu
+S11_0023,S11,2,test,"Savi sekui, aku banjurni apakim motor, hanggobudal menyangambus.",savi sekui aku banjurni apakim motor hanggobudal menyangambus
+S05_0080,S05,2,test,"Smeh, deh lang, tibet i bako den ero nabai aplikasi ku, roisumad ku.",smeh deh lang tibet i bako den ero nabai aplikasi ku roisumad ku
+S11_0092,S11,2,test,"Da di nali kawibitan kulia, ake perkara anjar budutta sinoni.",da di nali kawibitan kulia ake perkara anjar budutta sinoni
+S05_0079,S05,2,test,"Pak Tokui, aku karatimku, kuduga bi aplikasi sarampu nya mau sahjurone sedino bengi sebangi.",pak tokui aku karatimku kuduga bi aplikasi sarampu nya mau sahjurone sedino bengi sebangi
+S13_0091,S13,2,test,"Skopaligi, kutugang numpak prausa, meronone, yomong setengacem tok.",skopaligi kutugang numpak prausa meronone yomong setengacem tok
+S13_0019,S13,2,test,Aku paling sanginit mapel gif bas SMP Ro SM Aki poso cobo barku pidu,aku paling sanginit mapel gif bas smp ro sm aki poso cobo barku pidu
+S11_0031,S11,2,test,iyan anamatresing durum tak pami besannya aku nyoba sinau mane sabisekulia,iyan anamatresing durum tak pami besannya aku nyoba sinau mane sabisekulia
+S11_0058,S11,2,test,"wakedewe, mengandisi supaya orak keluan nalika rusakhe perjalanan.",wakedewe mengandisi supaya orak keluan nalika rusakhe perjalanan
+S13_0114,S13,2,test,"Vanguanguongi, krabia, vanguungi, vongchoa, kapetulan, nakri uramutin, kagayonu.",vanguanguongi krabia vanguungi vongchoa kapetulan nakri uramutin kagayonu
+S13_0070,S13,2,test,"Maku, berhormonem lahaku, sekou hoteli soale, tra",maku berhormonem lahaku sekou hoteli soale tra
+S11_0011,S11,2,test,Kadang aku gana seneng nyobak ke feanya sing durung tau tak ni sadurungin.,kadang aku gana seneng nyobak ke feanya sing durung tau tak ni sadurungin
+S11_0012,S11,2,test,"Minturutku banung lueni, panggonan narik sing bisa di explorasi.",minturutku banung lueni panggonan narik sing bisa di explorasi
+S11_0087,S11,2,test,"Saue Cere, Rambo Manghan, Awake, Dewe, Banjur, Nyapakke, Barang Baranglain, Uwiti Perjalanaran Bali.",saue cere rambo manghan awake dewe banjur nyapakke barang baranglain uwiti perjalanaran bali
+S13_0024,S13,2,test,"Esok, tekan sorry biasa nena engaampus, na niat.",esok tekan sorry biasa nena engaampus na niat
+S13_0038,S13,2,test,"Eeeh, karena... Saya kis, Master Pit tuh, yo.",eeeh karena saya kis master pit tuh yo
+S13_0116,S13,2,test,...and then you will be able to see the other side of the map.,and then you will be able to see the other side of the map
+S05_0054,S05,2,test,"Malas Malasanik kasur, terus naiwester gup, aku nonton film, otoha series, kedeng main game.",malas malasanik kasur terus naiwester gup aku nonton film otoha series kedeng main game
+S11_0030,S11,2,test,"Kadang, anak matri singampang di pami nangin anak ugasing butoki waktur luiswe",kadang anak matri singampang di pami nangin anak ugasing butoki waktur luiswe
+S05_0070,S05,2,test,"Mwano Singh Pinter banget, nangin dublog. Mwana Singh Goyan terus, Mwona Singh Serios banget, negara tugas.",mwano singh pinter banget nangin dublog mwana singh goyan terus mwona singh serios banget negara tugas
+S13_0040,S13,2,test,"yor, oratu ru, oramangan, orangobi, oramatukos",yor oratu ru oramangan orangobi oramatukos
+S11_0075,S11,2,test,Sabi se muter muter kangokapal awake dewe bali menyang pingir pantain alikas gede enging yui yit surub,sabi se muter muter kangokapal awake dewe bali menyang pingir pantain alikas gede enging yui yit surub
+S11_0074,S11,2,test,Awake dewe seneng amarga bisa ninda khaki kegiatat singbeda orang mong dolan ingpingir mandai.,awake dewe seneng amarga bisa ninda khaki kegiatat singbeda orang mong dolan ingpingir mandai
+S05_0084,S05,2,test,Soko kono aku sinau ian kerja barangki penting lan ora kono lepangun yara,soko kono aku sinau ian kerja barangki penting lan ora kono lepangun yara
+S13_0044,S13,2,test,hmmmm... oh yeah... aku nak isel no waktu tak sambat sambat ke manrock vlog,hmmmm oh yeah aku nak isel no waktu tak sambat sambat ke manrock vlog
+S11_0034,S11,2,test,"Panggunan kuidadi salah siji pilihan kagumangan alikah, aku lagi anak yang kampus.",panggunan kuidadi salah siji pilihan kagumangan alikah aku lagi anak yang kampus
+S05_0073,S05,2,test,"...tun, itu tersebut, di sini, di beri beri, di peri, beri di perihat, di belakang, di atas, di kata, di kerja, di kembali, di temen, di tepah, di sehap, di otak, di to, di",tun itu tersebut di sini di beri beri di peri beri di perihat di belakang di atas di kata di kerja di kembali di temen di tepah di sehap di otak di to di
+S05_0035,S05,2,test,"Saben dino, aku tangi, kirakiroh jam namesu.",saben dino aku tangi kirakiroh jam namesu
+S11_0061,S11,2,test,"Rasaanay senang bisa liburan baranglancakancak, amarga sabininan, Rasaane sibu karokulia melantugas.",rasaanay senang bisa liburan baranglancakancak amarga sabininan rasaane sibu karokulia melantugas
+S11_0097,S11,2,test,kudu kramu alke tu gas ahir lan sawe tarah tu gas liane sing isa isi anna.,kudu kramu alke tu gas ahir lan sawe tarah tu gas liane sing isa isi anna
+S05_0090,S05,2,test,Ayo seneng bergopanganaki ngelengakku karo ja karta sabin mulih Sing pertama tagulai kimi si nasi udu,ayo seneng bergopanganaki ngelengakku karo ja karta sabin mulih sing pertama tagulai kimi si nasi udu
+S11_0076,S11,2,test,"Sawhisair, nampung dolan impanta i awake dewe banjur mangan pizza sing chukup misur impanaran.",sawhisair nampung dolan impanta i awake dewe banjur mangan pizza sing chukup misur impanaran
+S11_0059,S11,2,test,"Sa Wise Sarapana, Kancakansaku, Banjur, Rusaki, Perjalanan, Menyangfilahing, Mengandaran.",sa wise sarapana kancakansaku banjur rusaki perjalanan menyangfilahing mengandaran
+S13_0081,S13,2,test,Farna bannaz tati yoh ora sui lahning Universal Studio ne Fargui,farna bannaz tati yoh ora sui lahning universal studio ne fargui
+S11_0010,S11,2,test,"Inkana, aku, sengobrol, ngombe kopi, utawa, omena liane, lan ngasosaka, fagiatan sabinina.",inkana aku sengobrol ngombe kopi utawa omena liane lan ngasosaka fagiatan sabinina
+S11_0081,S11,2,test,"Awake dewe isi nienta taki, luhtu barang invila, kanding obrol, guyon, lang senang senang.",awake dewe isi nienta taki luhtu barang invila kanding obrol guyon lang senang senang
+S05_0101,S05,2,test,"Saalia nekui, Gudby nober, so te betawi. Kuahnya, kago santem, karo susu.",saalia nekui gudby nober so te betawi kuahnya kago santem karo susu
+S11_0073,S11,2,test,"pengalaman kuida disalasi, siji, bagian, sing, paling jenang ake, sakah perjalanan iki.",pengalaman kuida disalasi siji bagian sing paling jenang ake sakah perjalanan iki
+S05_0056,S05,2,test,"Nongkong, Karekonco, SMA, Seng, Kaffee, Cafe, Jaxo, Mlaqun, Mool.",nongkong karekonco sma seng kaffee cafe jaxo mlaqun mool
+S13_0090,S13,2,test,"Aku nang beri nang. Aku rai ling jemengen usah, penita, bonusah dua. Pohomian aku nang",aku nang beri nang aku rai ling jemengen usah penita bonusah dua pohomian aku nang
+S11_0068,S11,2,test,Nali Kasorea wakid ewe banjur ming pantaiman eh. Kangun dela ksanset utawa serenging yesurub.,nali kasorea wakid ewe banjur ming pantaiman eh kangun dela ksanset utawa serenging yesurub
+S05_0061,S05,2,test,...danang na isoga wae barang sing migunani kago wonga ke? ...jontoh he! ...applicasi,danang na isoga wae barang sing migunani kago wonga ke jontoh he applicasi
+S13_0049,S13,2,test,eh paling oh aku paling seneng nak dulan gue di karokenan karoke nan ng jokbo oh ii mengi,eh paling oh aku paling seneng nak dulan gue di karokenan karoke nan ng jokbo oh ii mengi
+S05_0097,S05,2,test,Nelagi nang pahunan rasmi o to mangan barang ng sing durung kanal a ang ang ngosidogar po bila sopan wai,nelagi nang pahunan rasmi o to mangan barang ng sing durung kanal a ang ang ngosidogar po bila sopan wai
+S05_0096,S05,2,test,"Nanginang, tanganan yalan dua kuah, ko yaraud soto, toba aso, yarajala ku sendo.",nanginang tanganan yalan dua kuah ko yaraud soto toba aso yarajala ku sendo
+S13_0053,S13,2,test,"Kapi, siangnya nang mae hmatu awanawan kitsan. Bwana si rau mum. Mang tangan tangan ni, mari ko song.",kapi siangnya nang mae hmatu awanawan kitsan bwana si rau mum mang tangan tangan ni mari ko song
+S11_0022,S11,2,test,"Ako kumari kisa mana apa kabeh? Wisia, kaya tahapedom pet, lan barang liane sing ni butu. Ha kere.",ako kumari kisa mana apa kabeh wisia kaya tahapedom pet lan barang liane sing ni butu ha kere
+S11_0082,S11,2,test,"Ana ake perkara sing di debbu, vivit sakapakalaman na lika dolan nganti serita serita laya ni.",ana ake perkara sing di debbu vivit sakapakalaman na lika dolan nganti serita serita laya ni
+S13_0055,S13,2,test,"Kurokuro, Pakutla, Gui, Marai, Saperpar Nastotatio. Malasmetu, naamanawan.",kurokuro pakutla gui marai saperpar nastotatio malasmetu naamanawan
+S11_0016,S11,2,test,Saikki ako ar cerita babagan kegiatan ku sabininah otamanin alikanan ajatual kulia ingampus.,saikki ako ar cerita babagan kegiatan ku sabininah otamanin alikanan ajatual kulia ingampus
+S13_0099,S13,2,test,"Terus, dia ngui, dia tahan, dia dung, dia gila, dia minggit, dia kaya, dia jahat, dia atas, dia aja, dia anjata, dia asa, dia, dia",terus dia ngui dia tahan dia dung dia gila dia minggit dia kaya dia jahat dia atas dia aja dia anjata dia asa dia dia
+S13_0102,S13,2,test,"Tekka, steh, sembenes, wasta, neng e sem anil neng mdkri, sem anakri si chi, seman sa.",tekka steh sembenes wasta neng e sem anil neng mdkri sem anakri si chi seman sa
+S05_0058,S05,2,test,"Kuala kuala nanginstituteknologi bandung, jelisanteknik informatika, aku meli tebiya merugajary kompus teknik simpaling api nangindunisher.",kuala kuala nanginstituteknologi bandung jelisanteknik informatika aku meli tebiya merugajary kompus teknik simpaling api nangindunisher
+S05_0057,S05,2,test,"Nelagim semangat, aku garap pria projekt pribadi, ko yang gawe abdikasi cili cilian, menggaguh aku senang senangkwae.",nelagim semangat aku garap pria projekt pribadi ko yang gawe abdikasi cili cilian menggaguh aku senang senangkwae
+S13_0077,S13,2,test,"kui, apa it sih kui kaya ko iso ngun mga nga nha koi iso nga kaya nga",kui apa it sih kui kaya ko iso ngun mga nga nha koi iso nga kaya nga
+S11_0007,S11,2,test,"Nek, omong bawa gain hovi ku aku seneng melaku melaku beni ku tak bandung lan, laja khafiqa fea niar.",nek omong bawa gain hovi ku aku seneng melaku melaku beni ku tak bandung lan laja khafiqa fea niar
+S05_0091,S05,2,test,"Salianakui, aku yoo seneng miayam, sualemurah gampang ditemokkik. Kelan, cocok, dipangan keapan wai.",salianakui aku yoo seneng miayam sualemurah gampang ditemokkik kelan cocok dipangan keapan wai
+S13_0026,S13,2,test,terus bengben sapen bengi. Masthi nalpon ipu.,terus bengben sapen bengi masthi nalpon ipu
+S05_0093,S05,2,test,"Biyani buku sereng masak tumis pari, jarai api kago sehatan, nah ni ako mesti munjupo, se te lalu tak singri ke.",biyani buku sereng masak tumis pari jarai api kago sehatan nah ni ako mesti munjupo se te lalu tak singri ke
+S11_0086,S11,2,test,Mangan panganan lawut nalika liburan inder pantai da di pangalaman sing nangaki,mangan panganan lawut nalika liburan inder pantai da di pangalaman sing nangaki
+S11_0020,S11,2,test,"Da diwak tu tangi taruhku, ku orang mes tip pada sabin dina, amarga ku mantung karo jatok lia.",da diwak tu tangi taruhku ku orang mes tip pada sabin dina amarga ku mantung karo jatok lia
+S11_0088,S11,2,test,Miturut goliburan menyapengandaran iki da dipengalama singnya nengaki lan orak yampang dilak lekaki,miturut goliburan menyapengandaran iki da dipengalama singnya nengaki lan orak yampang dilak lekaki
+S13_0094,S13,2,test,ko ia penyu tu sopone yo o man hewan hewan sang lang propagal pantai no no lah penyu rus onno,ko ia penyu tu sopone yo o man hewan hewan sang lang propagal pantai no no lah penyu rus onno
+S11_0083,S11,2,test,"Mithurutku, waktu kayaangnya na iki penting, amarga wisanggawe hubungan karokancakancadadi lui.",mithurutku waktu kayaangnya na iki penting amarga wisanggawe hubungan karokancakancadadi lui
+S13_0027,S13,2,test,iya mung gugapar kaparan oe kaparin enkin ni sehat. terus kapar enkin kono sehat pora.,iya mung gugapar kaparan oe kaparin enkin ni sehat terus kapar enkin kono sehat pora
+S11_0038,S11,2,test,Aku lwi senang sinau ing kaffe tinimbang ing oma. Amargayan sinau eng oma aku kar mgaantuk.,aku lwi senang sinau ing kaffe tinimbang ing oma amargayan sinau eng oma aku kar mgaantuk
+S11_0021,S11,2,test,"Sausiaitang itu ru, aku biasa nih langsung adus selan nyapak ke barang-barang singar di gawam menyangapu",sausiaitang itu ru aku biasa nih langsung adus selan nyapak ke barang barang singar di gawam menyangapu
+S13_0089,S13,2,test,"Uki, ah, carlimo gerti, papai tu aku, ah tiku garo, bahuti, bahutri.",uki ah carlimo gerti papai tu aku ah tiku garo bahuti bahutri
+S13_0028,S13,2,test,1 minutur,1 minutur
+S13_0110,S13,2,test,Y'all can enjoy this master with the master of the master.,y'all can enjoy this master with the master of the master
+S11_0049,S11,2,test,dan atasanajan rotinitasku aton sederhana sabinina bisa berbeda gumantung karoja tol kuliya lantugasin kudu da kududakkarab.,dan atasanajan rotinitasku aton sederhana sabinina bisa berbeda gumantung karoja tol kuliya lantugasin kudu da kududakkarab
+S13_0083,S13,2,test,"Nasi Haidnam, Ros, Karu Bangan, Nasi Bebe Pagak.",nasi haidnam ros karu bangan nasi bebe pagak
+S13_0059,S13,2,test,pokomen oh kait babakku tijak konzo konzo kan tore lipuh daning singapu,pokomen oh kait babakku tijak konzo konzo kan tore lipuh daning singapu
+S11_0013,S11,2,test,"Saben Cafe, Uga Nguyenis, Wazana, Lanceri, Astevedewe, Mulakaku, Orakbo Senyian, Kudu, Yobapang, Wana Nanyar.",saben cafe uga nguyenis wazana lanceri astevedewe mulakaku orakbo senyian kudu yobapang wana nanyar
+S11_0056,S11,2,test,"Sarajan Kuru, tangi asuk aku rumah kesasenang amarga bisa ninda khaki kegiatan kuwi barangkancang caku.",sarajan kuru tangi asuk aku rumah kesasenang amarga bisa ninda khaki kegiatan kuwi barangkancang caku
+S13_0093,S13,2,test,"nangpularnikit,",nangpularnikit
+S13_0063,S13,2,test,Padarane cangi airport kui wah mantepenan manteptenan kui api piyagat ke dipagat,padarane cangi airport kui wah mantepenan manteptenan kui api piyagat ke dipagat
+S11_0027,S11,2,test,"i nalana rame, aku kudu ni apake waktu waktu lui akes supaya oradlat belay bukala as.",i nalana rame aku kudu ni apake waktu waktu lui akes supaya oradlat belay bukala as
+S05_0064,S05,2,test,"Sajiro ne kulia, ako ako ang goa era project. We with soko, goa wai aplikasi anbroid, system payroll, system informasi kang goa run copy nganti chatbot ng goa i.",sajiro ne kulia ako ako ang goa era project we with soko goa wai aplikasi anbroid system payroll system informasi kang goa run copy nganti chatbot ng goa i
+S11_0053,S11,2,test,"Ralika Isi, Esukbang, Lat, Akulan Kancakacapu, Menyang Pantai Kangbondelok, Susan Reyes, Utawa, Stringing, G, Munggah.",ralika isi esukbang lat akulan kancakacapu menyang pantai kangbondelok susan reyes utawa stringing g munggah
+S11_0003,S11,2,test,"Saiki aku gama ngon i, Bandunglan kuliah i ng institute teknologi Bandung, utawa singlui di kenal kantin janang itaepi.",saiki aku gama ngon i bandunglan kuliah i ng institute teknologi bandung utawa singlui di kenal kantin janang itaepi
+S11_0044,S11,2,test,"Halikau, whisk takan, omah, whiskane aku ngasos adalah sa whisk ninda kaki, oman, cem, cems, kagiatan sadinamuput.",halikau whisk takan omah whiskane aku ngasos adalah sa whisk ninda kaki oman cem cems kagiatan sadinamuput
+S05_0104,S05,2,test,Nekin,nekin
+S11_0009,S11,2,test,Esanenenenet lagi 2 wethuluang utawa ora akih tugas kulia aku seneng dolan menyang kafe barangkancakancah.,esanenenenet lagi 2 wethuluang utawa ora akih tugas kulia aku seneng dolan menyang kafe barangkancakancah
+S13_0119,S13,2,test,"karena, jangan ternan mengnyosalm proko salin marayutak putrug pomenin eh yo, gay alunetenaan, gay iscribsinetena, kan yo",karena jangan ternan mengnyosalm proko salin marayutak putrug pomenin eh yo gay alunetenaan gay iscribsinetena kan yo
+S13_0105,S13,2,test,Tros. Pasulos SMA. Delay like to 1.sampy. Poochituhan alhamdulillah.,tros pasulos sma delay like to 1 sampy poochituhan alhamdulillah
+S11_0052,S11,2,test,Awa ke dewe nginap ing fila ing daera pengandaran na ingi sadurungi menyang fila. Awa kedewe mampir di si k menyang batukarah.,awa ke dewe nginap ing fila ing daera pengandaran na ingi sadurungi menyang fila awa kedewe mampir di si k menyang batukarah
+S11_0066,S11,2,test,"Rasane seger lan bisa membantu, ni lang kira sa panas sauiset lelungan lan nindaka. Kaki ke gagiatan viwe tasu.",rasane seger lan bisa membantu ni lang kira sa panas sauiset lelungan lan nindaka kaki ke gagiatan viwe tasu
+S11_0014,S11,2,test,Kanggua ku melakum lakulan jelajha kaffe orang mung kanggung senang senang nangin muga dadi cara kanggua ngasosaka rutinitas kulia.,kanggua ku melakum lakulan jelajha kaffe orang mung kanggung senang senang nangin muga dadi cara kanggua ngasosaka rutinitas kulia
+S11_0037,S11,2,test,"Inkana awake deweb, bisa lumubarang, bukak laptop, ngegarap tugas, utawang rembong matrikolia singdurung di Pahami.",inkana awake deweb bisa lumubarang bukak laptop ngegarap tugas utawang rembong matrikolia singdurung di pahami
+S13_0086,S13,2,test,"Lipudan liana sen paling tak eling hui pas aku cik. Cili, cik, nara salah kelas, limo esti, roman, adi hui se.",lipudan liana sen paling tak eling hui pas aku cik cili cik nara salah kelas limo esti roman adi hui se
+S13_0115,S13,2,test,"Tros, yo, temenemun maka, yo. Toapi an, karai awanningonu, toapi aan.",tros yo temenemun maka yo toapi an karai awanningonu toapi aan
+S13_0041,S13,2,test,I always call you... What? I always say that I'm a rapist. I'm not a rap singer.,i always call you what i always say that i'm a rapist i'm not a rap singer
+S13_0056,S13,2,test,"i na li burang, sang paleng, carrak, mei tahun 25.",i na li burang sang paleng carrak mei tahun 25
+S05_0103,S05,2,test,Kardang ke iso nambah ke koio telor da daar orangonono sing nambahi dittopra ekip maginianna,kardang ke iso nambah ke koio telor da daar orangonono sing nambahi dittopra ekip maginianna
+S11_0099,S11,2,test,"Miturutku, pengalaman kuwi ing tegini fronatika ada di pengalamaan, sing penting, amarga aku, sinau, akke perkara anjar, lan, nga depima, cem, cemen, ceman, caman.",miturutku pengalaman kuwi ing tegini fronatika ada di pengalamaan sing penting amarga aku sinau akke perkara anjar lan nga depima cem cemen ceman caman
+S13_0009,S13,2,test,Um... Umure... Um... Rola Saun Saikiesem Bekela Si Chi,um umure um rola saun saikiesem bekela si chi
+S11_0047,S11,2,test,pun kasanan nih aku bajur turu supaya bisa ngasolan dek 2 tan agamannya kango ninda kaki kegiatan yang dinas habancure,pun kasanan nih aku bajur turu supaya bisa ngasolan dek 2 tan agamannya kango ninda kaki kegiatan yang dinas habancure
+S13_0112,S13,2,test,"Maka ni yon ingain ni, pethahpnan na nang pandongi. Da terpotho nga kos nang nang luar pandong nga nama irakat.",maka ni yon ingain ni pethahpnan na nang pandongi da terpotho nga kos nang nang luar pandong nga nama irakat
+S13_0097,S13,2,test,"...pros soreme, mangansifut, nah, witsan enaktenan. Gwi sifut, sifute, soker, fresh.",pros soreme mangansifut nah witsan enaktenan gwi sifut sifute soker fresh
+S13_0022,S13,2,test,Beni no aku tangi turu. Sa tangi ne. Neonokalasya tangi exo. Me arau noya tangin ne awan.,beni no aku tangi turu sa tangi ne neonokalasya tangi exo me arau noya tangin ne awan
+S11_0024,S11,2,test,"Bisa ni, aku menyang kampus, dumpak motor amargal hui, gampang anggol, le lungan sakau ma menyangan ni tebe.",bisa ni aku menyang kampus dumpak motor amargal hui gampang anggol le lungan sakau ma menyangan ni tebe
+S05_0095,S05,2,test,"Nigo mantung bahanan eh, ne mangan sego karolau kojo percel leleo toa ayam goreng aku lu esan ngang go tangan, sa alir asana luemini mat ploy mantuk.",nigo mantung bahanan eh ne mangan sego karolau kojo percel leleo toa ayam goreng aku lu esan ngang go tangan sa alir asana luemini mat ploy mantuk
+S13_0046,S13,2,test,"Ne, setres yo. Yo, setre, setpio. Ne, main kimkan yo. Gure, haje, go. Khlaran, set. Big irani.",ne setres yo yo setre setpio ne main kimkan yo gure haje go khlaran set big irani
+S13_0031,S13,2,test,"Saoai-awaiya, nagnit niat. Thu lian, Thuwe, Mingu, Nang... Nang Maul. Mangkong, Filum. Yorou cha chan chan cha chana.",saoai awaiya nagnit niat thu lian thuwe mingu nang nang maul mangkong filum yorou cha chan chan cha chana
+S13_0108,S13,2,test,"Menease, rameutang me hane ng gikuliay, sa penting, sa meteng luluus, sa beteng ketom paoay.",menease rameutang me hane ng gikuliay sa penting sa meteng luluus sa beteng ketom paoay
+S11_0078,S11,2,test,Mangan barengan cangaja da di luih nyan ang ake amarga awake dewebisa cerita bebangan kaugiatan sing with dhittin nakakesadinah huih.,mangan barengan cangaja da di luih nyan ang ake amarga awake dewebisa cerita bebangan kaugiatan sing with dhittin nakakesadinah huih
+S13_0082,S13,2,test,"M-m-m... ...neng... ...goyo... ...kantengarrewaal gano, tati... ...lue... ...murahla... ...chatuwe...",m m m neng goyo kantengarrewaal gano tati lue murahla chatuwe
+S11_0008,S11,2,test,Aku senang gue leki pangwonan sing du rum tau tak te kani. Udamannya kafes sing du eni sesewasananyaman lan desain sing nari.,aku senang gue leki pangwonan sing du rum tau tak te kani udamannya kafes sing du eni sesewasananyaman lan desain sing nari
+S11_0015,S11,2,test,Mula iyan ane na wektu luang aku biasa ning gunak kaki wek tu kasebutkang ku dolan lan nama kaki pangguanan anjaraing bando.,mula iyan ane na wektu luang aku biasa ning gunak kaki wek tu kasebutkang ku dolan lan nama kaki pangguanan anjaraing bando
+S11_0006,S11,2,test,"Min turututku, hulia, hui cukup menarik amarga, ku bisa untuk kauruhlan pengalaman anjar. Senajan kadang, arna tuh gasing cukup ang el.",min turututku hulia hui cukup menarik amarga ku bisa untuk kauruhlan pengalaman anjar senajan kadang arna tuh gasing cukup ang el
+S05_0100,S05,2,test,"Ureni taburi serunding, karo bawa ng ureni, rasade guri, lanoangi. Biasane gampang ditomoke pas, ano acaroko jo, ah, jangartafair, puto neng monas.",ureni taburi serunding karo bawa ng ureni rasade guri lanoangi biasane gampang ditomoke pas ano acaroko jo ah jangartafair puto neng monas
+S13_0052,S13,2,test,"Mekan, aku sedi laku, mengat mengat, aku danganutan, koplo, horet, macam-macemah.",mekan aku sedi laku mengat mengat aku danganutan koplo horet macam macemah
+S13_0103,S13,2,test,"Yooo, yo kacilit, han ti, sa kyo, mose kan ti sma, yo renggingi selalu di cilurutelu lah, foment top tik ha.",yooo yo kacilit han ti sa kyo mose kan ti sma yo renggingi selalu di cilurutelu lah foment top tik ha
+S11_0029,S11,2,test,"Nali ke kulia, aku menggeru go kakem penyarasan sakadosen yata matri sing penting lan nyoba mengerti ne apas sing lagi di si naoni.",nali ke kulia aku menggeru go kakem penyarasan sakadosen yata matri sing penting lan nyoba mengerti ne apas sing lagi di si naoni
+S13_0113,S13,2,test,...mus... ...makanin ngopo makanin... ...yoo... ...tety back end... ...gaya aplikasi internalgu... ...prosa anih... ...yo...prosa a ne startup... ...dety o... ...oraset terkurtnalle banget lah...,mus makanin ngopo makanin yoo tety back end gaya aplikasi internalgu prosa anih yo prosa a ne startup dety o oraset terkurtnalle banget lah
+S11_0094,S11,2,test,"Sajorone kuliah, mesti anak wektu nalika akus mga cinau nangi anak uga wek tu nalikah akurumangsa kesel lan kurang, sama ngat amarga tugas kuliah sing ak e utawa materising angyel",sajorone kuliah mesti anak wektu nalika akus mga cinau nangi anak uga wek tu nalikah akurumangsa kesel lan kurang sama ngat amarga tugas kuliah sing ak e utawa materising angyel
+S11_0084,S11,2,test,"Kamii, kaki, kaka, kata, kakata,",kamii kaki kaka kata kakata
+S13_0073,S13,2,test,"Cerat emelion ki o no marina pi, kui mong paman dangan kedu kedu ni lah, kota kota kedu kotane, singapur seng tur, kwi si ng menjulang.",cerat emelion ki o no marina pi kui mong paman dangan kedu kedu ni lah kota kota kedu kotane singapur seng tur kwi si ng menjulang
+S11_0093,S11,2,test,"Nangin, suesue aku rumang sayian aku, wistinau aku perkara orang mung babangan kodding nangin uga babangan cara ne ram mung ake masalah lan mikir khantilogis",nangin suesue aku rumang sayian aku wistinau aku perkara orang mung babangan kodding nangin uga babangan cara ne ram mung ake masalah lan mikir khantilogis
+S05_0099,S05,2,test,"Kuih, pangahanan, kasi betawi, sing di gabesok, beras ketan, karandok, dimasak, neng majan, tanpalangol, terus berkwi di balik langsung neng gini.",kuih pangahanan kasi betawi sing di gabesok beras ketan karandok dimasak neng majan tanpalangol terus berkwi di balik langsung neng gini
+S13_0092,S13,2,test,"Naku, paski kanatye, jile aku chanutipan, nyufang, teti antiti kandongropa, papai mitun pahau, yapurang, apua anti tepi pandai ne, lu tu pahatye.",naku paski kanatye jile aku chanutipan nyufang teti antiti kandongropa papai mitun pahau yapurang apua anti tepi pandai ne lu tu pahatye
+S05_0102,S05,2,test,"kaya da gini sapi, nengomong ke soal rasaneki guhibangat, terus ojo lali jajal ketoprak, isi neki kaya ontong, tahu, bihun, karotogge, diseram nganggo sambelkacang.",kaya da gini sapi nengomong ke soal rasaneki guhibangat terus ojo lali jajal ketoprak isi neki kaya ontong tahu bihun karotogge diseram nganggo sambelkacang
+S11_0055,S11,2,test,"Miturutku, delob serengengengi, munggaheng pantaikui, nyenengakeng. Amarga bisa delok pamanangan singapitlan rasaka ke hawa sueng pinggir segara.",miturutku delob serengengengi munggaheng pantaikui nyenengakeng amarga bisa delok pamanangan singapitlan rasaka ke hawa sueng pinggir segara
+S05_0105,S05,2,test,"...dan kabeke ono. Nah, si jimen eh, pangarananin sing kudumbol cobu, memboh jajalki eh, koi eh, apa eh? Ono, jeningin nasiko nasigureng kebun si rei.",dan kabeke ono nah si jimen eh pangarananin sing kudumbol cobu memboh jajalki eh koi eh apa eh ono jeningin nasiko nasigureng kebun si rei
+S05_0106,S05,2,test,"Kui kui kio nasigoreng, tapi isine, yoo kambing o no. Landrasana kio enna o no lo guri, bergui kyo ramparampaya kraso lang lumayan besajara si kibun nasigoren kibon si kiri.",kui kui kio nasigoreng tapi isine yoo kambing o no landrasana kio enna o no lo guri bergui kyo ramparampaya kraso lang lumayan besajara si kibun nasigoren kibon si kiri

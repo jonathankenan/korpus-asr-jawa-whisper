@@ -1,0 +1,378 @@
+utt_id,speaker,fold,split,pred_raw,pred_norm
+S09_0049,S09,4,test,Sari ka,sari ka
+S16_0116,S16,4,test,Menarina,menarina
+S09_0063,S09,4,test,Bara Manikai,bara manikai
+S16_0110,S16,4,test,"Amen, amen, amen.",amen amen amen
+S16_0089,S16,4,test,122.3.,122 3
+S01_0016,S01,4,test,PASD Akutermas,pasd akutermas
+S16_0072,S16,4,test,Bye bye,bye bye
+S09_0028,S09,4,test,"Aron, fokutas liani",aron fokutas liani
+S09_0002,S09,4,test,See you next time!,see you next time
+S16_0100,S16,4,test,那一隻,
+S01_0038,S01,4,test,kulia halar ni gata ni lia ni,kulia halar ni gata ni lia ni
+S09_0015,S09,4,test,I,i
+S16_0105,S16,4,test,I think we can do an uppercut,i think we can do an uppercut
+S09_0045,S09,4,test,nara wa tao,nara wa tao
+S09_0023,S09,4,test,Taro,taro
+S16_0065,S16,4,test,And the price is around 1 month.,and the price is around 1 month
+S01_0089,S01,4,test,"Biden, 中斗的旁邊",biden
+S01_0052,S01,4,test,Tinkaro Takao Kaidu Pan Sabuninu,tinkaro takao kaidu pan sabuninu
+S01_0060,S01,4,test,kusnamprageran,kusnamprageran
+S01_0066,S01,4,test,"Kuku, gaian gaiadani kukan ting",kuku gaian gaiadani kukan ting
+S01_0108,S01,4,test,Tipei,tipei
+S09_0069,S09,4,test,senai jennagi ga de pi masalae,senai jennagi ga de pi masalae
+S09_0039,S09,4,test,nya aura,nya aura
+S16_0001,S16,4,test,We can switch on the other side.,we can switch on the other side
+S16_0062,S16,4,test,mothi ye talanya vathi soma pit,mothi ye talanya vathi soma pit
+S09_0019,S09,4,test,Marco raako sanan do la niki,marco raako sanan do la niki
+S16_0055,S16,4,test,Yenetulan,yenetulan
+S01_0011,S01,4,test,Lackon Island gabutu plala tazake,lackon island gabutu plala tazake
+S01_0023,S01,4,test,agumuaya da tarikkao teknoa la gilan kombutar,agumuaya da tarikkao teknoa la gilan kombutar
+S16_0025,S16,4,test,Mecobrasi no io pakarko ting gha ghaan jan,mecobrasi no io pakarko ting gha ghaan jan
+S01_0050,S01,4,test,"Uta Amane, kombutarlan aplikasi",uta amane kombutarlan aplikasi
+S09_0027,S09,4,test,Proudteer namun sattifaho,proudteer namun sattifaho
+S19_0024,S19,4,test,Perchanan iso uwi rasanemat jumat jim,perchanan iso uwi rasanemat jumat jim
+S01_0005,S01,4,test,"Ago per interuspleager, lan olefengaman añar",ago per interuspleager lan olefengaman anar
+S19_0043,S19,4,test,Awa twi  aura mille panggodan singkatuhan,awa twi aura mille panggodan singkatuhan
+S01_0046,S01,4,test,Pinnbas kuliya mulayman ne akugak kovalahan,pinnbas kuliya mulayman ne akugak kovalahan
+S01_0044,S01,4,test,But I think it's a good idea.,but i think it's a good idea
+S09_0053,S09,4,test,"Munga, menyalon, crujaan",munga menyalon crujaan
+S09_0018,S09,4,test,Ako i juga sin nao jila japa mo naan nyar,ako i juga sin nao jila japa mo naan nyar
+S19_0058,S19,4,test,"Karol, nyauang fomandangan soka dur",karol nyauang fomandangan soka dur
+S16_0022,S16,4,test,"So, we will have a little bit more.",so we will have a little bit more
+S09_0035,S09,4,test,I'm still a little bit tired.,i'm still a little bit tired
+S09_0050,S09,4,test,Inam inga rap subscribe seerland pro ek kanjangan,inam inga rap subscribe seerland pro ek kanjangan
+S19_0046,S19,4,test,Percellanan iso cuirasa neyan nangake banget,percellanan iso cuirasa neyan nangake banget
+S01_0097,S01,4,test,Aku kadang luessendong Buddha notangan.,aku kadang luessendong buddha notangan
+S01_0041,S01,4,test,我看到了,
+S16_0050,S16,4,test,"就会有个小点, 都会有一个小点",
+S16_0067,S16,4,test,"Apple, konyopopanganan kasengono",apple konyopopanganan kasengono
+S01_0073,S01,4,test,"Yvonne, yvonne.",yvonne yvonne
+S01_0007,S01,4,test,"Saalia neku, ako ya sallang kerjoba rung lio",saalia neku ako ya sallang kerjoba rung lio
+S01_0061,S01,4,test,Organisasi Laundria Tarelaini.,organisasi laundria tarelaini
+S09_0032,S09,4,test,Uru san koeaanatopun ursenla rianni,uru san koeaanatopun ursenla rianni
+S01_0058,S01,4,test,.,
+S01_0072,S01,4,test,Snajjanjivati birube do awadir,snajjanjivati birube do awadir
+S01_0088,S01,4,test,Mili Akusurang Sen Kurang Sen,mili akusurang sen kurang sen
+S01_0099,S01,4,test,But this is the end of the day.,but this is the end of the day
+S16_0005,S16,4,test,我相信,
+S16_0030,S16,4,test,"future way, on alarm, napa saturl teraust.",future way on alarm napa saturl teraust
+S19_0025,S19,4,test,Ono kala ni talanirammila majut,ono kala ni talanirammila majut
+S01_0082,S01,4,test,"Kamiku, Pending Bankat, Kango Ngaiyo, Tujuan.",kamiku pending bankat kango ngaiyo tujuan
+S09_0031,S09,4,test,Aku naliko madping masalah,aku naliko madping masalah
+S16_0018,S16,4,test,"來,再來關掉關掉阿貴基用的感動,差略沒",
+S09_0029,S09,4,test,Sato,sato
+S16_0002,S16,4,test,Omurbu roli kore bavna salgosa kojo pcha,omurbu roli kore bavna salgosa kojo pcha
+S01_0019,S01,4,test,tadyke giadadadal kuyos kola sinnautostolanan,tadyke giadadadal kuyos kola sinnautostolanan
+S16_0117,S16,4,test,"Salam Alaikum, my name is Rana Barkato. Maatur Nguyen.",salam alaikum my name is rana barkato maatur nguyen
+S01_0070,S01,4,test,"Khozo konjo tte daku, Louis Fashengmai",khozo konjo tte daku louis fashengmai
+S19_0019,S19,4,test,"Seghi Sto, Te Tipo Laecharan Añar, Kango Akku.",seghi sto te tipo laecharan anar kango akku
+S16_0008,S16,4,test,Tanexiple naming Pitnget transportasi,tanexiple naming pitnget transportasi
+S16_0069,S16,4,test,Orangkali nganirat naka sanaam bahandi kakaim bindu,orangkali nganirat naka sanaam bahandi kakaim bindu
+S16_0078,S16,4,test,Dolanikin gachera kopa pandeng para kabeku duteren jana karabi,dolanikin gachera kopa pandeng para kabeku duteren jana karabi
+S16_0044,S16,4,test,"La que se mangadlaco y son garb mandiuni, nandi eso paghan",la que se mangadlaco y son garb mandiuni nandi eso paghan
+S16_0031,S16,4,test,"Mulan nekla dengo nganti ono to lo, nkoteng apetro paket ni",mulan nekla dengo nganti ono to lo nkoteng apetro paket ni
+S09_0033,S09,4,test,"Wata E11,1,2,1",wata e11 1 2 1
+S16_0016,S16,4,test,"Tatiha, Siddhu, Seniors, Sarring, Tapo, Chenemi.",tatiha siddhu seniors sarring tapo chenemi
+S16_0060,S16,4,test,"and then carry around with a new voice, conduro a happy, right?",and then carry around with a new voice conduro a happy right
+S16_0079,S16,4,test,"Kattang Singh, aura during jalaaghe, malatatichiri to Singh paring api.",kattang singh aura during jalaaghe malatatichiri to singh paring api
+S16_0041,S16,4,test,"A la que ira que se la cozanan no pi, ka rau penjau penjo",a la que ira que se la cozanan no pi ka rau penjau penjo
+S19_0056,S19,4,test,"Nengkono, kekiya tan kuyo oraniko neko",nengkono kekiya tan kuyo oraniko neko
+S19_0072,S19,4,test,Nengen ne aku aura monxinao teori penidikan piasa,nengen ne aku aura monxinao teori penidikan piasa
+S16_0052,S16,4,test,eraian in parangotri test one in conungitolo,eraian in parangotri test one in conungitolo
+S19_0070,S19,4,test,"Aval avale, panzen, pustok agraptasi lan penyeswayan",aval avale panzen pustok agraptasi lan penyeswayan
+S01_0018,S01,4,test,"waktu ikku, ako dorundal mikir, ah, soal masa de pang",waktu ikku ako dorundal mikir ah soal masa de pang
+S01_0064,S01,4,test,Aku yundue pengalaman magan nang brusahan,aku yundue pengalaman magan nang brusahan
+S16_0004,S16,4,test,"Kulai lumayan abbot, nena ko seneng kanan mi para pitangi",kulai lumayan abbot nena ko seneng kanan mi para pitangi
+S01_0030,S01,4,test,Nek Sori kadang akuala rakahamlaayu bin bin bin muutatab sehat,nek sori kadang akuala rakahamlaayu bin bin bin muutatab sehat
+S01_0112,S01,4,test,"Aku bakal lanca DVD, no baba ganan pakana Niku.",aku bakal lanca dvd no baba ganan pakana niku
+S19_0049,S19,4,test,"Ning Da Lan, 阿watiwi orakta su su",ning da lan watiwi orakta su su
+S16_0019,S16,4,test,"Nah, ni ni ni, nae, wysn ngon mong, kang, tangi si pil lo kattang, raman de manda.",nah ni ni ni nae wysn ngon mong kang tangi si pil lo kattang raman de manda
+S16_0082,S16,4,test,e,e
+S19_0002,S19,4,test,"Pappi, conjakaon job, PSNJ, akru, alifa",pappi conjakaon job psnj akru alifa
+S01_0048,S01,4,test,"Aku enjoppo, tu rusan technique informatika",aku enjoppo tu rusan technique informatika
+S16_0098,S16,4,test,"Tantati, kati imbangan lahyo, serengono maja tancipa kina",tantati kati imbangan lahyo serengono maja tancipa kina
+S01_0002,S01,4,test,On surobo yo bia saini kenobla blan krepia rthan goyo,on surobo yo bia saini kenobla blan krepia rthan goyo
+S19_0020,S19,4,test,Kastahar Jan Gupiya Sanei TV with the Sakoisok,kastahar jan gupiya sanei tv with the sakoisok
+S16_0113,S16,4,test,"Mokimukiaku isa tersperkombanglan, ni kurani kango bomaria",mokimukiaku isa tersperkombanglan ni kurani kango bomaria
+S09_0014,S09,4,test,"aku juga, nanggitum dun nang",aku juga nanggitum dun nang
+S01_0021,S01,4,test,"Ake korn chow, nang pangamananyan",ake korn chow nang pangamananyan
+S01_0059,S01,4,test,So,so
+S16_0111,S16,4,test,"Ponga Sanya, kuparcayan, mendikanan pengalaman kui kutum la kuparam.",ponga sanya kuparcayan mendikanan pengalaman kui kutum la kuparam
+S16_0066,S16,4,test,Estaranism pite emadasco prasa ta ka pun korkaru saamadar matamarai,estaranism pite emadasco prasa ta ka pun korkaru saamadar matamarai
+S19_0068,S19,4,test,nangling sing cinangi talan ure pui kerat bangat gauwe ke chutan,nangling sing cinangi talan ure pui kerat bangat gauwe ke chutan
+S16_0081,S16,4,test,"Muki, mukees, iso ako ise, to lang ma maejo, ma nyang pa mo lang pa mo da liané.",muki mukees iso ako ise to lang ma maejo ma nyang pa mo lang pa mo da liane
+S09_0030,S09,4,test,"Minderutku, Ahahaan Chauhwan Chauhaiko, Sanganthi Nubantu",minderutku ahahaan chauhwan chauhaiko sanganthi nubantu
+S01_0106,S01,4,test,"Rasani tampuran guri, mannis, pen des langs dikit asam.",rasani tampuran guri mannis pen des langs dikit asam
+S16_0071,S16,4,test,para,para
+S09_0034,S09,4,test,仔仔仔,
+S01_0054,S01,4,test,mulai to koko monikasi pendidikan sabbundbis,mulai to koko monikasi pendidikan sabbundbis
+S01_0100,S01,4,test,tapi net saari hari akules nang seringuda no sendola,tapi net saari hari akules nang seringuda no sendola
+S01_0102,S01,4,test,Hathu si di se gwa ji bhi chau bai ku rhu jatinur,hathu si di se gwa ji bhi chau bai ku rhu jatinur
+S09_0024,S09,4,test,"Neng Juru Sankuha Poo Duet, Dalong, Kwan Ja Chetta.",neng juru sankuha poo duet dalong kwan ja chetta
+S16_0042,S16,4,test,"No problem, but I'll say that you can't do anything.",no problem but i'll say that you can't do anything
+S19_0052,S19,4,test,"Yo iku dera for pukitan nam kalam, say i chou royo royo.",yo iku dera for pukitan nam kalam say i chou royo royo
+S16_0048,S16,4,test,"Kui kamberan kesea ryanku, apio se vala, orai stimeva, nanglinga kose nang.",kui kamberan kesea ryanku apio se vala orai stimeva nanglinga kose nang
+S01_0010,S01,4,test,"Aku sndangmlaiu mr. Goh, ola rgaiki kambar",aku sndangmlaiu mr goh ola rgaiki kambar
+S01_0101,S01,4,test,Nek pagaran kasuroboyom nulduku salat,nek pagaran kasuroboyom nulduku salat
+S19_0040,S19,4,test,"Jari Tane Kiwubiti, Neng Savicinen Preynan",jari tane kiwubiti neng savicinen preynan
+S16_0020,S16,4,test,"Mulanet, annoset, ngommong, agweki, charywajra, ogpong, abungartichali.",mulanet annoset ngommong agweki charywajra ogpong abungartichali
+S16_0073,S16,4,test,"Sorry, I don't know what to do.",sorry i don't know what to do
+S16_0006,S16,4,test,"Cooler Yokolia, ndangengaku yosenang gaving avir proche kan.",cooler yokolia ndangengaku yosenang gaving avir proche kan
+S01_0103,S01,4,test,Rujajig morgo para nkasuroboyosengi sinema chema cham,rujajig morgo para nkasuroboyosengi sinema chema cham
+S19_0054,S19,4,test,"Omandaangan with Bitan Singh Rindang, Haurase Singh Bito.",omandaangan with bitan singh rindang haurase singh bito
+S01_0027,S01,4,test,"Neonokalas, akubudalran kampus, kango metu, perku.",neonokalas akubudalran kampus kango metu perku
+S01_0020,S01,4,test,"Paseysempe, akumule, ruya, drift and gertip, pundingya tangojala",paseysempe akumule ruya drift and gertip pundingya tangojala
+S01_0056,S01,4,test,kaiya akui sop bambandu rampung no basala nang masya,kaiya akui sop bambandu rampung no basala nang masya
+S01_0090,S01,4,test,Nortkura saparei kutra lukuat te dia kukurangisodni kumati paner,nortkura saparei kutra lukuat te dia kukurangisodni kumati paner
+S16_0058,S16,4,test,"Dara nanti manpertuku cya chandanduk, pananananara kosovoist, takkan.",dara nanti manpertuku cya chandanduk pananananara kosovoist takkan
+S09_0038,S09,4,test,"Yaku, Bacharangaro, On Chai Samakud Deway",yaku bacharangaro on chai samakud deway
+S16_0049,S16,4,test,"But in all the things that we see now, we can't see anywhere else.",but in all the things that we see now we can't see anywhere else
+S01_0045,S01,4,test,"Aku y otra tapunguda neoak tuku, kango nabung nabugasendurumari.",aku y otra tapunguda neoak tuku kango nabung nabugasendurumari
+S01_0053,S01,4,test,"Meka, Beck, Bigh, Giatan, Saiki, Udan, Neitek, Nologi.",meka beck bigh giatan saiki udan neitek nologi
+S01_0093,S01,4,test,"Nekmangan, kuluesan nangudan no se no kan",nekmangan kuluesan nangudan no se no kan
+S19_0055,S19,4,test,plan s wasana alam sing tanan gawai atikutati atim,plan s wasana alam sing tanan gawai atikutati atim
+S16_0112,S16,4,test,"Raja Kokbong Pintraengdari,",raja kokbong pintraengdari
+S01_0051,S01,4,test,"Nordku, technologi saiki Westdeady Baghear",nordku technologi saiki westdeady baghear
+S01_0049,S01,4,test,"Alasan kumili jurusaniki, mergoako zartari, karopanum, perkambagan teknologi.",alasan kumili jurusaniki mergoako zartari karopanum perkambagan teknologi
+S16_0053,S16,4,test,"所以,我们就会认识,我们会议论识论的词",
+S19_0006,S19,4,test,"Kango Aku, kekiya tankui titu mon gom bang battu.",kango aku kekiya tankui titu mon gom bang battu
+S16_0063,S16,4,test,Jumala. Iki. Onjaku kaplace. Saatningo no.,jumala iki onjaku kaplace saatningo no
+S19_0010,S19,4,test,Dalok paman tangan nin tingir tangan nyawang uwang sing la lulalaan,dalok paman tangan nin tingir tangan nyawang uwang sing la lulalaan
+S01_0109,S01,4,test,"Sala sahatu, pengenam Singh kas, bangatta kosurobu yo",sala sahatu pengenam singh kas bangatta kosurobu yo
+S01_0012,S01,4,test,piasa ne akum layo pas isu o towa sorre tergandung jatuan kuh,piasa ne akum layo pas isu o towa sorre tergandung jatuan kuh
+S19_0028,S19,4,test,net list of kanto bus kekiya tan guya koyo maha siswa umu me,net list of kanto bus kekiya tan guya koyo maha siswa umu me
+S16_0070,S16,4,test,Pana lo calvi panyaan kuttu di jopol. Marko pusing noto agai cerika stani raha.,pana lo calvi panyaan kuttu di jopol marko pusing noto agai cerika stani raha
+S09_0017,S09,4,test,kow chuga tef meluk pane te anning kim tunan dan koka aim ram posh,kow chuga tef meluk pane te anning kim tunan dan koka aim ram posh
+S16_0097,S16,4,test,"Pactal, Nengta, Ralyan, Chalorulyanan, Dala Negui, Oraspatthet Kui",pactal nengta ralyan chalorulyanan dala negui oraspatthet kui
+S19_0001,S19,4,test,Kanalaake Chinamku Alipara Mahno Rhazenah,kanalaake chinamku alipara mahno rhazenah
+S19_0033,S19,4,test,"Tukes tukes sing ta kaw para nad kubi, kat tan gawi cham duroro ato ta kangu",tukes tukes sing ta kaw para nad kubi kat tan gawi cham duroro ato ta kangu
+S16_0043,S16,4,test,"Vini, aku mangan vini, panjourneris kengarap poposin teru lampom.",vini aku mangan vini panjourneris kengarap poposin teru lampom
+S09_0025,S09,4,test,ay kuro atom den vananganan sichi,ay kuro atom den vananganan sichi
+S16_0014,S16,4,test,Kusaka chanuari takan sa hikila lo maya nesperang gula nye bia,kusaka chanuari takan sa hikila lo maya nesperang gula nye bia
+S01_0042,S01,4,test,tai gumaan baanan nafeu o tom mung obrung obru,tai gumaan baanan nafeu o tom mung obrung obru
+S16_0040,S16,4,test,"Sorry, I hope you enjoyed this video.",sorry i hope you enjoyed this video
+S16_0108,S16,4,test,"So, now, I am going to go to the end of the day.",so now i am going to go to the end of the day
+S01_0091,S01,4,test,"So, in the past few years,",so in the past few years
+S01_0067,S01,4,test,"Morghe, ilmusengni plajari nangkola siku la song isa di trapno nang gitu panya",morghe ilmusengni plajari nangkola siku la song isa di trapno nang gitu panya
+S01_0071,S01,4,test,Maksam Anasingsanunguyon Anasing Sri Yus Lana Anaseng Raj Jimbangatina,maksam anasingsanunguyon anasing sri yus lana anaseng raj jimbangatina
+S01_0104,S01,4,test,Sauran Lontong Tahu Tempe O Han Lan Jingur Sapi,sauran lontong tahu tempe o han lan jingur sapi
+S01_0105,S01,4,test,Sengaway Paranik iqun iqubu Munesengundano Pates,sengaway paranik iqun iqubu munesengundano pates
+S16_0064,S16,4,test,Many people say that they are not good at this.,many people say that they are not good at this
+S16_0074,S16,4,test,kali urang kali orang ipangana ni jata masutee kakumdu kak chata,kali urang kali orang ipangana ni jata masutee kakumdu kak chata
+S01_0035,S01,4,test,"Akuysak guna neoak tuku kangoi sirahat, alaraga otodolan berman mojokunca",akuysak guna neoak tuku kangoi sirahat alaraga otodolan berman mojokunca
+S01_0087,S01,4,test,"Sajanya kuka teralu mili mili makanan, tapi net",sajanya kuka teralu mili mili makanan tapi net
+S09_0044,S09,4,test,Taro ska alla colora de pasti,taro ska alla colora de pasti
+S16_0010,S16,4,test,But this is the first time I have been working with Project Controls,but this is the first time i have been working with project controls
+S19_0004,S19,4,test,net geeta korn ni o makungan di aku asli ne Wang suleman chuk jjaparta,net geeta korn ni o makungan di aku asli ne wang suleman chuk jjaparta
+S09_0006,S09,4,test,Ka'yua komasa kangoong liwa tiku sanan po po randra,ka'yua komasa kangoong liwa tiku sanan po po randra
+S16_0035,S16,4,test,",",
+S16_0088,S16,4,test,TNNNR uses matrix 8D origination,tnnnr uses matrix 8d origination
+S01_0039,S01,4,test,"Delhi burps,",delhi burps
+S16_0051,S16,4,test,Bok tu kepung kora kutau lung otolan manyang kali urang,bok tu kepung kora kutau lung otolan manyang kali urang
+S01_0026,S01,4,test,Gaitan kuza bd no biasa ne dimuleta kota ni i su torsi apsiap kan gukulia,gaitan kuza bd no biasa ne dimuleta kota ni i su torsi apsiap kan gukulia
+S01_0098,S01,4,test,"mrkum nolkku, panganang kayangono rasanelu ehnikmat, nadi panganlang sungang kohtal",mrkum nolkku panganang kayangono rasanelu ehnikmat nadi panganlang sungang kohtal
+S09_0041,S09,4,test,"Soko-ho-mungan sahiki aku, dedilui, semangat kulianni",soko ho mungan sahiki aku dedilui semangat kulianni
+S09_0043,S09,4,test,Aku juga nilayaja pengu nann nyan bernde,aku juga nilayaja pengu nann nyan bernde
+S16_0077,S16,4,test,kai kai,kai kai
+S09_0072,S09,4,test,"Aku rumau, so, awak kuiku, taro spurkamangling, satin, facel",aku rumau so awak kuiku taro spurkamangling satin facel
+S01_0111,S01,4,test,"The Dine on Akonchoku, Takaloar Sukota, Sing Do La Nangsono Boyo",the dine on akonchoku takaloar sukota sing do la nangsono boyo
+S01_0014,S01,4,test,"Nordku, Mlaiyouku gak mungda webadain zehat tapi on latidisipin nang sabaran.",nordku mlaiyouku gak mungda webadain zehat tapi on latidisipin nang sabaran
+S19_0064,S19,4,test,"Awa eddywi, tetaputu博tu, Kangurihat, Lann Manikmatika in Dahana Alam.",awa eddywi tetaputu tu kangurihat lann manikmatika in dahana alam
+S19_0015,S19,4,test,"nangang, aku nyo po, tetapmanik mati processai, pen or akampang sinu.",nangang aku nyo po tetapmanik mati processai pen or akampang sinu
+S01_0033,S01,4,test,Di no sinhpai ni taksenenghe i takmin gui kud di no sinhing gui,di no sinhpai ni taksenenghe i takmin gui kud di no sinhing gui
+S01_0047,S01,4,test,"Saiki, akukulia hundang eshitoktang logikibandung, kutawah biasa nij subutitabih.",saiki akukulia hundang eshitoktang logikibandung kutawah biasa nij subutitabih
+S19_0014,S19,4,test,"senakcent katangolo, tukasetakko parngan langgawemumat",senakcent katangolo tukasetakko parngan langgawemumat
+S09_0026,S09,4,test,Neng jobok mejurusan kuh aku duela ro a kuan cholanang,neng jobok mejurusan kuh aku duela ro a kuan cholanang
+S19_0023,S19,4,test,"Soko o mah, ni ni de eras li man, aku kutunun puh perjalanun menyang kampus.",soko o mah ni ni de eras li man aku kutunun puh perjalanun menyang kampus
+S01_0055,S01,4,test,Aku peninsinau,aku peninsinau
+S16_0093,S16,4,test,"kita juga bisa lihat, terahak mana yang menghasilkan tangitan paling panya itu dari situ",kita juga bisa lihat terahak mana yang menghasilkan tangitan paling panya itu dari situ
+S19_0041,S19,4,test,Saoese semingu butto si rakhrasanemu matmiki rake pasinaan lan matmai zumprojek,saoese semingu butto si rakhrasanemu matmiki rake pasinaan lan matmai zumprojek
+S16_0007,S16,4,test,"Sing paling serring da kara paerai riki ego, be backan transportasi",sing paling serring da kara paerai riki ego be backan transportasi
+S16_0032,S16,4,test,Salaese tanya kebasa nato sarapran vanjur ganapistiloh,salaese tanya kebasa nato sarapran vanjur ganapistiloh
+S16_0003,S16,4,test,"Aku, saeke kuriya neng churu santanak sipe lo que engan gataan pongya utro li kore",aku saeke kuriya neng churu santanak sipe lo que engan gataan pongya utro li kore
+S01_0037,S01,4,test,"Noteku, tending banget, duevaktu khak anguashiraha savi se sminggu.",noteku tending banget duevaktu khak anguashiraha savi se sminggu
+S01_0077,S01,4,test,T-T-C-B-Tis-K-S-Tin-Kat-Nachion-O-O.,t t c b tis k s tin kat nachion o o
+S01_0025,S01,4,test,Saiki aku lagi kuliah nangitebe jurusanda kink formatika,saiki aku lagi kuliah nangitebe jurusanda kink formatika
+S19_0051,S19,4,test,"Sakuizen numpo per cellanan sing du mayan, ahire awat diwe takkan beng pangonan tujuan",sakuizen numpo per cellanan sing du mayan ahire awat diwe takkan beng pangonan tujuan
+S01_0094,S01,4,test,garpu.,garpu
+S09_0008,S09,4,test,"Karna Kuma Lu Lomba Senakemulai Dari, Pendi Tika Sen Pennan Pendi",karna kuma lu lomba senakemulai dari pendi tika sen pennan pendi
+S19_0003,S19,4,test,"Aku, Bayern main Jokce Akarta. Bansaiki, humorku, Esmal Pugolo Lastaun.",aku bayern main jokce akarta bansaiki humorku esmal pugolo lastaun
+S16_0076,S16,4,test,"所以,",
+S01_0043,S01,4,test,net basli buran lumayan doo kosan nang moleh nang oma kang lo ketam mo kruarga,net basli buran lumayan doo kosan nang moleh nang oma kang lo ketam mo kruarga
+S16_0054,S16,4,test,"固然,固ntum,园亡,团亡衣生,毕竟团团",ntum
+S01_0024,S01,4,test,"Asam, akum rasanok, akheh paga man singaway akuluhi madiri, man pentingaturok.",asam akum rasanok akheh paga man singaway akuluhi madiri man pentingaturok
+S19_0067,S19,4,test,"Biyan, aku tau India gel matcha matcha matcha macem selexy, plan 2 paya ngan pengen mal pujuru san liyo",biyan aku tau india gel matcha matcha matcha macem selexy plan 2 paya ngan pengen mal pujuru san liyo
+S01_0057,S01,4,test,Saadianayku Nursku Jursan Informatikaayku 2-3 times,saadianayku nursku jursan informatikaayku 2 3 times
+S01_0076,S01,4,test,"Paling taing, katsama kuliya ikku, basako, antimko brazil, mndang jurasi ginanko.",paling taing katsama kuliya ikku basako antimko brazil mndang jurasi ginanko
+S09_0060,S09,4,test,"而我要告訴大家,",
+S01_0040,S01,4,test,"kaddang akutang ilui 阿wan takobil san eh, tuz oloraga utom layu",kaddang akutang ilui wan takobil san eh tuz oloraga utom layu
+S19_0074,S19,4,test,"但今а, si suotekno lo que panidikan uanye, gui kao ya ne ora ato ato se kolaya lep pop",si suotekno lo que panidikan uanye gui kao ya ne ora ato ato se kolaya lep pop
+S19_0047,S19,4,test,"Homo Seliman l-Dera sekitar singi jiatim, kita bha anil esot se nyanani awa",homo seliman l dera sekitar singi jiatim kita bha anil esot se nyanani awa
+S01_0009,S01,4,test,"obi ku on akk, tapi sing paling taksa nangisaiki i koala raga utama ni mlai",obi ku on akk tapi sing paling taksa nangisaiki i koala raga utama ni mlai
+S09_0051,S09,4,test,"Prankranjamaniku, kojo tugasakirai, dari prodigun sendiri.",prankranjamaniku kojo tugasakirai dari prodigun sendiri
+S19_0057,S19,4,test,"cukup lungohaneng tiger, besunte hang up, lan nyamel korengan seng ijimulet bulet",cukup lungohaneng tiger besunte hang up lan nyamel korengan seng ijimulet bulet
+S01_0034,S01,4,test,"Perke, pastinomin GuBiahanea, Kulu, Lue Santai, Langeh Taraluaket, Gaitan Kulia.",perke pastinomin gubiahanea kulu lue santai langeh taraluaket gaitan kulia
+S16_0046,S16,4,test,tutorial copy isa n e n on dan video to vmrmdm6,tutorial copy isa n e n on dan video to vmrmdm6
+S16_0057,S16,4,test,"Rihava,",rihava
+S19_0048,S19,4,test,rasanielang sung piso ngilang kero sangan to lang rosa kasal sing numpo sung min gikki,rasanielang sung piso ngilang kero sangan to lang rosa kasal sing numpo sung min gikki
+S16_0059,S16,4,test,nardengundren komandangan ne yow a kud langsung ka ket u wabi kval,nardengundren komandangan ne yow a kud langsung ka ket u wabi kval
+S19_0032,S19,4,test,"Senpaleng Saru, Sakali Kusgawi Mumat, Yoi Koyan, Rismal Pum, Sintu Kaslan Uciyan.",senpaleng saru sakali kusgawi mumat yoi koyan rismal pum sintu kaslan uciyan
+S01_0017,S01,4,test,"Bocha Senung Dolanan Karokoncho Kancho Saoyses Kola, Biasanayakul Aran Barang Bochoku.",bocha senung dolanan karokoncho kancho saoyses kola biasanayakul aran barang bochoku
+S16_0011,S16,4,test,"That the guy who is not yet in the system, transport is also on land in Indonesia.",that the guy who is not yet in the system transport is also on land in indonesia
+S09_0021,S09,4,test,"panganan baru, anjar panganan anjar timananaku pastichobaita da satusi.",panganan baru anjar panganan anjar timananaku pastichobaita da satusi
+S19_0045,S19,4,test,"Kirokiro, Eso Muruput, service ekape siyap, Awa Kiwilang, Subman Kath, Numpat Matan.",kirokiro eso muruput service ekape siyap awa kiwilang subman kath numpat matan
+S19_0042,S19,4,test,"Aku lankoin jokon jo, sepaakak, kagoi tuelen menyangta era alam, neng sekitar juksjak.",aku lankoin jokon jo sepaakak kagoi tuelen menyangta era alam neng sekitar juksjak
+S01_0004,S01,4,test,"Aku, senangyo bahalajar, mergoa, ku ka senang, meikdikong, kon, lagoni, geotanhing podob, truspendino.",aku senangyo bahalajar mergoa ku ka senang meikdikong kon lagoni geotanhing podob truspendino
+S19_0031,S19,4,test,"但在自己的故事, 更是一種人, 而是一种人,",
+S01_0110,S01,4,test,Sarklihaneru Jaddingur suro boyo,sarklihaneru jaddingur suro boyo
+S09_0010,S09,4,test,nr go pas pandemi konfeita ko neng omahae,nr go pas pandemi konfeita ko neng omahae
+S01_0022,S01,4,test,"Paseceam acovelobe seridos, mikero masa depanku, utamanese o alokulia.",paseceam acovelobe seridos mikero masa depanku utamanese o alokulia
+S01_0107,S01,4,test,"Sanajan, mungkin kangguvang sinhdurum tau nyobarasa ne pasiradoane",sanajan mungkin kangguvang sinhdurum tau nyobarasa ne pasiradoane
+S01_0095,S01,4,test,"Onokkuahi, Salia Niku Akungago Sendo, Rangarpu, Gauet Tanganku, Tata Prasad.",onokkuahi salia niku akungago sendo rangarpu gauet tanganku tata prasad
+S16_0107,S16,4,test,"marco,",marco
+S19_0012,S19,4,test,Saiki kekiyatan kul huyakke kango fokusinau lang ymbangke ke trambilan añar,saiki kekiyatan kul huyakke kango fokusinau lang ymbangke ke trambilan anar
+S01_0078,S01,4,test,waktu ikku akulan koni chokon chokku kudungan alis masabi sinis anni napno solusi sin nap,waktu ikku akulan koni chokon chokku kudungan alis masabi sinis anni napno solusi sin nap
+S19_0035,S19,4,test,"Sanaa celciput Karo Urusana kathumi, akutatat musahate supoyo duweo baktou kango istirahat.",sanaa celciput karo urusana kathumi akutatat musahate supoyo duweo baktou kango istirahat
+S19_0029,S19,4,test,"Kpopulas, gormakepenshinasan zakaotusen, landmastine diskusi para toycho kancho.",kpopulas gormakepenshinasan zakaotusen landmastine diskusi para toycho kancho
+S16_0029,S16,4,test,"Tino Tino Gui, Piazzane Tino Liko Tanisok, Keralkero Cham Pittula.",tino tino gui piazzane tino liko tanisok keralkero cham pittula
+S01_0068,S01,4,test,Sama kuliya akun nue konjo konjo tada sing saving ntaik no,sama kuliya akun nue konjo konjo tada sing saving ntaik no
+S16_0096,S16,4,test,"tati, tati nai, tatin dhwi chalorasayatat maano",tati tati nai tatin dhwi chalorasayatat maano
+S19_0037,S19,4,test,"La, netbesketak pook pook look seki leito lo too pas vi kan",la netbesketak pook pook look seki leito lo too pas vi kan
+S19_0038,S19,4,test,A ku lu isa nang tolanning ala uta wo mo soke der jalan jalan goleho wo sakar nang soki tarjuk jah,a ku lu isa nang tolanning ala uta wo mo soke der jalan jalan goleho wo sakar nang soki tarjuk jah
+S19_0011,S19,4,test,"Utawa, Mongsekerter, Ngurunga Gawke Music, Ningparchala, Nand, Kui Wai Chukop, Dao Wipekiran, Tati Sakermanai.",utawa mongsekerter ngurunga gawke music ningparchala nand kui wai chukop dao wipekiran tati sakermanai
+S01_0008,S01,4,test,"Nekarjo Barang, Awaid, Deway, Iso, Tan, Tukar Pikiran, Rancinau, Tokaopongala Manayu, Wong Liu.",nekarjo barang awaid deway iso tan tukar pikiran rancinau tokaopongala manayu wong liu
+S01_0065,S01,4,test,Kappa gala van maangangiku apoda di luhe gerti gambaren dunyoseng satsanane,kappa gala van maangangiku apoda di luhe gerti gambaren dunyoseng satsanane
+S09_0020,S09,4,test,"Tugaku, suka aja, panganan, neng dimalan",tugaku suka aja panganan neng dimalan
+S09_0013,S09,4,test,"So, I am in the middle of the world.",so i am in the middle of the world
+S19_0017,S19,4,test,"Mula, soko kui. Nengkene, aku pengen banget nambah kuen cho, hlan, pasatuluran anyang.",mula soko kui nengkene aku pengen banget nambah kuen cho hlan pasatuluran anyang
+S19_0044,S19,4,test,"Sing penting hawa ne atdum, poman da ne asri lang cukup kan gungawe pikiran tati sak kermanai",sing penting hawa ne atdum poman da ne asri lang cukup kan gungawe pikiran tati sak kermanai
+S19_0061,S19,4,test,"Saoese di novisori, lang sarangangye wes mulang suro. Awaad duwe agres yapsi yab kan gupali minyang omah.",saoese di novisori lang sarangangye wes mulang suro awaad duwe agres yapsi yab kan gupali minyang omah
+S01_0015,S01,4,test,Saalia ni ola raga akuyasendengurungo no musik tulan barengojokoncho lan yobba pangalamananyar,saalia ni ola raga akuyasendengurungo no musik tulan barengojokoncho lan yobba pangalamananyar
+S01_0079,S01,4,test,"Perseapanega gampang, mergoao adebe kulu diskusi, riset lanlatian persandrasi gantibangi.",perseapanega gampang mergoao adebe kulu diskusi riset lanlatian persandrasi gantibangi
+S16_0026,S16,4,test,"Google %, nd nd",google nd nd
+S01_0028,S01,4,test,Saoese kolas bia san yang kongorjanotugas Discussi klompon land mattu Karok gitan,saoese kolas bia san yang kongorjanotugas discussi klompon land mattu karok gitan
+S16_0021,S16,4,test,n e o kulonga raku senn n gha bar ngopi to lan n n n gilam n klan kim,n e o kulonga raku senn n gha bar ngopi to lan n n n gilam n klan kim
+S19_0005,S19,4,test,nang omong kebabkan hoki akuki sennang banggap karuseng chunang ye to lam neng alam,nang omong kebabkan hoki akuki sennang banggap karuseng chunang ye to lam neng alam
+S19_0008,S19,4,test,NEOSNUM MOVOXTUGANIMDAKE HOPEKU KUI RASANE PIKERANTA TEAATUM NUANSIA PNOMPOKENGATAN MENER,neosnum movoxtuganimdake hopeku kui rasane pikeranta teaatum nuansia pnompokengatan mener
+S01_0092,S01,4,test,But I think that this is a good idea. But I don't think it's a good thing.,but i think that this is a good idea but i don't think it's a good thing
+S09_0009,S09,4,test,nalikosem ah akumala mi facel malis la nawa orinki jukasim,nalikosem ah akumala mi facel malis la nawa orinki jukasim
+S16_0028,S16,4,test,"Mungen, Saamunu, Peknalan, Moto Nong Simo, Sikon, Moken, Dao Nokorang, Pengopramu, Saalam Penaal, Pheh.",mungen saamunu peknalan moto nong simo sikon moken dao nokorang pengopramu saalam penaal pheh
+S16_0085,S16,4,test,"gna rc, rt, intaggina, modafital",gna rc rt intaggina modafital
+S01_0096,S01,4,test,But this is not a good idea.,but this is not a good idea
+S01_0086,S01,4,test,"neg, neg, pagaran sing paling ke tak sndeng i ku",neg neg pagaran sing paling ke tak sndeng i ku
+S09_0059,S09,4,test,"Panganansing, paaling, aura, tan san nangi ayku, so dera ne, sukkoy ayku katan.",panganansing paaling aura tan san nangi ayku so dera ne sukkoy ayku katan
+S16_0101,S16,4,test,"MOTAVITER, an assistor 3% and then MOTTAVITer",motaviter an assistor 3 and then mottaviter
+S19_0034,S19,4,test,But I hope you guys can enjoy this video.,but i hope you guys can enjoy this video
+S19_0007,S19,4,test,"Ta pvis koya, tombosot tress. Sao vise kasou mikirake urep, karotu kaisen ora ona anta i.",ta pvis koya tombosot tress sao vise kasou mikirake urep karotu kaisen ora ona anta i
+S16_0099,S16,4,test,Piajaran nakit tak dweiki isom rata kan hal sar sak bud akarhid tak terejati kapatatan yang berlubbira bono,piajaran nakit tak dweiki isom rata kan hal sar sak bud akarhid tak terejati kapatatan yang berlubbira bono
+S19_0018,S19,4,test,"Aku yakin, sa penwong sing tat-tamoni pas bin gue cerito, peng alaman uta waka haliyan sing bito bito.",aku yakin sa penwong sing tat tamoni pas bin gue cerito peng alaman uta waka haliyan sing bito bito
+S01_0013,S01,4,test,"psyche, akuよ mulai melu ajara lo ballari mulai to kojara ksichende sampejara sin luyaddo",psyche aku mulai melu ajara lo ballari mulai to kojara ksichende sampejara sin luyaddo
+S09_0040,S09,4,test,柬桌桌,
+S16_0068,S16,4,test,",",
+S01_0001,S01,4,test,"Akwa slitakosoroboyo, chowotimor, soroboye, kusa-alatokoya, kudirang Indonesia, etc. Kna panas, ramay-alanak-kegias-an-e.",akwa slitakosoroboyo chowotimor soroboye kusa alatokoya kudirang indonesia etc kna panas ramay alanak kegias an e
+S19_0079,S19,4,test,"Nek, Baba kanjita jita, enmasa de pan, aku pengen banget, n't rapke ilmu senta si nao, en u en ye.",nek baba kanjita jita enmasa de pan aku pengen banget n't rapke ilmu senta si nao en u en ye
+S01_0069,S01,4,test,"Piaxaneaku kutamuk konjo konjo paskelas, merjano tuke sklon po utoho paske dia tan organizasi",piaxaneaku kutamuk konjo konjo paskelas merjano tuke sklon po utoho paske dia tan organizasi
+S16_0045,S16,4,test,"Manga guya nupunga ter supai oraka patchot, ahmar kone kurang duru sui malaka isomi gerlan ramduh ol",manga guya nupunga ter supai oraka patchot ahmar kone kurang duru sui malaka isomi gerlan ramduh ol
+S16_0115,S16,4,test,mungkin,mungkin
+S16_0036,S16,4,test,"Panaq, Pasi, Oro, Ono, Apo, Pia, Zanengarabduk, Neng, Khafe, Negaraneng, Lampuradur, Yom Pahan, Panganan.",panaq pasi oro ono apo pia zanengarabduk neng khafe negaraneng lampuradur yom pahan panganan
+S19_0030,S19,4,test,"Saiki akola ki akah si nau, clan garapan hal, steng perhupungan karoteknologi lan pengmbangan media.",saiki akola ki akah si nau clan garapan hal steng perhupungan karoteknologi lan pengmbangan media
+S16_0017,S16,4,test,"Rangonol, Rangan, Penmak, Pagandenexi, Petalokon, Tabi, Specialist, Kudivig, Panagipir.",rangonol rangan penmak pagandenexi petalokon tabi specialist kudivig panagipir
+S09_0073,S09,4,test,"Puyaku, juga iso ipsippok akai. Bego lang soko kasa lang sanaeng bian.",puyaku juga iso ipsippok akai bego lang soko kasa lang sanaeng bian
+S01_0080,S01,4,test,kadan ono per bela mendapatan antarangoto tim tapi akire aw adve iso no mo no solisi,kadan ono per bela mendapatan antarangoto tim tapi akire aw adve iso no mo no solisi
+S19_0022,S19,4,test,"Nento, 12-12-12 ISO, rasani, kutu perjuangan bang nhat, ngungung pulke nyungungung, penoratolat ngulpukampus",nento 12 12 12 iso rasani kutu perjuangan bang nhat ngungung pulke nyungungung penoratolat ngulpukampus
+S01_0036,S01,4,test,Saliya ni kudinominguya le di ka sabbatan kuh kango akung la kohan ni ka gia tan Singh taksan bang ni tapi gak sampat taklagon ni pas dinobiosu,saliya ni kudinominguya le di ka sabbatan kuh kango akung la kohan ni ka gia tan singh taksan bang ni tapi gak sampat taklagon ni pas dinobiosu
+S16_0023,S16,4,test,"Aku perciaiya, ogré pui kut imbang, orang monga rap to castros, nanging, yokutum, naso, supoi pikaranda tap sakrana no haras.",aku perciaiya ogre pui kut imbang orang monga rap to castros nanging yokutum naso supoi pikaranda tap sakrana no haras
+S19_0059,S19,4,test,"Oralali, Moment Moment Co-Yok Nekki, musti takman faatki kanggofoto foto, lan nr kam video seti ti gokanang kanangan.",oralali moment moment co yok nekki musti takman faatki kanggofoto foto lan nr kam video seti ti gokanang kanangan
+S16_0106,S16,4,test,所以我会不会再说 因为我会再说 我会再课 因为 我会课 我会说 其实我会语 因为 因为,
+S16_0047,S16,4,test,Koioktu Kangung rangi kesel santi na ne banjor turo na nara parap seso loyapet tini bang tini no ghi,koioktu kangung rangi kesel santi na ne banjor turo na nara parap seso loyapet tini bang tini no ghi
+S09_0046,S09,4,test,Sajani is darker but the other thing is not darker but it is the same as the other one.,sajani is darker but the other thing is not darker but it is the same as the other one
+S09_0048,S09,4,test,Tio Pula Gisimu Manga Ling Saadastatu Plu Saan Farmasi 2A America,tio pula gisimu manga ling saadastatu plu saan farmasi 2a america
+S09_0062,S09,4,test,So,so
+S19_0013,S19,4,test,utamane sin purpautechnologi media lanioro gawemateri utao kario sin creatif lang mikunani,utamane sin purpautechnologi media lanioro gawemateri utao kario sin creatif lang mikunani
+S19_0077,S19,4,test,"Kadangolo, ndu gas du gas project, quant ucyan vestokoparangan, rasani, panjan kutusia pzya pkadan lan muter otak",kadangolo ndu gas du gas project quant ucyan vestokoparangan rasani panjan kutusia pzya pkadan lan muter otak
+S01_0085,S01,4,test,Akusan ng Susi margara saniku nudku ena lan unir,akusan ng susi margara saniku nudku ena lan unir
+S16_0092,S16,4,test,"所以, kita JSON-log, dalam GUI, kapasitases biero, tengat karaminen kapat hatan kesipukané, se brapa.",kita json log dalam gui kapasitases biero tengat karaminen kapat hatan kesipukane se brapa
+S19_0069,S19,4,test,"Saois neliba process in lumayan togo, takdir ahirin nunton aku, datipakian, sakau kampus, karan malan ikhin.",saois neliba process in lumayan togo takdir ahirin nunton aku datipakian sakau kampus karan malan ikhin
+S01_0062,S01,4,test,Malu kegiatan organisasi ok gawé lole pengalaman,malu kegiatan organisasi ok gawe lole pengalaman
+S16_0114,S16,4,test,"ok, so i will go to the next video, i will show you the video",ok so i will go to the next video i will show you the video
+S19_0027,S19,4,test,"Ningparchalanan, taksemba kengrungo kemusik gomodel semangat, sak turunie ketemumatari kudiya, olan dosen.",ningparchalanan taksemba kengrungo kemusik gomodel semangat sak turunie ketemumatari kudiya olan dosen
+S19_0065,S19,4,test,"Basantakan Uma, kekiran Westati Atum, Lansi Yap Nampok, kenyata Anmanai, Kangong, Tupi Minggu, Seng Aya.",basantakan uma kekiran westati atum lansi yap nampok kenyata anmanai kangong tupi minggu seng aya
+S19_0080,S19,4,test,"Iki, Kangung, Goi Cario, Uto Oino Fasi Niotto, Neng Pidang Techno Lecci Penidikan Lan Pongong Bangan Software Pumlai Charan",iki kangung goi cario uto oino fasi niotto neng pidang techno lecci penidikan lan pongong bangan software pumlai charan
+S09_0056,S09,4,test,"Sadawanai Dalan ikup, Mandawanai Ijuro Yoroyo Lannhawanai Sik, Sukarpu",sadawanai dalan ikup mandawanai ijuro yoroyo lannhawanai sik sukarpu
+S19_0021,S19,4,test,"Sauri setang ni lanyapa ke awak, akin da pisanan singu tuti la koneyo ikum riksat jadwal kudiya, lan num po tukas",sauri setang ni lanyapa ke awak akin da pisanan singu tuti la koneyo ikum riksat jadwal kudiya lan num po tukas
+S19_0078,S19,4,test,"But, I'm not sure if it's a problem or a problem, but I'm sure it's not a problem. But, if it is a problem that I'm afraid of, I'll be able to do my best.",but i'm not sure if it's a problem or a problem but i'm sure it's not a problem but if it is a problem that i'm afraid of i'll be able to do my best
+S01_0003,S01,4,test,"Neri surun jelas no si fadku, nudku, ako iki wang sing s ngn nn yobaha lahñar, tangun jobab langga bang bada saran",neri surun jelas no si fadku nudku ako iki wang sing s ngn nn yobaha lahnar tangun jobab langga bang bada saran
+S01_0083,S01,4,test,pangadan Singh bai datsanne ni tu,pangadan singh bai datsanne ni tu
+S16_0075,S16,4,test,So we can also use the same method as the other one.,so we can also use the same method as the other one
+S01_0029,S01,4,test,sasi berga aku io akjifna onganisasi kampus kadang aku du me lura pat lan gurs ke gitan barang gonjokon co,sasi berga aku io akjifna onganisasi kampus kadang aku du me lura pat lan gurs ke gitan barang gonjokon co
+S16_0109,S16,4,test,"kumukon, somangkak, kakar tango, nong son, ramunggasi, saniki, tuka sahirai, kimin nong ramungjipodata, kisra, pungluululus,",kumukon somangkak kakar tango nong son ramunggasi saniki tuka sahirai kimin nong ramungjipodata kisra pungluululus
+S01_0031,S01,4,test,"Trollsnet bengni biazaneaku, barabtug gasmane, pleasure, autoisirahat, karondandand video lang ng ng ng n ng ng rung ng ng mung sig",trollsnet bengni biazaneaku barabtug gasmane pleasure autoisirahat karondandand video lang ng ng ng n ng ng rung ng ng mung sig
+S19_0026,S19,4,test,"tapi kadangkolo, yunya nangake, amarko isong rasake hoosaker, landloss wasa na chuk jasengwaes mulai si puk",tapi kadangkolo yunya nangake amarko isong rasake hoosaker landloss wasa na chuk jasengwaes mulai si puk
+S19_0060,S19,4,test,"Kango Akku, Liburani alamkui pancentati choropaling ampuk, Kango Balaketanoko sak turunge bali adhup adhupaan karokanyata an.",kango akku liburani alamkui pancentati choropaling ampuk kango balaketanoko sak turunge bali adhup adhupaan karokanyata an
+S09_0065,S09,4,test,pisa ataobutawi i kula ko jaran k gma tso to bitawi land mi ka,pisa ataobutawi i kula ko jaran k gma tso to bitawi land mi ka
+S19_0050,S19,4,test,"anger ono puman den nsin ape utawa swa sana sing pangtan.awa dwi pakao alon alon samin ghr mokemu sik, lan ngoprusan pai nng dalan.",anger ono puman den nsin ape utawa swa sana sing pangtan awa dwi pakao alon alon samin ghr mokemu sik lan ngoprusan pai nng dalan
+S19_0063,S19,4,test,"Perchala nandli Puransi gatikki, Nielinga ke aku, Janneng Antaro, Tasi bukanlandarket, Target Uripp, Sengku Dudikayo.",perchala nandli puransi gatikki nielinga ke aku janneng antaro tasi bukanlandarket target uripp sengku dudikayo
+S09_0066,S09,4,test,"共 betaweem ndrutturasaneloroh,anganan kuy, manika wa raso, utamanee min tan,",betaweem ndrutturasaneloroh anganan kuy manika wa raso utamanee min tan
+S09_0003,S09,4,test,"Menorco, buka si kui, pangna, somok panase, esa ajan ajan",menorco buka si kui pangna somok panase esa ajan ajan
+S19_0062,S19,4,test,"Senachan Awa Erasanya Porto Pekil, Amarko Percelananun Pakmator, Tapi Engelro, Athinera Sane Semenan Lahn Plong banget.",senachan awa erasanya porto pekil amarko percelananun pakmator tapi engelro athinera sane semenan lahn plong banget
+S16_0090,S16,4,test,"barka atau orang-orang yang, perkyka elartti, tethinanti, hajileku yadala, jalur yang, bisa kita lihat pungbupanannya.",barka atau orang orang yang perkyka elartti tethinanti hajileku yadala jalur yang bisa kita lihat pungbupanannya
+S01_0006,S01,4,test,"Trosiku, aku yo termaso 王子 namunjawa neoestike deke i tu gas Aku bakal usang rampung no tu gase sa api api",trosiku aku yo termaso namunjawa neoestike deke i tu gas aku bakal usang rampung no tu gase sa api api
+S16_0009,S16,4,test,Tati Ning transferraji ji ad vc.au kutakan system transportasi per krasan karo pranjangan,tati ning transferraji ji ad vc au kutakan system transportasi per krasan karo pranjangan
+S16_0103,S16,4,test,"RUSIA,",rusia
+S01_0084,S01,4,test,"Suciku, salsatupanganan kasjpang Singh, bahandasareku, nasi karo iwa.",suciku salsatupanganan kasjpang singh bahandasareku nasi karo iwa
+S09_0011,S09,4,test,"Koliya, aku mulai jajal kila jah, akka, stephouse",koliya aku mulai jajal kila jah akka stephouse
+S19_0016,S19,4,test,"Kango Akku, Singaporean Patting, Yoyku, Isojoka Semangat, Lan Consistent Ga Yutarget, Sing West Tatsuson, Kango Masadpan.",kango akku singaporean patting yoyku isojoka semangat lan consistent ga yutarget sing west tatsuson kango masadpan
+S19_0076,S19,4,test,"Mulai Sakon Yuson Perpandine & Motel Kurikulu, Gawikuis Interactive Ngago platform game, Nganting Rancang Mediya Pambalai Zeneran Fisualseng Menarek.",mulai sakon yuson perpandine motel kurikulu gawikuis interactive ngago platform game nganting rancang mediya pambalai zeneran fisualseng menarek
+S01_0081,S01,4,test,But I am not a person.,but i am not a person
+S19_0053,S19,4,test,Pas mudun sekomotor lanyau bang pongan danganning suki tar rasani koi okapya kut bantukas lanmumat kulia lang sum ilang sannaliko,pas mudun sekomotor lanyau bang pongan danganning suki tar rasani koi okapya kut bantukas lanmumat kulia lang sum ilang sannaliko
+S19_0039,S19,4,test,"Dela paman dengan Alamlan, Atositi, Sakala Yer laptop, Kui viskaya Rusep paling amu, Gongilang estress Lannisi Energy Manet.",dela paman dengan alamlan atositi sakala yer laptop kui viskaya rusep paling amu gongilang estress lannisi energy manet
+S01_0032,S01,4,test,"Giatanku Sabenginolumayan Bandet, but also also also",giatanku sabenginolumayan bandet but also also also
+S16_0033,S16,4,test,"Khappi, chakbeh, chatolpulia, khappu, rampuneng,",khappi chakbeh chatolpulia khappu rampuneng
+S19_0075,S19,4,test,"Sao Pendi naané, Saadliya nimal fuklas langur mokkatusen, Awa Kiwe Karpangat iwanai hitukas, Gaway Lan Newson Matari Pambalacharan.",sao pendi naane saadliya nimal fuklas langur mokkatusen awa kiwe karpangat iwanai hitukas gaway lan newson matari pambalacharan
+S16_0038,S16,4,test,"我看到我一樣,我看到過一段時間,我剛才說過,我現在看到了一段段時間",
+S16_0061,S16,4,test,Kulam Maxing Zepolion Manger Manger,kulam maxing zepolion manger manger
+S16_0083,S16,4,test,"所以,",
+S16_0034,S16,4,test,nese rapana kusan ng ng ng nese kas tini pura dao kutak na na nya ka pi vai sana ng lah,nese rapana kusan ng ng ng nese kas tini pura dao kutak na na nya ka pi vai sana ng lah
+S19_0066,S19,4,test,"Nadi eleng eleng bernai, perchala nangan te iso kulya neng u nye, ikikoyot di ni, dalan sin kapapar chuangan lancerito.",nadi eleng eleng bernai perchala nangan te iso kulya neng u nye ikikoyot di ni dalan sin kapapar chuangan lancerito
+S16_0104,S16,4,test,"Titiwaisai,",titiwaisai
+S16_0037,S16,4,test,Tukasengatelse peleguiki ha nomanduke savenmigumusjanowae sengututikaropyoa karah roce kanho na ka beston design.,tukasengatelse peleguiki ha nomanduke savenmigumusjanowae sengututikaropyoa karah roce kanho na ka beston design
+S09_0005,S09,4,test,How do you feel about the future?,how do you feel about the future
+S19_0036,S19,4,test,"Naoamu Judo Kalas, Utovo, Savisirampong Kulia, Akulan Gondjokon Chop, PSNN Golewaro, Utawokan Tin Gongi Siwatang Langopro, Santai.",naoamu judo kalas utovo savisirampong kulia akulan gondjokon chop psnn golewaro utawokan tin gongi siwatang langopro santai
+S09_0042,S09,4,test,各位 コンチョー カンゴー ジャジャー マカン 南 南 有ガジャジャ スティアップ 科技 アタニア 南 あで 貼ら 藍 木 岩,
+S01_0075,S01,4,test,"Nortku, Rue Konto Senga, Apeku, Salaatu Siji, Hal Senpa, Embaraggas, Lama Kulia. Sala Siji Pengala Man Senga.",nortku rue konto senga apeku salaatu siji hal senpa embaraggas lama kulia sala siji pengala man senga
+S09_0055,S09,4,test,"Aku se mungga, kad karo, perjada dan kuil, bergurot, churru e, e se hape, durung a kehwong dan sam paikung chuka",aku se mungga kad karo perjada dan kuil bergurot churru e e se hape durung a kehwong dan sam paikung chuka
+S16_0013,S16,4,test,"如果大家有興趣, please comment down below.",please comment down below
+S09_0054,S09,4,test,Projo adi ku koyo jorok akku waisu ngjaja neng alam katiim ntim bangan dolanning kutot,projo adi ku koyo jorok akku waisu ngjaja neng alam katiim ntim bangan dolanning kutot
+S16_0084,S16,4,test,"Kalaqi ono angsa, metersi metersli punkasa masotras metersair tuwono, la naki ngarartu kasahir, topekseta pili hio kuitandang el arti, quitsaadala topek.",kalaqi ono angsa metersi metersli punkasa masotras metersair tuwono la naki ngarartu kasahir topekseta pili hio kuitandang el arti quitsaadala topek
+S01_0063,S01,4,test,utama ne salku pomi bianan komunikasi lang kar jobar nghtim.,utama ne salku pomi bianan komunikasi lang kar jobar nghtim
+S09_0067,S09,4,test,A. A.,a a
+S16_0080,S16,4,test,"Lancing for him to sing, to learn kui, to tumung kappangana ni, ngung kappa karo sop poa doe loongo sopa doe parang parang woes, paraim bhanding kui",lancing for him to sing to learn kui to tumung kappangana ni ngung kappa karo sop poa doe loongo sopa doe parang parang woes paraim bhanding kui
+S16_0027,S16,4,test,"但我怕 protect me, i feel i feel like i feel the way i feel, i felt i feel that i feel it i feel my way i felt it i felt like i felt the way it felt i felt",protect me i feel i feel like i feel the way i feel i felt i feel that i feel it i feel my way i felt it i felt like i felt the way it felt i felt
+S19_0071,S19,4,test,"Naangeng, Paswes Malpul, Angelani Kulia, Neng Surusantek, Nalokipunikikan, oni versita znekrijok chakharta, Ako, Justranamutulnyo, Añar, Sengsteru, Banget.",naangeng paswes malpul angelani kulia neng surusantek nalokipunikikan oni versita znekrijok chakharta ako justranamutulnyo anar sengsteru banget
+S19_0081,S19,4,test,"Aku perjoyo, belitikanasin dikemaskande creatif, lan gunaaketeknologi sintu part, bakal bantu akhe uwang supoyolue kampang lan sndang pasinau.",aku perjoyo belitikanasin dikemaskande creatif lan gunaaketeknologi sintu part bakal bantu akhe uwang supoyolue kampang lan sndang pasinau
+S16_0095,S16,4,test,"Tauwa, Papa, Utawa, Semi-Saharana Pumara Tahan. Gui Incomala. Dha, Gikati Bangan.",tauwa papa utawa semi saharana pumara tahan gui incomala dha gikati bangan
+S16_0094,S16,4,test,"nuketai bisanalyzes, kita bisa membuat kebichakan dekomendasi terkai pemrataan infrastruktur mopun sarana prasarana untuk manunjang, zalwar jalwaranya",nuketai bisanalyzes kita bisa membuat kebichakan dekomendasi terkai pemrataan infrastruktur mopun sarana prasarana untuk manunjang zalwar jalwaranya
+S16_0024,S16,4,test,i,i
+S16_0091,S16,4,test,jalanze kui ampo to tomorami to parimparteat. jalanse sappi kuran ngon ngon pominate puran si puklan ngon,jalanze kui ampo to tomorami to parimparteat jalanse sappi kuran ngon ngon pominate puran si puklan ngon
+S16_0086,S16,4,test,2-3-3,2 3 3
+S16_0102,S16,4,test,"T.P.A.D.A., we will be able to do this. We will be using this one.",t p a d a we will be able to do this we will be using this one
+S19_0009,S19,4,test,Saliya netherland minyang halam minong koulong sliman sing omah lang kekiyatani ora atu sakosuasarajukja a kuyang sennang panat ni kmati parjala nang dalat,saliya netherland minyang halam minong koulong sliman sing omah lang kekiyatani ora atu sakosuasarajukja a kuyang sennang panat ni kmati parjala nang dalat
+S19_0073,S19,4,test,"But, as soon as possible, the company will be able to make a new technology. The next step is to make the process of the new technology in the interactive process.",but as soon as possible the company will be able to make a new technology the next step is to make the process of the new technology in the interactive process
+S16_0012,S16,4,test,"We ain't go at put day journal, we can't do it again.",we ain't go at put day journal we can't do it again
+S09_0070,S09,4,test,"So, we are going to do a lot of things.",so we are going to do a lot of things
+S16_0087,S16,4,test,"所以,今天, kita mengintekrasi, jalur perjalanan atal trayek modaviter, untuk manu chuka erarti dan kaluwar erarti",kita mengintekrasi jalur perjalanan atal trayek modaviter untuk manu chuka erarti dan kaluwar erarti
+S09_0057,S09,4,test,Think back sing that a song,think back sing that a song
+S16_0015,S16,4,test,",",
+S09_0037,S09,4,test,"Sing paling, apko inga, mengkuriya iku",sing paling apko inga mengkuriya iku
+S01_0074,S01,4,test,"Kadang Awaidivay Duidolan, Manganbarang Uto Ngobro, Sambi Bungi,",kadang awaidivay duidolan manganbarang uto ngobro sambi bungi
+S09_0058,S09,4,test,"i kumi, berkoda kokura sana mangan sakoi, saale texturemi lo pikanyao, danjuga kokoda sakoi kokan, kur, orakat nyalun sama sekali di land rasa nem, mana mana mo no aye,",i kumi berkoda kokura sana mangan sakoi saale texturemi lo pikanyao danjuga kokoda sakoi kokan kur orakat nyalun sama sekali di land rasa nem mana mana mo no aye
+S16_0056,S16,4,test,"Ono, Renshaunoseng, Kuy, Mala, Taiti, Tananan, Mong, Tinnorang, Dinosak, Turungi, Tateewe, Siaf, Yammask, Lambi, Manganan, Mmask. Pihanepp, Rancolet Info, Panggonan Pak, Nansengapi.",ono renshaunoseng kuy mala taiti tananan mong tinnorang dinosak turungi tateewe siaf yammask lambi manganan mmask pihanepp rancolet info panggonan pak nansengapi
+S09_0061,S09,4,test,",",
+S09_0052,S09,4,test,ba bsi ba li ni ni ni gui ki yai kou ma kou,ba bsi ba li ni ni ni gui ki yai kou ma kou
+S16_0039,S16,4,test,"Sallus, eqla, bupali, garab, proi, eke, angarab, duke, ahir, buke, proik, liana, singtak, sananghi, koyatongaus, system, menganai, transportasi, autovo, auto-dutyari, sap, apretaam, diset, uttipapandone, n%s, suet, nalah.",sallus eqla bupali garab proi eke angarab duke ahir buke proik liana singtak sananghi koyatongaus system menganai transportasi autovo auto dutyari sap apretaam diset uttipapandone n s suet nalah
+S09_0064,S09,4,test,"Teagua rapati ngertipanganan hasderibaka sinangin, yanpaya panganan hajjagarta",teagua rapati ngertipanganan hasderibaka sinangin yanpaya panganan hajjagarta
+S09_0007,S09,4,test,Nadi koe semp e akusun nandangat karotandang,nadi koe semp e akusun nandangat karotandang
+S09_0016,S09,4,test,"Niko Yakura orasinamu, Tauping, Kalasya.",niko yakura orasinamu tauping kalasya
+S09_0071,S09,4,test,"oa, once in the morning,",oa once in the morning
+S09_0068,S09,4,test,"Fudge Sing Fighting Dambar. Kui Aiku Akku, Anyu, Chariya Tanani Case, Manurutku.",fudge sing fighting dambar kui aiku akku anyu chariya tanani case manurutku
